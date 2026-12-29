@@ -5593,5 +5593,782 @@ OFF.push(...[
       "https://laws.e-gov.go.jp/law/409M50000400052",
       "電気設備に関する技術基準を定める省令"
     ]
+  },
+
+  {
+    "id": "R5LP01",
+    "cat": "theory",
+    "topic": "並列抵抗と消費電力",
+    "stem": "公式PDFの問1を開いて解答しよう。並列抵抗と消費電力の理解を確認する問題です。",
+    "page": 5,
+    "a": 1,
+    "reason": "20Ωと30Ωの並列合成抵抗は12Ω。全体20Ωに200Vなので10A。8Ωの発熱電力は10²×8＝800W。",
+    "why": [
+      "回路電流10Aで計算すると200Wではない。",
+      "I²R＝10²×8＝800W。",
+      "1200Wは並列抵抗部分全体の電力。",
+      "2000Wは回路全体で消費する電力。"
+    ],
+    "visual": {
+      "type": "flow",
+      "steps": [
+        "並列12Ω",
+        "全体20Ω",
+        "800W"
+      ],
+      "caption": "解説図・原図と選択肢は公式PDF参照"
+    },
+    "number": 1,
+    "kind": "official",
+    "choices": [
+      "イ",
+      "ロ",
+      "ハ",
+      "ニ"
+    ],
+    "source": "answers",
+    "examId": "2023-lower-pm",
+    "examLabel": "令和5年度 下期 午後",
+    "examDate": "2023年10月29日",
+    "paper": "https://www.shiken.or.jp/construction/upload/20231029_co_second_q02.pdf",
+    "answers": "https://www.shiken.or.jp/construction/upload/20231029_co_second_a02.pdf"
+  },
+  {
+    "id": "R5LP02",
+    "cat": "theory",
+    "topic": "抵抗率から導線の抵抗を求める",
+    "stem": "公式PDFの問2を開いて解答しよう。抵抗率から導線の抵抗を求めるの理解を確認する問題です。",
+    "page": 5,
+    "a": 0,
+    "reason": "ρは抵抗率、Lは長さ、Aは断面積でR＝ρL/A。直径Dをmmからmに換算するとA＝πD²/(4×10⁶) m²なのでR＝4ρL×10⁶/(πD²)。",
+    "why": [
+      "円の面積とmm²→m²の換算を含む。",
+      "長さの二乗ではなく一次。",
+      "断面積は直径Dの二乗に比例する。",
+      "長さも直径も次数が違う。"
+    ],
+    "visual": {
+      "type": "flow",
+      "steps": [
+        "Dをmへ",
+        "円の面積",
+        "R＝ρL/A"
+      ],
+      "caption": "解説図・原図と選択肢は公式PDF参照"
+    },
+    "number": 2,
+    "kind": "official",
+    "choices": [
+      "イ",
+      "ロ",
+      "ハ",
+      "ニ"
+    ],
+    "source": "answers",
+    "examId": "2023-lower-pm",
+    "examLabel": "令和5年度 下期 午後",
+    "examDate": "2023年10月29日",
+    "paper": "https://www.shiken.or.jp/construction/upload/20231029_co_second_q02.pdf",
+    "answers": "https://www.shiken.or.jp/construction/upload/20231029_co_second_a02.pdf"
+  },
+  {
+    "id": "R5LP03",
+    "cat": "theory",
+    "topic": "接触抵抗が発生する熱量",
+    "stem": "公式PDFの問3を開いて解答しよう。接触抵抗が発生する熱量の理解を確認する問題です。",
+    "page": 5,
+    "a": 0,
+    "reason": "10A、0.2ΩではP＝I²R＝20W。3600秒で72000J、72kJ。",
+    "why": [
+      "10²×0.2×3600÷1000＝72kJ。",
+      "144kJは2倍。",
+      "288kJは4倍。",
+      "576kJは8倍。"
+    ],
+    "visual": {
+      "type": "flow",
+      "steps": [
+        "20W",
+        "3600秒",
+        "72kJ"
+      ],
+      "caption": "解説図・原図と選択肢は公式PDF参照"
+    },
+    "number": 3,
+    "kind": "official",
+    "choices": [
+      "イ",
+      "ロ",
+      "ハ",
+      "ニ"
+    ],
+    "source": "answers",
+    "examId": "2023-lower-pm",
+    "examLabel": "令和5年度 下期 午後",
+    "examDate": "2023年10月29日",
+    "paper": "https://www.shiken.or.jp/construction/upload/20231029_co_second_q02.pdf",
+    "answers": "https://www.shiken.or.jp/construction/upload/20231029_co_second_a02.pdf"
+  },
+  {
+    "id": "R5LP04",
+    "cat": "theory",
+    "topic": "直列RL回路の有効電力",
+    "stem": "公式PDFの問4を開いて解答しよう。直列RL回路の有効電力の理解を確認する問題です。",
+    "page": 5,
+    "a": 1,
+    "reason": "インピーダンスは√(8²＋6²)＝10Ω。電流10Aで、有効電力は8Ωの抵抗部分のI²R＝800W。",
+    "why": [
+      "600はリアクタンス成分による無効電力（var）。",
+      "10²×8＝800W。",
+      "1000は皮相電力100V×10A（VA）。",
+      "リアクタンスを無視して100²/8とすると誤る。"
+    ],
+    "visual": {
+      "type": "flow",
+      "steps": [
+        "Z＝10Ω",
+        "電流10A",
+        "800W"
+      ],
+      "caption": "解説図・原図と選択肢は公式PDF参照"
+    },
+    "number": 4,
+    "kind": "official",
+    "choices": [
+      "イ",
+      "ロ",
+      "ハ",
+      "ニ"
+    ],
+    "source": "answers",
+    "examId": "2023-lower-pm",
+    "examLabel": "令和5年度 下期 午後",
+    "examDate": "2023年10月29日",
+    "paper": "https://www.shiken.or.jp/construction/upload/20231029_co_second_q02.pdf",
+    "answers": "https://www.shiken.or.jp/construction/upload/20231029_co_second_a02.pdf"
+  },
+  {
+    "id": "R5LP05",
+    "cat": "theory",
+    "topic": "三相Y結線の線間電圧",
+    "stem": "公式PDFの問5を開いて解答しよう。三相Y結線の線間電圧の理解を確認する問題です。",
+    "page": 5,
+    "a": 2,
+    "reason": "Y結線では線電流＝相電流なので各抵抗6Ω×20A＝120V。線間電圧は√3×120≒208V。",
+    "why": [
+      "120Vは相電圧。",
+      "相電圧120Vに√3を掛ける。",
+      "120×1.73＝207.6V。",
+      "相電圧を単純に2倍するのは違う。"
+    ],
+    "visual": {
+      "type": "flow",
+      "steps": [
+        "相電流20A",
+        "相電圧120V",
+        "線間約208V"
+      ],
+      "caption": "解説図・原図と選択肢は公式PDF参照"
+    },
+    "number": 5,
+    "kind": "official",
+    "choices": [
+      "イ",
+      "ロ",
+      "ハ",
+      "ニ"
+    ],
+    "source": "answers",
+    "examId": "2023-lower-pm",
+    "examLabel": "令和5年度 下期 午後",
+    "examDate": "2023年10月29日",
+    "paper": "https://www.shiken.or.jp/construction/upload/20231029_co_second_q02.pdf",
+    "answers": "https://www.shiken.or.jp/construction/upload/20231029_co_second_a02.pdf"
+  },
+  {
+    "id": "R5LP06",
+    "cat": "theory",
+    "topic": "三相3線式の配線損失",
+    "stem": "公式PDFの問6を開いて解答しよう。三相3線式の配線損失の理解を確認する問題です。",
+    "page": 6,
+    "a": 3,
+    "reason": "電線1本に10Aが流れ、抵抗0.15Ωで15Wの損失。3本とも同じ損失を生じるため合計45W。",
+    "why": [
+      "各線のI²Rを合計する。",
+      "15Wは1本分。",
+      "電力損失はベクトル和ではなく合計。",
+      "10²×0.15×3＝45W。"
+    ],
+    "visual": {
+      "type": "flow",
+      "steps": [
+        "各線15W",
+        "電線3本",
+        "合計45W"
+      ],
+      "caption": "解説図・原図と選択肢は公式PDF参照"
+    },
+    "number": 6,
+    "kind": "official",
+    "choices": [
+      "イ",
+      "ロ",
+      "ハ",
+      "ニ"
+    ],
+    "source": "answers",
+    "examId": "2023-lower-pm",
+    "examLabel": "令和5年度 下期 午後",
+    "examDate": "2023年10月29日",
+    "paper": "https://www.shiken.or.jp/construction/upload/20231029_co_second_q02.pdf",
+    "answers": "https://www.shiken.or.jp/construction/upload/20231029_co_second_a02.pdf"
+  },
+  {
+    "id": "R5LP07",
+    "cat": "theory",
+    "topic": "単相3線式の中性線断線",
+    "stem": "公式PDFの問7を開いて解答しよう。単相3線式の中性線断線の理解を確認する問題です。",
+    "page": 6,
+    "a": 2,
+    "reason": "中性線が断線すると2つの負荷は210Vに対して直列となる。電流210/(20＋10)＝7A。Aの電圧は7×20＝140V。",
+    "why": [
+      "70VはBの電圧。",
+      "105Vは断線前の各側の電圧。",
+      "20Ωに7Aなので140V。",
+      "210Vは2負荷の電圧の合計。"
+    ],
+    "visual": {
+      "type": "flow",
+      "steps": [
+        "中性線が断線",
+        "直列7A",
+        "Aは140V"
+      ],
+      "caption": "解説図・原図と選択肢は公式PDF参照"
+    },
+    "number": 7,
+    "kind": "official",
+    "choices": [
+      "イ",
+      "ロ",
+      "ハ",
+      "ニ"
+    ],
+    "source": "answers",
+    "examId": "2023-lower-pm",
+    "examLabel": "令和5年度 下期 午後",
+    "examDate": "2023年10月29日",
+    "paper": "https://www.shiken.or.jp/construction/upload/20231029_co_second_q02.pdf",
+    "answers": "https://www.shiken.or.jp/construction/upload/20231029_co_second_a02.pdf"
+  },
+  {
+    "id": "R5LP11",
+    "cat": "tools",
+    "topic": "プルボックスを用いる理由",
+    "stem": "公式PDFの問11を開いて解答しよう。プルボックスを用いる理由の理解を確認する問題です。",
+    "page": 7,
+    "a": 0,
+    "reason": "プルボックスは配管が集まるところなどで通線しやすくするための箱。機器や開閉器の設置用の箱とは用途が異なる。",
+    "why": [
+      "電線を引き込むための空間を確保する。",
+      "開閉器を集める目的ではない。",
+      "スイッチの取付箱と区別する。",
+      "重量のある照明器具の支持を主目的としない。"
+    ],
+    "visual": {
+      "type": "flow",
+      "steps": [
+        "配管が集まる",
+        "引込・通線",
+        "ボックス"
+      ],
+      "caption": "解説図・原図と選択肢は公式PDF参照"
+    },
+    "number": 11,
+    "kind": "official",
+    "choices": [
+      "イ",
+      "ロ",
+      "ハ",
+      "ニ"
+    ],
+    "source": "answers",
+    "examId": "2023-lower-pm",
+    "examLabel": "令和5年度 下期 午後",
+    "examDate": "2023年10月29日",
+    "paper": "https://www.shiken.or.jp/construction/upload/20231029_co_second_q02.pdf",
+    "answers": "https://www.shiken.or.jp/construction/upload/20231029_co_second_a02.pdf"
+  },
+  {
+    "id": "R5LP12",
+    "cat": "tools",
+    "topic": "環境配慮型EMケーブル",
+    "stem": "公式PDFの問12を開いて解答しよう。環境配慮型EMケーブルの理解を確認する問題です。",
+    "page": 7,
+    "a": 1,
+    "reason": "ポリエチレン系の難燃被覆を使うEMケーブルはハロゲン系ガスを生じにくくした材料で、一般的なビニル絶縁線より耐熱性を高めている。",
+    "why": [
+      "材料の分別やリサイクル性に配慮。",
+      "ハロゲン系ガスが生じるとする記述は誤り。",
+      "ビニル絶縁より許容温度が高い。",
+      "難燃性の被覆材を用いる。"
+    ],
+    "visual": {
+      "type": "flow",
+      "steps": [
+        "ポリエチレン",
+        "ハロゲンフリー",
+        "耐熱性"
+      ],
+      "caption": "解説図・原図と選択肢は公式PDF参照"
+    },
+    "number": 12,
+    "kind": "official",
+    "choices": [
+      "イ",
+      "ロ",
+      "ハ",
+      "ニ"
+    ],
+    "source": "answers",
+    "examId": "2023-lower-pm",
+    "examLabel": "令和5年度 下期 午後",
+    "examDate": "2023年10月29日",
+    "paper": "https://www.shiken.or.jp/construction/upload/20231029_co_second_q02.pdf",
+    "answers": "https://www.shiken.or.jp/construction/upload/20231029_co_second_a02.pdf",
+    "authority": [
+      "https://www.sds-swcc.co.jp/products/search/product01/list001/item_9",
+      "SDS EMケーブル仕様"
+    ]
+  },
+  {
+    "id": "R5LP13",
+    "cat": "tools",
+    "topic": "ノックアウトパンチャの用途",
+    "stem": "公式PDFの問13を開いて解答しよう。ノックアウトパンチャの用途の理解を確認する問題です。",
+    "page": 7,
+    "a": 0,
+    "reason": "ノックアウトパンチャは金属製の盤・キャビネットに丸穴を加工する専用工具。圧着・コンクリートの穴あけ・管曲げとは区別する。",
+    "why": [
+      "金属製キャビネットの穴加工。",
+      "電線の圧着には圧着工具。",
+      "コンクリート用穴あけ工具とは別。",
+      "管を曲げる工具はベンダ。"
+    ],
+    "visual": {
+      "type": "flow",
+      "steps": [
+        "金属製の盤",
+        "丸穴加工",
+        "パンチャ"
+      ],
+      "caption": "解説図・原図と選択肢は公式PDF参照"
+    },
+    "number": 13,
+    "kind": "official",
+    "choices": [
+      "イ",
+      "ロ",
+      "ハ",
+      "ニ"
+    ],
+    "source": "answers",
+    "examId": "2023-lower-pm",
+    "examLabel": "令和5年度 下期 午後",
+    "examDate": "2023年10月29日",
+    "paper": "https://www.shiken.or.jp/construction/upload/20231029_co_second_q02.pdf",
+    "answers": "https://www.shiken.or.jp/construction/upload/20231029_co_second_a02.pdf"
+  },
+  {
+    "id": "R5LP14",
+    "cat": "theory",
+    "topic": "誘導電動機と周波数",
+    "stem": "公式PDFの問14を開いて解答しよう。誘導電動機と周波数の理解を確認する問題です。",
+    "page": 7,
+    "a": 3,
+    "reason": "同期速度は120f/p [rpm]（fは周波数、pは極数）。同じ極数で50Hzから60Hzに変わると同期速度は1.2倍。無負荷の誘導電動機の回転速度も増える。",
+    "why": [
+      "極数一定でも周波数で同期速度は変わる。",
+      "周波数が変わっても回転しなくなるとはいえない。",
+      "周波数が上がると同期速度は増加。",
+      "50→60Hzで同期速度は1.2倍。"
+    ],
+    "visual": {
+      "type": "flow",
+      "steps": [
+        "極数一定",
+        "周波数増加",
+        "回転速度増加"
+      ],
+      "caption": "解説図・原図と選択肢は公式PDF参照"
+    },
+    "number": 14,
+    "kind": "official",
+    "choices": [
+      "イ",
+      "ロ",
+      "ハ",
+      "ニ"
+    ],
+    "source": "answers",
+    "examId": "2023-lower-pm",
+    "examLabel": "令和5年度 下期 午後",
+    "examDate": "2023年10月29日",
+    "paper": "https://www.shiken.or.jp/construction/upload/20231029_co_second_q02.pdf",
+    "answers": "https://www.shiken.or.jp/construction/upload/20231029_co_second_a02.pdf"
+  },
+  {
+    "id": "R5LP15",
+    "cat": "tools",
+    "topic": "漏電遮断器の感度",
+    "stem": "公式PDFの問15を開いて解答しよう。漏電遮断器の感度の理解を確認する問題です。",
+    "page": 7,
+    "a": 3,
+    "reason": "高感度形漏電遮断器の定格感度電流は30mA以下。1000mA以下とする説明は高感度形の区分と一致しない。",
+    "why": [
+      "高速形の動作時間の説明は適切。",
+      "試験装置は漏電検出機能の確認に用いる。",
+      "零相変流器は電流の不平衡などを検出する。",
+      "高感度形は30mA以下。"
+    ],
+    "visual": {
+      "type": "flow",
+      "steps": [
+        "漏電の検出",
+        "感度の単位mA",
+        "30mA以下"
+      ],
+      "caption": "解説図・原図と選択肢は公式PDF参照"
+    },
+    "number": 15,
+    "kind": "official",
+    "choices": [
+      "イ",
+      "ロ",
+      "ハ",
+      "ニ"
+    ],
+    "source": "answers",
+    "examId": "2023-lower-pm",
+    "examLabel": "令和5年度 下期 午後",
+    "examDate": "2023年10月29日",
+    "paper": "https://www.shiken.or.jp/construction/upload/20231029_co_second_q02.pdf",
+    "answers": "https://www.shiken.or.jp/construction/upload/20231029_co_second_a02.pdf",
+    "authority": [
+      "https://dl.mitsubishielectric.co.jp/dl/fa/document/catalog/lvcb/yn-c-0657/y0657f1809.pdf",
+      "三菱電機 漏電遮断器技術資料"
+    ]
+  },
+  {
+    "id": "R5LP16",
+    "cat": "tools",
+    "topic": "硬質樹脂管用カップリング",
+    "stem": "公式PDFの問16を開いて解答しよう。硬質樹脂管用カップリングの理解を確認する問題です。",
+    "page": 8,
+    "a": 0,
+    "reason": "写真の筒形部品は硬質塩化ビニル電線管同士をつなぐためのカップリング。種類の異なる管をつなぐ異種管継手とは区別する。",
+    "why": [
+      "同種の硬質塩化ビニル管を接続する継手。",
+      "金属管と樹脂管をつなぐ異種管継手ではない。",
+      "可とう管同士の継手とは形状が異なる。",
+      "可とう管とCD管用の異種管継手ではない。"
+    ],
+    "visual": {
+      "type": "flow",
+      "steps": [
+        "硬質樹脂管",
+        "筒型継手",
+        "同種の管"
+      ],
+      "caption": "解説図・原図と選択肢は公式PDF参照"
+    },
+    "number": 16,
+    "kind": "official",
+    "choices": [
+      "イ",
+      "ロ",
+      "ハ",
+      "ニ"
+    ],
+    "source": "answers",
+    "examId": "2023-lower-pm",
+    "examLabel": "令和5年度 下期 午後",
+    "examDate": "2023年10月29日",
+    "paper": "https://www.shiken.or.jp/construction/upload/20231029_co_second_q02.pdf",
+    "answers": "https://www.shiken.or.jp/construction/upload/20231029_co_second_a02.pdf"
+  },
+  {
+    "id": "R5LP17",
+    "cat": "tools",
+    "topic": "リモコンリレーの写真識別",
+    "stem": "公式PDFの問17を開いて解答しよう。リモコンリレーの写真識別の理解を確認する問題です。",
+    "page": 8,
+    "a": 1,
+    "reason": "写真はリモコン配線に使われるリレーの外観。操作信号で照明などの負荷回路を開閉する役割を持つ。",
+    "why": [
+      "操作電源変圧器は電圧を変換する機器。",
+      "リモコンリレーは信号によって負荷を開閉する。",
+      "セレクタスイッチは操作側の器具。",
+      "調光スイッチは明るさの調整が主目的。"
+    ],
+    "visual": {
+      "type": "flow",
+      "steps": [
+        "操作信号",
+        "リレー",
+        "負荷回路の開閉"
+      ],
+      "caption": "解説図・原図と選択肢は公式PDF参照"
+    },
+    "number": 17,
+    "kind": "official",
+    "choices": [
+      "イ",
+      "ロ",
+      "ハ",
+      "ニ"
+    ],
+    "source": "answers",
+    "examId": "2023-lower-pm",
+    "examLabel": "令和5年度 下期 午後",
+    "examDate": "2023年10月29日",
+    "paper": "https://www.shiken.or.jp/construction/upload/20231029_co_second_q02.pdf",
+    "answers": "https://www.shiken.or.jp/construction/upload/20231029_co_second_a02.pdf"
+  },
+  {
+    "id": "R5LP18",
+    "cat": "tools",
+    "topic": "合成樹脂管用カッタの写真",
+    "stem": "公式PDFの問18を開いて解答しよう。合成樹脂管用カッタの写真の理解を確認する問題です。",
+    "page": 8,
+    "a": 2,
+    "reason": "写真の大きな刃とラチェット状の工具は硬質塩化ビニル電線管などの樹脂管用カッタ。金属の切断用とは区別する。",
+    "why": [
+      "金属管用切断工具と異なる。",
+      "金属製ライティングダクト用ではない。",
+      "樹脂管用カッタの形状。",
+      "金属線ぴの切断用とは異なる。"
+    ],
+    "visual": {
+      "type": "flow",
+      "steps": [
+        "大きな刃",
+        "樹脂管",
+        "カッタ"
+      ],
+      "caption": "解説図・原図と選択肢は公式PDF参照"
+    },
+    "number": 18,
+    "kind": "official",
+    "choices": [
+      "イ",
+      "ロ",
+      "ハ",
+      "ニ"
+    ],
+    "source": "answers",
+    "examId": "2023-lower-pm",
+    "examLabel": "令和5年度 下期 午後",
+    "examDate": "2023年10月29日",
+    "paper": "https://www.shiken.or.jp/construction/upload/20231029_co_second_q02.pdf",
+    "answers": "https://www.shiken.or.jp/construction/upload/20231029_co_second_a02.pdf"
+  },
+  {
+    "id": "R5LP24",
+    "cat": "tools",
+    "topic": "アナログ抵抗計の倍率",
+    "stem": "公式PDFの問24を開いて解答しよう。アナログ抵抗計の倍率の理解を確認する問題です。",
+    "page": 9,
+    "a": 3,
+    "reason": "抵抗レンジの倍率を目盛値に掛ける。例えば×100なら目盛5は500Ω。倍率で割るという説明が誤り。",
+    "why": [
+      "指針の機械的零点を確認する考え方。",
+      "適切なレンジを選択する。",
+      "抵抗の0Ω調整に関する説明。",
+      "目盛に倍率を掛ける。"
+    ],
+    "visual": {
+      "type": "flow",
+      "steps": [
+        "目盛5",
+        "×100",
+        "500Ω"
+      ],
+      "caption": "解説図・原図と選択肢は公式PDF参照"
+    },
+    "number": 24,
+    "kind": "official",
+    "choices": [
+      "イ",
+      "ロ",
+      "ハ",
+      "ニ"
+    ],
+    "source": "answers",
+    "examId": "2023-lower-pm",
+    "examLabel": "令和5年度 下期 午後",
+    "examDate": "2023年10月29日",
+    "paper": "https://www.shiken.or.jp/construction/upload/20231029_co_second_q02.pdf",
+    "answers": "https://www.shiken.or.jp/construction/upload/20231029_co_second_a02.pdf"
+  },
+  {
+    "id": "R5LP25",
+    "cat": "tools",
+    "topic": "絶縁抵抗計の測定対象",
+    "stem": "公式PDFの問25を開いて解答しよう。絶縁抵抗計の測定対象の理解を確認する問題です。",
+    "page": 9,
+    "a": 3,
+    "reason": "絶縁抵抗計は測定対象の電源電圧が加わっていない状態で絶縁の状態を評価する機器。通電状態で測定するという説明が誤り。",
+    "why": [
+      "電池の状態を確認する考え方。",
+      "零点の指示を確認する考え方。",
+      "電子機器の仕様に応じた測定電圧への配慮が必要。",
+      "電源電圧が加わった状態での測定ではない。"
+    ],
+    "visual": {
+      "type": "flow",
+      "steps": [
+        "絶縁状態",
+        "専用計器",
+        "電源遮断時の測定"
+      ],
+      "caption": "解説図・原図と選択肢は公式PDF参照"
+    },
+    "number": 25,
+    "kind": "official",
+    "choices": [
+      "イ",
+      "ロ",
+      "ハ",
+      "ニ"
+    ],
+    "source": "answers",
+    "examId": "2023-lower-pm",
+    "examLabel": "令和5年度 下期 午後",
+    "examDate": "2023年10月29日",
+    "paper": "https://www.shiken.or.jp/construction/upload/20231029_co_second_q02.pdf",
+    "answers": "https://www.shiken.or.jp/construction/upload/20231029_co_second_a02.pdf"
+  },
+  {
+    "id": "R5LP27",
+    "cat": "tools",
+    "topic": "クランプ形電流計の種類",
+    "stem": "公式PDFの問27を開いて解答しよう。クランプ形電流計の種類の理解を確認する問題です。",
+    "page": 10,
+    "a": 1,
+    "reason": "交流専用機種だけでなく、磁界を検出する素子を備えた交流・直流両対応のクランプ形電流計もある。",
+    "why": [
+      "回路を切り離さず電流を検出できる方式。",
+      "直流対応機種もあるため誤り。",
+      "クランプ寸法や測定範囲は機種仕様に依存する。",
+      "アナログ表示とデジタル表示がある。"
+    ],
+    "visual": {
+      "type": "flow",
+      "steps": [
+        "磁界を検出",
+        "交流専用",
+        "交流・直流対応"
+      ],
+      "caption": "解説図・原図と選択肢は公式PDF参照"
+    },
+    "number": 27,
+    "kind": "official",
+    "choices": [
+      "イ",
+      "ロ",
+      "ハ",
+      "ニ"
+    ],
+    "source": "answers",
+    "examId": "2023-lower-pm",
+    "examLabel": "令和5年度 下期 午後",
+    "examDate": "2023年10月29日",
+    "paper": "https://www.shiken.or.jp/construction/upload/20231029_co_second_q02.pdf",
+    "answers": "https://www.shiken.or.jp/construction/upload/20231029_co_second_a02.pdf"
+  },
+  {
+    "id": "R5LP29",
+    "cat": "law",
+    "topic": "PSE表示と特定電気用品",
+    "stem": "公式PDFの問29を開いて解答しよう。PSE表示と特定電気用品の理解を確認する問題です。",
+    "page": 10,
+    "a": 1,
+    "reason": "特定電気用品は原則ひし形PSE、特定以外は丸形PSE。両者のマークを自由に使えるわけではない（部品などの所定例外は別）。",
+    "why": [
+      "製造・輸入事業者が所定義務を履行して表示する。",
+      "特定電気用品は原則ひし形PSEで区別される。",
+      "表示義務と販売の規制に関する説明は適切。",
+      "電気工事士にも法定表示を確認する義務がある。"
+    ],
+    "visual": {
+      "type": "flow",
+      "steps": [
+        "特定：ひし形",
+        "その他：丸形",
+        "法定表示"
+      ],
+      "caption": "解説図・原図と選択肢は公式PDF参照"
+    },
+    "number": 29,
+    "kind": "official",
+    "choices": [
+      "イ",
+      "ロ",
+      "ハ",
+      "ニ"
+    ],
+    "source": "answers",
+    "examId": "2023-lower-pm",
+    "examLabel": "令和5年度 下期 午後",
+    "examDate": "2023年10月29日",
+    "paper": "https://www.shiken.or.jp/construction/upload/20231029_co_second_q02.pdf",
+    "answers": "https://www.shiken.or.jp/construction/upload/20231029_co_second_a02.pdf",
+    "authority": [
+      "https://www.meti.go.jp/policy/consumer/seian/denan/file/06_guide/seller_guide.pdf",
+      "経済産業省 電気用品安全法の手引き"
+    ]
+  },
+  {
+    "id": "R5LP30",
+    "cat": "law",
+    "topic": "低圧の直流・交流区分",
+    "stem": "公式PDFの問30を開いて解答しよう。低圧の直流・交流区分の理解を確認する問題です。",
+    "page": 10,
+    "a": 2,
+    "reason": "電技省令による低圧の上限は直流750V・交流600V。",
+    "why": [
+      "直流の上限は750V、交流は600V。",
+      "直流と交流ともに正しい上限ではない。",
+      "直流750V以下、交流600V以下。",
+      "交流上限は650Vではない。"
+    ],
+    "visual": {
+      "type": "flow",
+      "steps": [
+        "直流750V",
+        "交流600V",
+        "低圧の上限"
+      ],
+      "caption": "解説図・原図と選択肢は公式PDF参照"
+    },
+    "number": 30,
+    "kind": "official",
+    "choices": [
+      "イ",
+      "ロ",
+      "ハ",
+      "ニ"
+    ],
+    "source": "answers",
+    "examId": "2023-lower-pm",
+    "examLabel": "令和5年度 下期 午後",
+    "examDate": "2023年10月29日",
+    "paper": "https://www.shiken.or.jp/construction/upload/20231029_co_second_q02.pdf",
+    "answers": "https://www.shiken.or.jp/construction/upload/20231029_co_second_a02.pdf",
+    "authority": [
+      "https://laws.e-gov.go.jp/law/409M50000400052",
+      "電気設備に関する技術基準を定める省令"
+    ]
   }
 ]);
