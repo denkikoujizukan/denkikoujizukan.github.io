@@ -3438,3 +3438,778 @@ OFF.push(...[
     ]
   }
 ]);
+
+OFF.push(...[
+  {
+    "id": "R6L01",
+    "cat": "theory",
+    "topic": "直列・並列の合成抵抗",
+    "stem": "公式PDFの問1を開いて解答しよう。直列・並列の合成抵抗の理解を確認する問題です。",
+    "page": 5,
+    "a": 1,
+    "reason": "左側2Ωと2Ωの並列は1Ω、右側3Ωと6Ωの並列は2Ω。これらの直列3Ωと上側6Ωの並列で2Ω。",
+    "why": [
+      "左側だけの合成値。",
+      "(1+2)×6÷(1+2+6)=2Ω。",
+      "上側の並列枝を無視した値。",
+      "各並列部分と上側の関係を見落としている。"
+    ],
+    "visual": {
+      "type": "flow",
+      "steps": [
+        "左1Ω",
+        "右2Ω",
+        "3Ωと6Ωを並列"
+      ],
+      "caption": "解説図・原図と選択肢は公式PDF参照"
+    },
+    "number": 1,
+    "kind": "official",
+    "choices": [
+      "イ",
+      "ロ",
+      "ハ",
+      "ニ"
+    ],
+    "source": "answers",
+    "examId": "2024-lower",
+    "examLabel": "令和6年度 下期",
+    "examDate": "2024年10月27日",
+    "paper": "https://www.shiken.or.jp/construction/upload/20241027_co_second_q01.pdf",
+    "answers": "https://www.shiken.or.jp/construction/upload/20241027_co_second_a01.pdf"
+  },
+  {
+    "id": "R6L02",
+    "cat": "theory",
+    "topic": "電線抵抗の比",
+    "stem": "公式PDFの問2を開いて解答しよう。電線抵抗の比の理解を確認する問題です。",
+    "page": 5,
+    "a": 0,
+    "reason": "同じ材質ならRは長さ÷直径の二乗に比例。A/B=(20/40)×(3.2/1.6)²=2。",
+    "why": [
+      "長さ半分・断面積1/4なので2倍。",
+      "長さと面積の比を掛け合わせると3倍にはならない。",
+      "長さの違いを無視した面積比。",
+      "直径の二乗関係と長さの比からは5倍にならない。"
+    ],
+    "visual": {
+      "type": "flow",
+      "steps": [
+        "長さ比1/2",
+        "面積比1/4",
+        "抵抗比2"
+      ],
+      "caption": "解説図・原図と選択肢は公式PDF参照"
+    },
+    "number": 2,
+    "kind": "official",
+    "choices": [
+      "イ",
+      "ロ",
+      "ハ",
+      "ニ"
+    ],
+    "source": "answers",
+    "examId": "2024-lower",
+    "examLabel": "令和6年度 下期",
+    "examDate": "2024年10月27日",
+    "paper": "https://www.shiken.or.jp/construction/upload/20241027_co_second_q01.pdf",
+    "answers": "https://www.shiken.or.jp/construction/upload/20241027_co_second_a01.pdf"
+  },
+  {
+    "id": "R6L03",
+    "cat": "theory",
+    "topic": "接触抵抗とジュール熱",
+    "stem": "公式PDFの問3を開いて解答しよう。接触抵抗とジュール熱の理解を確認する問題です。",
+    "page": 5,
+    "a": 2,
+    "reason": "熱量I²Rt。20²×0.5×3600=720000J=720kJ。",
+    "why": [
+      "計算値の1/10。",
+      "電流を二乗した発熱量と一致しない。",
+      "720kJ。",
+      "抵抗0.5Ωを反映すると半分になる。"
+    ],
+    "visual": {
+      "type": "flow",
+      "steps": [
+        "400×0.5=200W",
+        "3600秒",
+        "720kJ"
+      ],
+      "caption": "解説図・原図と選択肢は公式PDF参照"
+    },
+    "number": 3,
+    "kind": "official",
+    "choices": [
+      "イ",
+      "ロ",
+      "ハ",
+      "ニ"
+    ],
+    "source": "answers",
+    "examId": "2024-lower",
+    "examLabel": "令和6年度 下期",
+    "examDate": "2024年10月27日",
+    "paper": "https://www.shiken.or.jp/construction/upload/20241027_co_second_q01.pdf",
+    "answers": "https://www.shiken.or.jp/construction/upload/20241027_co_second_a01.pdf"
+  },
+  {
+    "id": "R6L04",
+    "cat": "theory",
+    "topic": "コンデンサの交流波形",
+    "stem": "公式PDFの問4を開いて解答しよう。コンデンサの交流波形の理解を確認する問題です。",
+    "page": 5,
+    "a": 2,
+    "reason": "理想コンデンサでは電流は電圧の変化率に比例するため、正弦波なら電圧より90度進む。",
+    "why": [
+      "電流が電圧より遅れている。",
+      "抵抗負荷のように同位相になっている。",
+      "電流のピークが電圧より90度早い。",
+      "電流が電圧と反対位相。"
+    ],
+    "visual": {
+      "type": "flow",
+      "steps": [
+        "電圧の変化率",
+        "90度進む",
+        "ピークの位置を比較"
+      ],
+      "caption": "解説図・原図と選択肢は公式PDF参照"
+    },
+    "number": 4,
+    "kind": "official",
+    "choices": [
+      "イ",
+      "ロ",
+      "ハ",
+      "ニ"
+    ],
+    "source": "answers",
+    "examId": "2024-lower",
+    "examLabel": "令和6年度 下期",
+    "examDate": "2024年10月27日",
+    "paper": "https://www.shiken.or.jp/construction/upload/20241027_co_second_q01.pdf",
+    "answers": "https://www.shiken.or.jp/construction/upload/20241027_co_second_a01.pdf"
+  },
+  {
+    "id": "R6L05",
+    "cat": "theory",
+    "topic": "三相電動機の力率",
+    "stem": "公式PDFの問5を開いて解答しよう。三相電動機の力率の理解を確認する問題です。",
+    "page": 5,
+    "a": 3,
+    "reason": "電力量を時間で割り、kWからWに換算すると有効電力は1000×W/t（Wは問題中の電力量の数値）。三相の皮相電力は√3VI [VA]。百分率は電力量W×10⁵/(√3VIt)。",
+    "why": [
+      "三相線間電圧・線電流には係数√3を使う。",
+      "時間の位置と力率の分子分母が逆。",
+      "消費電力量と皮相電力の比が逆で時間も欠ける。",
+      "W×10⁵/(√3VIt)で単位換算と百分率が一致。"
+    ],
+    "visual": {
+      "type": "flow",
+      "steps": [
+        "電力量÷時間",
+        "三相皮相電力",
+        "×100で%"
+      ],
+      "caption": "解説図・原図と選択肢は公式PDF参照"
+    },
+    "number": 5,
+    "kind": "official",
+    "choices": [
+      "イ",
+      "ロ",
+      "ハ",
+      "ニ"
+    ],
+    "source": "answers",
+    "examId": "2024-lower",
+    "examLabel": "令和6年度 下期",
+    "examDate": "2024年10月27日",
+    "paper": "https://www.shiken.or.jp/construction/upload/20241027_co_second_q01.pdf",
+    "answers": "https://www.shiken.or.jp/construction/upload/20241027_co_second_a01.pdf"
+  },
+  {
+    "id": "R6L06",
+    "cat": "theory",
+    "topic": "分岐回路の電圧降下",
+    "stem": "公式PDFの問6を開いて解答しよう。分岐回路の電圧降下の理解を確認する問題です。",
+    "page": 6,
+    "a": 3,
+    "reason": "電源側a-bでは20A、b-cでは10A。往復の各区間の降下は4Vと2V。電源側電圧は99+6=105V。",
+    "why": [
+      "往復と分岐の電流が反映されていない。",
+      "a-b区間だけの4Vを足した値。",
+      "合計の降下は5Vではない。",
+      "99+2×0.1×20+2×0.1×10=105V。"
+    ],
+    "visual": {
+      "type": "flow",
+      "steps": [
+        "上流20A・下流10A",
+        "往復の抵抗",
+        "99+4+2"
+      ],
+      "caption": "解説図・原図と選択肢は公式PDF参照"
+    },
+    "number": 6,
+    "kind": "official",
+    "choices": [
+      "イ",
+      "ロ",
+      "ハ",
+      "ニ"
+    ],
+    "source": "answers",
+    "examId": "2024-lower",
+    "examLabel": "令和6年度 下期",
+    "examDate": "2024年10月27日",
+    "paper": "https://www.shiken.or.jp/construction/upload/20241027_co_second_q01.pdf",
+    "answers": "https://www.shiken.or.jp/construction/upload/20241027_co_second_a01.pdf"
+  },
+  {
+    "id": "R6L07",
+    "cat": "theory",
+    "topic": "単相3線と2線の電力損失",
+    "stem": "公式PDFの問7を開いて解答しよう。単相3線と2線の電力損失の理解を確認する問題です。",
+    "page": 6,
+    "a": 3,
+    "reason": "平衡した3線式では外線に10Aずつ・中性線0Aなので損失20W。2線式は両線20Aで80W、4倍。",
+    "why": [
+      "新しい損失÷元の損失の逆。",
+      "電流が2倍になると損失は低下しない。",
+      "I²Rなので電流2倍は損失4倍。",
+      "80÷20=4倍。"
+    ],
+    "visual": {
+      "type": "flow",
+      "steps": [
+        "3線式20W",
+        "2線式80W",
+        "比は4"
+      ],
+      "caption": "解説図・原図と選択肢は公式PDF参照"
+    },
+    "number": 7,
+    "kind": "official",
+    "choices": [
+      "イ",
+      "ロ",
+      "ハ",
+      "ニ"
+    ],
+    "source": "answers",
+    "examId": "2024-lower",
+    "examLabel": "令和6年度 下期",
+    "examDate": "2024年10月27日",
+    "paper": "https://www.shiken.or.jp/construction/upload/20241027_co_second_q01.pdf",
+    "answers": "https://www.shiken.or.jp/construction/upload/20241027_co_second_a01.pdf"
+  },
+  {
+    "id": "R6L08",
+    "cat": "law",
+    "topic": "許容電流と減少係数",
+    "stem": "公式PDFの問8を開いて解答しよう。許容電流と減少係数の理解を確認する問題です。",
+    "page": 6,
+    "a": 2,
+    "reason": "試験条件の基準許容電流は49A、指定の係数0.63を掛けると30.87A。近い選択肢は31A。",
+    "why": [
+      "基準値と指定係数の積ではない。",
+      "49×0.63は24Aにならない。",
+      "49×0.63≒31A。",
+      "係数を掛けていない基準値。"
+    ],
+    "visual": {
+      "type": "flow",
+      "steps": [
+        "基準表49A",
+        "係数0.63",
+        "30.87A"
+      ],
+      "caption": "解説図・原図と選択肢は公式PDF参照"
+    },
+    "number": 8,
+    "kind": "official",
+    "choices": [
+      "イ",
+      "ロ",
+      "ハ",
+      "ニ"
+    ],
+    "source": "answers",
+    "examId": "2024-lower",
+    "examLabel": "令和6年度 下期",
+    "examDate": "2024年10月27日",
+    "paper": "https://www.shiken.or.jp/construction/upload/20241027_co_second_q01.pdf",
+    "answers": "https://www.shiken.or.jp/construction/upload/20241027_co_second_a01.pdf",
+    "authority": [
+      "https://www.meti.go.jp/policy/safety_security/industrial_safety/sangyo/electric/files/20241022-2.pdf",
+      "電気設備の技術基準の解釈（令和6年度）"
+    ]
+  },
+  {
+    "id": "R6L11",
+    "cat": "tools",
+    "topic": "プルボックスの用途",
+    "stem": "公式PDFの問11を開いて解答しよう。プルボックスの用途の理解を確認する問題です。",
+    "page": 7,
+    "a": 1,
+    "reason": "多数の管が集まる場所で電線を引き入れやすくするための箱がプルボックス。分電盤や器具取付箱とは役割が異なる。",
+    "why": [
+      "分岐回路の保護・分配が主な役割。",
+      "通線時の中継となる箱。",
+      "照明器具等の支持に関連する部品。",
+      "スイッチを収める箱。"
+    ],
+    "visual": {
+      "type": "flow",
+      "steps": [
+        "多数の管",
+        "通線の中継",
+        "プルボックス"
+      ],
+      "caption": "解説図・原図と選択肢は公式PDF参照"
+    },
+    "number": 11,
+    "kind": "official",
+    "choices": [
+      "イ",
+      "ロ",
+      "ハ",
+      "ニ"
+    ],
+    "source": "answers",
+    "examId": "2024-lower",
+    "examLabel": "令和6年度 下期",
+    "examDate": "2024年10月27日",
+    "paper": "https://www.shiken.or.jp/construction/upload/20241027_co_second_q01.pdf",
+    "answers": "https://www.shiken.or.jp/construction/upload/20241027_co_second_a01.pdf"
+  },
+  {
+    "id": "R6L12",
+    "cat": "tools",
+    "topic": "CVケーブルの絶縁材料",
+    "stem": "公式PDFの問12を開いて解答しよう。CVケーブルの絶縁材料の理解を確認する問題です。",
+    "page": 7,
+    "a": 2,
+    "reason": "CVケーブルの架橋ポリエチレン絶縁体の最高許容温度は、一般の試験基準では90℃。ビニル絶縁とは耐熱性が異なる。",
+    "why": [
+      "通常のビニル絶縁の代表的な温度。",
+      "CV絶縁体の試験値ではない。",
+      "90℃。",
+      "短絡時などの条件とは区別する。"
+    ],
+    "visual": {
+      "type": "flow",
+      "steps": [
+        "CVのC：架橋ポリエチレン",
+        "絶縁体に注目",
+        "90℃"
+      ],
+      "caption": "解説図・原図と選択肢は公式PDF参照"
+    },
+    "number": 12,
+    "kind": "official",
+    "choices": [
+      "イ",
+      "ロ",
+      "ハ",
+      "ニ"
+    ],
+    "source": "answers",
+    "examId": "2024-lower",
+    "examLabel": "令和6年度 下期",
+    "examDate": "2024年10月27日",
+    "paper": "https://www.shiken.or.jp/construction/upload/20241027_co_second_q01.pdf",
+    "answers": "https://www.shiken.or.jp/construction/upload/20241027_co_second_a01.pdf"
+  },
+  {
+    "id": "R6L13",
+    "cat": "tools",
+    "topic": "ノックアウトパンチャ",
+    "stem": "公式PDFの問13を開いて解答しよう。ノックアウトパンチャの理解を確認する問題です。",
+    "page": 7,
+    "a": 0,
+    "reason": "金属製の盤や箱に円形の穴を加工する工具。圧着・コンクリート穿孔・曲げとは用途が異なる。",
+    "why": [
+      "金属箱の穴加工用。",
+      "電線の圧着には圧着工具を使う。",
+      "コンクリート用の穿孔工具と異なる。",
+      "管の曲げ用ではない。"
+    ],
+    "visual": {
+      "type": "flow",
+      "steps": [
+        "金属板",
+        "円形の穴",
+        "パンチャ"
+      ],
+      "caption": "解説図・原図と選択肢は公式PDF参照"
+    },
+    "number": 13,
+    "kind": "official",
+    "choices": [
+      "イ",
+      "ロ",
+      "ハ",
+      "ニ"
+    ],
+    "source": "answers",
+    "examId": "2024-lower",
+    "examLabel": "令和6年度 下期",
+    "examDate": "2024年10月27日",
+    "paper": "https://www.shiken.or.jp/construction/upload/20241027_co_second_q01.pdf",
+    "answers": "https://www.shiken.or.jp/construction/upload/20241027_co_second_a01.pdf"
+  },
+  {
+    "id": "R6L14",
+    "cat": "theory",
+    "topic": "誘導電動機の同期速度",
+    "stem": "公式PDFの問14を開いて解答しよう。誘導電動機の同期速度の理解を確認する問題です。",
+    "page": 7,
+    "a": 1,
+    "reason": "同期速度120f/p=120×60÷6=1200min⁻¹。実際の誘導電動機はすべり分わずかに遅いが最も近いのは1200。",
+    "why": [
+      "12極の同期速度。",
+      "6極60Hzの同期速度。",
+      "4極の同期速度。",
+      "2極の同期速度。"
+    ],
+    "visual": {
+      "type": "flow",
+      "steps": [
+        "周波数60Hz",
+        "極数6",
+        "1200回/分"
+      ],
+      "caption": "解説図・原図と選択肢は公式PDF参照"
+    },
+    "number": 14,
+    "kind": "official",
+    "choices": [
+      "イ",
+      "ロ",
+      "ハ",
+      "ニ"
+    ],
+    "source": "answers",
+    "examId": "2024-lower",
+    "examLabel": "令和6年度 下期",
+    "examDate": "2024年10月27日",
+    "paper": "https://www.shiken.or.jp/construction/upload/20241027_co_second_q01.pdf",
+    "answers": "https://www.shiken.or.jp/construction/upload/20241027_co_second_a01.pdf"
+  },
+  {
+    "id": "R6L16",
+    "cat": "tools",
+    "topic": "EM-EEFケーブル",
+    "stem": "公式PDFの問16を開いて解答しよう。EM-EEFケーブルの理解を確認する問題です。",
+    "page": 7,
+    "a": 2,
+    "reason": "示されたEEF/Fの印字はポリエチレン絶縁・耐燃性ポリエチレンシースの平形ケーブルを識別する手掛かり。",
+    "why": [
+      "無機絶縁のMIとは異なる。",
+      "ビニル絶縁・ビニルシースのVVFではない。",
+      "EM-EEFの絶縁・シース材料に一致。",
+      "架橋ポリエチレン絶縁・ビニルシースのCVではない。"
+    ],
+    "visual": {
+      "type": "flow",
+      "steps": [
+        "表面のEEF表示",
+        "耐燃性材料",
+        "平形ケーブル"
+      ],
+      "caption": "解説図・原図と選択肢は公式PDF参照"
+    },
+    "number": 16,
+    "kind": "official",
+    "choices": [
+      "イ",
+      "ロ",
+      "ハ",
+      "ニ"
+    ],
+    "source": "answers",
+    "examId": "2024-lower",
+    "examLabel": "令和6年度 下期",
+    "examDate": "2024年10月27日",
+    "paper": "https://www.shiken.or.jp/construction/upload/20241027_co_second_q01.pdf",
+    "answers": "https://www.shiken.or.jp/construction/upload/20241027_co_second_a01.pdf"
+  },
+  {
+    "id": "R6L17",
+    "cat": "tools",
+    "topic": "電磁開閉器の熱動継電器",
+    "stem": "公式PDFの問17を開いて解答しよう。電磁開閉器の熱動継電器の理解を確認する問題です。",
+    "page": 8,
+    "a": 3,
+    "reason": "写真の下側の円で囲まれた部分は熱動継電器。電動機の過負荷を検知する役割で上の電磁接触器と組み合わされる。",
+    "why": [
+      "漏れ電流を知らせる機器とは役割が違う。",
+      "写真の上部側が電磁接触器。",
+      "漏電を検出して遮断する器具とは異なる。",
+      "過負荷保護のための熱動継電器。"
+    ],
+    "visual": {
+      "type": "flow",
+      "steps": [
+        "上は接触器",
+        "下は熱動継電器",
+        "過負荷の検知"
+      ],
+      "caption": "解説図・原図と選択肢は公式PDF参照"
+    },
+    "number": 17,
+    "kind": "official",
+    "choices": [
+      "イ",
+      "ロ",
+      "ハ",
+      "ニ"
+    ],
+    "source": "answers",
+    "examId": "2024-lower",
+    "examLabel": "令和6年度 下期",
+    "examDate": "2024年10月27日",
+    "paper": "https://www.shiken.or.jp/construction/upload/20241027_co_second_q01.pdf",
+    "answers": "https://www.shiken.or.jp/construction/upload/20241027_co_second_a01.pdf"
+  },
+  {
+    "id": "R6L18",
+    "cat": "tools",
+    "topic": "手動油圧式圧着工具",
+    "stem": "公式PDFの問18を開いて解答しよう。手動油圧式圧着工具の理解を確認する問題です。",
+    "page": 8,
+    "a": 0,
+    "reason": "写真は手動の油圧機構をもつ圧着器。先端の形とハンドルが識別の手掛かり。",
+    "why": [
+      "端子などを圧着する器具。",
+      "切断刃を備えたカッタではない。",
+      "金属板の穴加工用パンチャではない。",
+      "圧縮接続用工具とは識別する。"
+    ],
+    "visual": {
+      "type": "flow",
+      "steps": [
+        "油圧機構",
+        "先端形状",
+        "圧着器"
+      ],
+      "caption": "解説図・原図と選択肢は公式PDF参照"
+    },
+    "number": 18,
+    "kind": "official",
+    "choices": [
+      "イ",
+      "ロ",
+      "ハ",
+      "ニ"
+    ],
+    "source": "answers",
+    "examId": "2024-lower",
+    "examLabel": "令和6年度 下期",
+    "examDate": "2024年10月27日",
+    "paper": "https://www.shiken.or.jp/construction/upload/20241027_co_second_q01.pdf",
+    "answers": "https://www.shiken.or.jp/construction/upload/20241027_co_second_a01.pdf"
+  },
+  {
+    "id": "R6L24",
+    "cat": "tools",
+    "topic": "回路計の交流電圧レンジ",
+    "stem": "公式PDFの問24を開いて解答しよう。回路計の交流電圧レンジの理解を確認する問題です。",
+    "page": 9,
+    "a": 2,
+    "reason": "選択されたレンジはACV 250。電圧・電流用の0〜250目盛で読む値は205V。",
+    "why": [
+      "選択レンジが直流ではない。",
+      "抵抗用の上段目盛は使用しない。",
+      "交流205V。",
+      "直流電流レンジではない。"
+    ],
+    "visual": {
+      "type": "flow",
+      "steps": [
+        "ACV 250",
+        "0〜250目盛",
+        "205V"
+      ],
+      "caption": "解説図・原図と選択肢は公式PDF参照"
+    },
+    "number": 24,
+    "kind": "official",
+    "choices": [
+      "イ",
+      "ロ",
+      "ハ",
+      "ニ"
+    ],
+    "source": "answers",
+    "examId": "2024-lower",
+    "examLabel": "令和6年度 下期",
+    "examDate": "2024年10月27日",
+    "paper": "https://www.shiken.or.jp/construction/upload/20241027_co_second_q01.pdf",
+    "answers": "https://www.shiken.or.jp/construction/upload/20241027_co_second_a01.pdf"
+  },
+  {
+    "id": "R6L25",
+    "cat": "tools",
+    "topic": "絶縁抵抗計の測定原理",
+    "stem": "公式PDFの問25を開いて解答しよう。絶縁抵抗計の測定原理の理解を確認する問題です。",
+    "page": 9,
+    "a": 2,
+    "reason": "絶縁抵抗計は直流の測定電圧を用いて絶縁状態を調べる。交流の出力電圧とする説明が誤り。",
+    "why": [
+      "表示形式にはデジタル・指針式がある。",
+      "電池式の機器では電池状態が重要。",
+      "定格測定電圧は直流。",
+      "対象機器に適合した測定条件が必要。"
+    ],
+    "visual": {
+      "type": "flow",
+      "steps": [
+        "絶縁状態",
+        "直流測定電圧",
+        "対象に合う機器"
+      ],
+      "caption": "解説図・原図と選択肢は公式PDF参照"
+    },
+    "number": 25,
+    "kind": "official",
+    "choices": [
+      "イ",
+      "ロ",
+      "ハ",
+      "ニ"
+    ],
+    "source": "answers",
+    "examId": "2024-lower",
+    "examLabel": "令和6年度 下期",
+    "examDate": "2024年10月27日",
+    "paper": "https://www.shiken.or.jp/construction/upload/20241027_co_second_q01.pdf",
+    "answers": "https://www.shiken.or.jp/construction/upload/20241027_co_second_a01.pdf"
+  },
+  {
+    "id": "R6L26",
+    "cat": "law",
+    "topic": "300V超の低圧電路と接地",
+    "stem": "公式PDFの問26を開いて解答しよう。300V超の低圧電路と接地の理解を確認する問題です。",
+    "page": 10,
+    "a": 0,
+    "reason": "試験の条件では絶縁抵抗0.4MΩ以上、C種接地の抵抗10Ω以下。0.5秒以内の地絡遮断による緩和条件には該当しない。",
+    "why": [
+      "0.4MΩ・C種・10Ω。",
+      "500Ωへの緩和には条件がある。",
+      "300Vを超えるので0.2MΩ・D種ではない。",
+      "C種が必要で500Ωへの緩和にも該当しない。"
+    ],
+    "visual": {
+      "type": "flow",
+      "steps": [
+        "使用電圧300V超",
+        "絶縁0.4MΩ以上",
+        "C種10Ω以下"
+      ],
+      "caption": "解説図・原図と選択肢は公式PDF参照"
+    },
+    "number": 26,
+    "kind": "official",
+    "choices": [
+      "イ",
+      "ロ",
+      "ハ",
+      "ニ"
+    ],
+    "source": "answers",
+    "examId": "2024-lower",
+    "examLabel": "令和6年度 下期",
+    "examDate": "2024年10月27日",
+    "paper": "https://www.shiken.or.jp/construction/upload/20241027_co_second_q01.pdf",
+    "answers": "https://www.shiken.or.jp/construction/upload/20241027_co_second_a01.pdf",
+    "authority": [
+      "https://www.meti.go.jp/policy/safety_security/industrial_safety/sangyo/electric/files/20241022-2.pdf",
+      "電気設備の技術基準の解釈（令和6年度）"
+    ]
+  },
+  {
+    "id": "R6L27",
+    "cat": "tools",
+    "topic": "単相3線の漏れ電流",
+    "stem": "公式PDFの問27を開いて解答しよう。単相3線の漏れ電流の理解を確認する問題です。",
+    "page": 10,
+    "a": 2,
+    "reason": "外線2本と中性線を合わせた電流のベクトル和は、正常なら0。漏れ電流を見分けるために回路の全3線を対象とする図を選ぶ。",
+    "why": [
+      "外線1本が対象から外れている。",
+      "中性線が外れている。",
+      "全3線をまとめて回路電流の差を見ている。",
+      "中性線のみでは負荷の不平衡電流も現れる。"
+    ],
+    "visual": {
+      "type": "flow",
+      "steps": [
+        "外線2本と中性線",
+        "電流の和",
+        "漏れの差"
+      ],
+      "caption": "解説図・原図と選択肢は公式PDF参照"
+    },
+    "number": 27,
+    "kind": "official",
+    "choices": [
+      "イ",
+      "ロ",
+      "ハ",
+      "ニ"
+    ],
+    "source": "answers",
+    "examId": "2024-lower",
+    "examLabel": "令和6年度 下期",
+    "examDate": "2024年10月27日",
+    "paper": "https://www.shiken.or.jp/construction/upload/20241027_co_second_q01.pdf",
+    "answers": "https://www.shiken.or.jp/construction/upload/20241027_co_second_a01.pdf"
+  },
+  {
+    "id": "R6L30",
+    "cat": "law",
+    "topic": "交流の電圧区分",
+    "stem": "公式PDFの問30を開いて解答しよう。交流の電圧区分の理解を確認する問題です。",
+    "page": 10,
+    "a": 1,
+    "reason": "交流の低圧は600V以下、高圧は600V超7000V以下。750Vは直流の低圧上限との混同に注意。",
+    "why": [
+      "高圧上限は10000Vではない。",
+      "低圧600V以下、高圧600V超7000V以下。",
+      "750Vは交流低圧上限ではない。",
+      "高圧上限は正しいが低圧の境界が違う。"
+    ],
+    "visual": {
+      "type": "flow",
+      "steps": [
+        "交流600V",
+        "交流7000V",
+        "直流750Vと区別"
+      ],
+      "caption": "解説図・原図と選択肢は公式PDF参照"
+    },
+    "number": 30,
+    "kind": "official",
+    "choices": [
+      "イ",
+      "ロ",
+      "ハ",
+      "ニ"
+    ],
+    "source": "answers",
+    "examId": "2024-lower",
+    "examLabel": "令和6年度 下期",
+    "examDate": "2024年10月27日",
+    "paper": "https://www.shiken.or.jp/construction/upload/20241027_co_second_q01.pdf",
+    "answers": "https://www.shiken.or.jp/construction/upload/20241027_co_second_a01.pdf",
+    "authority": [
+      "https://laws.e-gov.go.jp/law/409M50000400052",
+      "電気設備に関する技術基準を定める省令"
+    ]
+  }
+]);

@@ -21,4 +21,5 @@ const u=harness();u.click({action:'start',mode:'official-set',id:'2026-upper'});
 const linked=harness('#q=U01');linked.click({action:'select',index:'0'});linked.click({action:'grade'});assert(linked.html().includes('material-resistance.html'));
 const v=harness();v.click({action:'start',mode:'official-set',id:'2025-lower'});assert.equal(v.record().session.ids.length,data.items.filter(q=>q.examId==='2025-lower').length);assert(v.record().session.ids.every(id=>id.startsWith('V')));
 const r7u=harness();r7u.click({action:'start',mode:'official-set',id:'2025-upper'});assert.equal(r7u.record().session.ids.length,data.items.filter(q=>q.examId==='2025-upper').length);assert(r7u.record().session.ids.every(id=>id.startsWith('R7U')));
+const r6l=harness();r6l.click({action:'start',mode:'official-set',id:'2024-lower'});assert.equal(r6l.record().session.ids.length,data.items.filter(q=>q.examId==='2024-lower').length);assert(r6l.record().session.ids.every(id=>id.startsWith('R6L')));
 console.log('App rendering/answers/wrong answers/bookmarks: '+data.items.length+' questions; official set and deep link resume verified.');
