@@ -4211,5 +4211,694 @@ OFF.push(...[
       "https://laws.e-gov.go.jp/law/409M50000400052",
       "電気設備に関する技術基準を定める省令"
     ]
+  },
+
+  {
+    "id": "R6U01",
+    "cat": "theory",
+    "topic": "並列回路と抵抗の電力",
+    "stem": "公式PDFの問1を開いて解答しよう。並列回路と抵抗の電力の理解を確認する問題です。",
+    "page": 5,
+    "a": 1,
+    "reason": "並列20Ωと30Ωは12Ω。8Ωと直列なので全体20Ω、電流10A。8Ωの消費電力は10²×8＝800W。",
+    "why": [
+      "電流10Aと8Ωで計算すると200Wにはならない。",
+      "10²×8＝800W。",
+      "1200Wは並列部分全体の消費電力。",
+      "2000Wは回路全体の消費電力。"
+    ],
+    "visual": {
+      "type": "flow",
+      "steps": [
+        "並列12Ω",
+        "全体20Ω",
+        "8Ωの電力800W"
+      ],
+      "caption": "解説図・原図と選択肢は公式PDF参照"
+    },
+    "number": 1,
+    "kind": "official",
+    "choices": [
+      "イ",
+      "ロ",
+      "ハ",
+      "ニ"
+    ],
+    "source": "answers",
+    "examId": "2024-upper",
+    "examLabel": "令和6年度 上期",
+    "examDate": "2024年5月26日",
+    "paper": "https://www.shiken.or.jp/construction/upload/20240526_co_second_q01.pdf",
+    "answers": "https://www.shiken.or.jp/construction/upload/20240526_co_second_a01.pdf"
+  },
+  {
+    "id": "R6U02",
+    "cat": "theory",
+    "topic": "抵抗率と導線の断面積",
+    "stem": "公式PDFの問2を開いて解答しよう。抵抗率と導線の断面積の理解を確認する問題です。",
+    "page": 5,
+    "a": 2,
+    "reason": "抵抗R＝ρL/Aよりρ＝RA/L。直径D mmの円の断面積はπD²/(4×10⁶) m²。",
+    "why": [
+      "直径の二乗とmm²からm²への換算が不足。",
+      "長さを二乗せず、円面積の4も必要。",
+      "円の断面積をm²に直してRA/Lに代入。",
+      "直径と長さの次数が違う。"
+    ],
+    "visual": {
+      "type": "flow",
+      "steps": [
+        "直径→面積",
+        "mm²→m²",
+        "ρ＝RA/L"
+      ],
+      "caption": "解説図・原図と選択肢は公式PDF参照"
+    },
+    "number": 2,
+    "kind": "official",
+    "choices": [
+      "イ",
+      "ロ",
+      "ハ",
+      "ニ"
+    ],
+    "source": "answers",
+    "examId": "2024-upper",
+    "examLabel": "令和6年度 上期",
+    "examDate": "2024年5月26日",
+    "paper": "https://www.shiken.or.jp/construction/upload/20240526_co_second_q01.pdf",
+    "answers": "https://www.shiken.or.jp/construction/upload/20240526_co_second_a01.pdf"
+  },
+  {
+    "id": "R6U03",
+    "cat": "theory",
+    "topic": "接触抵抗の発熱",
+    "stem": "公式PDFの問3を開いて解答しよう。接触抵抗の発熱の理解を確認する問題です。",
+    "page": 5,
+    "a": 3,
+    "reason": "電力は15²×0.2＝45W。1時間は3600秒なので45×3600＝162000J＝162kJ。",
+    "why": [
+      "1時間の発熱量として小さすぎる。",
+      "45は発熱電力Wの値。熱量は秒を掛ける。",
+      "3600秒と45Wを掛けると162kJ。",
+      "162kJが発生する。"
+    ],
+    "visual": {
+      "type": "flow",
+      "steps": [
+        "I²R＝45W",
+        "3600秒",
+        "162kJ"
+      ],
+      "caption": "解説図・原図と選択肢は公式PDF参照"
+    },
+    "number": 3,
+    "kind": "official",
+    "choices": [
+      "イ",
+      "ロ",
+      "ハ",
+      "ニ"
+    ],
+    "source": "answers",
+    "examId": "2024-upper",
+    "examLabel": "令和6年度 上期",
+    "examDate": "2024年5月26日",
+    "paper": "https://www.shiken.or.jp/construction/upload/20240526_co_second_q01.pdf",
+    "answers": "https://www.shiken.or.jp/construction/upload/20240526_co_second_a01.pdf"
+  },
+  {
+    "id": "R6U04",
+    "cat": "theory",
+    "topic": "三相交流の力率",
+    "stem": "公式PDFの問4を開いて解答しよう。三相交流の力率の理解を確認する問題です。",
+    "page": 5,
+    "a": 0,
+    "reason": "三相の皮相電力は√3VI [VA]。P[kW]をWに変えて割り、百分率にするのでP×10⁵/(√3VI)。",
+    "why": [
+      "分母に√3VI、kW→W、百分率の換算。",
+      "√3は皮相電力の側に必要。",
+      "有効電力と皮相電力の比が逆。",
+      "力率の比が逆で√3の位置も違う。"
+    ],
+    "visual": {
+      "type": "flow",
+      "steps": [
+        "√3VI",
+        "kW→W",
+        "×100"
+      ],
+      "caption": "解説図・原図と選択肢は公式PDF参照"
+    },
+    "number": 4,
+    "kind": "official",
+    "choices": [
+      "イ",
+      "ロ",
+      "ハ",
+      "ニ"
+    ],
+    "source": "answers",
+    "examId": "2024-upper",
+    "examLabel": "令和6年度 上期",
+    "examDate": "2024年5月26日",
+    "paper": "https://www.shiken.or.jp/construction/upload/20240526_co_second_q01.pdf",
+    "answers": "https://www.shiken.or.jp/construction/upload/20240526_co_second_a01.pdf"
+  },
+  {
+    "id": "R6U05",
+    "cat": "theory",
+    "topic": "三相Y結線の線電流",
+    "stem": "公式PDFの問5を開いて解答しよう。三相Y結線の線電流の理解を確認する問題です。",
+    "page": 5,
+    "a": 1,
+    "reason": "平衡Y結線で相電圧は200/√3 V、相抵抗10Ωなので線電流は200/(√3×10)≒11.6A。",
+    "why": [
+      "相電圧を正しく求めると8.3Aにはならない。",
+      "相電圧約115.6V÷10Ω。",
+      "相電圧を線間電圧から求め直そう。",
+      "200Vをそのまま10Ωで割るのはΔ結線の相電流。"
+    ],
+    "visual": {
+      "type": "flow",
+      "steps": [
+        "線間200V",
+        "相電圧÷√3",
+        "線電流11.6A"
+      ],
+      "caption": "解説図・原図と選択肢は公式PDF参照"
+    },
+    "number": 5,
+    "kind": "official",
+    "choices": [
+      "イ",
+      "ロ",
+      "ハ",
+      "ニ"
+    ],
+    "source": "answers",
+    "examId": "2024-upper",
+    "examLabel": "令和6年度 上期",
+    "examDate": "2024年5月26日",
+    "paper": "https://www.shiken.or.jp/construction/upload/20240526_co_second_q01.pdf",
+    "answers": "https://www.shiken.or.jp/construction/upload/20240526_co_second_a01.pdf"
+  },
+  {
+    "id": "R6U06",
+    "cat": "theory",
+    "topic": "単相2線式の電圧降下",
+    "stem": "公式PDFの問6を開いて解答しよう。単相2線式の電圧降下の理解を確認する問題です。",
+    "page": 6,
+    "a": 0,
+    "reason": "負荷電流2000/100＝20A。往復16mの抵抗は3.2×16/1000＝0.0512Ω。電圧降下1.024V。",
+    "why": [
+      "20×0.0512＝約1V。",
+      "往復抵抗を計算すると約1V。",
+      "配線長と負荷電流から約1Vになる。",
+      "負荷全体の電圧と混同しない。"
+    ],
+    "visual": {
+      "type": "flow",
+      "steps": [
+        "往復16m",
+        "0.0512Ω",
+        "約1V"
+      ],
+      "caption": "解説図・原図と選択肢は公式PDF参照"
+    },
+    "number": 6,
+    "kind": "official",
+    "choices": [
+      "イ",
+      "ロ",
+      "ハ",
+      "ニ"
+    ],
+    "source": "answers",
+    "examId": "2024-upper",
+    "examLabel": "令和6年度 上期",
+    "examDate": "2024年5月26日",
+    "paper": "https://www.shiken.or.jp/construction/upload/20240526_co_second_q01.pdf",
+    "answers": "https://www.shiken.or.jp/construction/upload/20240526_co_second_a01.pdf"
+  },
+  {
+    "id": "R6U07",
+    "cat": "theory",
+    "topic": "単相3線式の配線損失",
+    "stem": "公式PDFの問7を開いて解答しよう。単相3線式の配線損失の理解を確認する問題です。",
+    "page": 6,
+    "a": 0,
+    "reason": "上下の負荷電流は等しいので中性線に電流が流れない。外線2本で15²×0.1×2＝45W。",
+    "why": [
+      "外線2本の損失合計45W。",
+      "中性線の電流は0A。",
+      "同じ損失を二重に数えない。",
+      "3線に30Aが流れるわけではない。"
+    ],
+    "visual": {
+      "type": "flow",
+      "steps": [
+        "負荷平衡",
+        "中性線0A",
+        "45W"
+      ],
+      "caption": "解説図・原図と選択肢は公式PDF参照"
+    },
+    "number": 7,
+    "kind": "official",
+    "choices": [
+      "イ",
+      "ロ",
+      "ハ",
+      "ニ"
+    ],
+    "source": "answers",
+    "examId": "2024-upper",
+    "examLabel": "令和6年度 上期",
+    "examDate": "2024年5月26日",
+    "paper": "https://www.shiken.or.jp/construction/upload/20240526_co_second_q01.pdf",
+    "answers": "https://www.shiken.or.jp/construction/upload/20240526_co_second_a01.pdf"
+  },
+  {
+    "id": "R6U11",
+    "cat": "tools",
+    "topic": "アウトレットボックスの用途",
+    "stem": "公式PDFの問11を開いて解答しよう。アウトレットボックスの用途の理解を確認する問題です。",
+    "page": 7,
+    "a": 2,
+    "reason": "アウトレットボックスは管の引込・接続や器具取付位置などで使う箱。複数の遮断器を収めるのは分電盤など。",
+    "why": [
+      "電線の引込みのための箱として使う。",
+      "接続部を収める用途がある。",
+      "遮断器を集める目的の箱は分電盤。",
+      "器具に必要な電線を出す場所にも使う。"
+    ],
+    "visual": {
+      "type": "flow",
+      "steps": [
+        "引込",
+        "接続",
+        "分電盤と区別"
+      ],
+      "caption": "解説図・原図と選択肢は公式PDF参照"
+    },
+    "number": 11,
+    "kind": "official",
+    "choices": [
+      "イ",
+      "ロ",
+      "ハ",
+      "ニ"
+    ],
+    "source": "answers",
+    "examId": "2024-upper",
+    "examLabel": "令和6年度 上期",
+    "examDate": "2024年5月26日",
+    "paper": "https://www.shiken.or.jp/construction/upload/20240526_co_second_q01.pdf",
+    "answers": "https://www.shiken.or.jp/construction/upload/20240526_co_second_a01.pdf"
+  },
+  {
+    "id": "R6U12",
+    "cat": "tools",
+    "topic": "IV電線の絶縁物の許容温度",
+    "stem": "公式PDFの問12を開いて解答しよう。IV電線の絶縁物の許容温度の理解を確認する問題です。",
+    "page": 7,
+    "a": 1,
+    "reason": "この試験で扱う一般的な600V IVのビニル絶縁物の最高許容温度は60℃。耐熱タイプや他の絶縁材料と区別する。",
+    "why": [
+      "45℃はこの電線の最高許容温度ではない。",
+      "一般的なIVは60℃。",
+      "別の耐熱仕様と混同しない。",
+      "耐熱絶縁材料と区別する。"
+    ],
+    "visual": {
+      "type": "flow",
+      "steps": [
+        "IV",
+        "ビニル絶縁",
+        "60℃"
+      ],
+      "caption": "解説図・原図と選択肢は公式PDF参照"
+    },
+    "number": 12,
+    "kind": "official",
+    "choices": [
+      "イ",
+      "ロ",
+      "ハ",
+      "ニ"
+    ],
+    "source": "answers",
+    "examId": "2024-upper",
+    "examLabel": "令和6年度 上期",
+    "examDate": "2024年5月26日",
+    "paper": "https://www.shiken.or.jp/construction/upload/20240526_co_second_q01.pdf",
+    "answers": "https://www.shiken.or.jp/construction/upload/20240526_co_second_a01.pdf",
+    "authority": [
+      "https://www.swcc.co.jp/sfcc/products/detail/sfcc001_2028.html",
+      "SFCC IV・HIV製品仕様"
+    ]
+  },
+  {
+    "id": "R6U13",
+    "cat": "tools",
+    "topic": "合成樹脂管用の工具の識別",
+    "stem": "公式PDFの問13を開いて解答しよう。合成樹脂管用の工具の識別の理解を確認する問題です。",
+    "page": 7,
+    "a": 3,
+    "reason": "樹脂管の切断・端部処理・加熱による曲げに対応する工具の名称を区別する。圧着工具は電線接続用、金属管用パイプベンダは別の用途。",
+    "why": [
+      "圧着工具は電線接続のための工具。",
+      "電工ナイフ・金属管用ベンダではこの組合せにならない。",
+      "圧着工具は管の加工には使わない。",
+      "樹脂管用カッタ・面取器・トーチランプに対応する。"
+    ],
+    "visual": {
+      "type": "flow",
+      "steps": [
+        "樹脂管の切断",
+        "端部処理",
+        "熱による曲げ"
+      ],
+      "caption": "解説図・原図と選択肢は公式PDF参照"
+    },
+    "number": 13,
+    "kind": "official",
+    "choices": [
+      "イ",
+      "ロ",
+      "ハ",
+      "ニ"
+    ],
+    "source": "answers",
+    "examId": "2024-upper",
+    "examLabel": "令和6年度 上期",
+    "examDate": "2024年5月26日",
+    "paper": "https://www.shiken.or.jp/construction/upload/20240526_co_second_q01.pdf",
+    "answers": "https://www.shiken.or.jp/construction/upload/20240526_co_second_a01.pdf"
+  },
+  {
+    "id": "R6U14",
+    "cat": "theory",
+    "topic": "スターデルタ始動の原理",
+    "stem": "公式PDFの問14を開いて解答しよう。スターデルタ始動の原理の理解を確認する問題です。",
+    "page": 7,
+    "a": 1,
+    "reason": "対応する三相電動機では始動時をY結線として巻線にかかる電圧を下げる。直接Δ始動に比べ始動電流・始動トルクが小さくなる。",
+    "why": [
+      "始動時間が必ず短くなる方式ではない。",
+      "始動電流を抑えるのが目的。",
+      "始動トルクも小さくなる。",
+      "巻線電圧は線間電圧より小さくなる。"
+    ],
+    "visual": {
+      "type": "flow",
+      "steps": [
+        "始動時Y",
+        "巻線電圧低下",
+        "始動電流低下"
+      ],
+      "caption": "解説図・原図と選択肢は公式PDF参照"
+    },
+    "number": 14,
+    "kind": "official",
+    "choices": [
+      "イ",
+      "ロ",
+      "ハ",
+      "ニ"
+    ],
+    "source": "answers",
+    "examId": "2024-upper",
+    "examLabel": "令和6年度 上期",
+    "examDate": "2024年5月26日",
+    "paper": "https://www.shiken.or.jp/construction/upload/20240526_co_second_q01.pdf",
+    "answers": "https://www.shiken.or.jp/construction/upload/20240526_co_second_a01.pdf"
+  },
+  {
+    "id": "R6U15",
+    "cat": "tools",
+    "topic": "組み合わせる電気機器",
+    "stem": "公式PDFの問15を開いて解答しよう。組み合わせる電気機器の理解を確認する問題です。",
+    "page": 7,
+    "a": 0,
+    "reason": "ネオン変圧器はネオン管などに対応する専用機器で、高圧水銀灯の安定器とは用途が異なる。",
+    "why": [
+      "ネオン変圧器と水銀灯は用途が合わない。",
+      "明暗に応じ照明を制御する組合せ。",
+      "零相変流器の検出と漏電警報器の組合せ。",
+      "対応する三相かご形誘導電動機の始動装置。"
+    ],
+    "visual": {
+      "type": "flow",
+      "steps": [
+        "用途を確認",
+        "専用機器",
+        "適合する負荷"
+      ],
+      "caption": "解説図・原図と選択肢は公式PDF参照"
+    },
+    "number": 15,
+    "kind": "official",
+    "choices": [
+      "イ",
+      "ロ",
+      "ハ",
+      "ニ"
+    ],
+    "source": "answers",
+    "examId": "2024-upper",
+    "examLabel": "令和6年度 上期",
+    "examDate": "2024年5月26日",
+    "paper": "https://www.shiken.or.jp/construction/upload/20240526_co_second_q01.pdf",
+    "answers": "https://www.shiken.or.jp/construction/upload/20240526_co_second_a01.pdf"
+  },
+  {
+    "id": "R6U16",
+    "cat": "tools",
+    "topic": "ケーブルラックの写真識別",
+    "stem": "公式PDFの問16を開いて解答しよう。ケーブルラックの写真識別の理解を確認する問題です。",
+    "page": 7,
+    "a": 1,
+    "reason": "写真に見えるはしご状の構造は、多数のケーブルを載せて支持するケーブルラック。",
+    "why": [
+      "金属ダクトは箱状・覆いのある通路。",
+      "はしご状のケーブル支持材。",
+      "ライティングダクトは照明の電源供給用。",
+      "金属製線ぴは小型の配線用通路。"
+    ],
+    "visual": {
+      "type": "flow",
+      "steps": [
+        "はしご状",
+        "複数ケーブル",
+        "ラック"
+      ],
+      "caption": "解説図・原図と選択肢は公式PDF参照"
+    },
+    "number": 16,
+    "kind": "official",
+    "choices": [
+      "イ",
+      "ロ",
+      "ハ",
+      "ニ"
+    ],
+    "source": "answers",
+    "examId": "2024-upper",
+    "examLabel": "令和6年度 上期",
+    "examDate": "2024年5月26日",
+    "paper": "https://www.shiken.or.jp/construction/upload/20240526_co_second_q01.pdf",
+    "answers": "https://www.shiken.or.jp/construction/upload/20240526_co_second_a01.pdf"
+  },
+  {
+    "id": "R6U17",
+    "cat": "tools",
+    "topic": "線付防水ソケットの写真識別",
+    "stem": "公式PDFの問17を開いて解答しよう。線付防水ソケットの写真識別の理解を確認する問題です。",
+    "page": 8,
+    "a": 1,
+    "reason": "電線を備えるソケットで、防水用の構造が見える。引きひもや回転スイッチでなく、線付防水ソケットに該当する。",
+    "why": [
+      "キー操作用のスイッチを備えた型ではない。",
+      "電線付きの防水形ソケット。",
+      "引きひも式スイッチがない。",
+      "固定式ランプレセプタクルとは形状が違う。"
+    ],
+    "visual": {
+      "type": "flow",
+      "steps": [
+        "電線付き",
+        "防水形状",
+        "ソケット"
+      ],
+      "caption": "解説図・原図と選択肢は公式PDF参照"
+    },
+    "number": 17,
+    "kind": "official",
+    "choices": [
+      "イ",
+      "ロ",
+      "ハ",
+      "ニ"
+    ],
+    "source": "answers",
+    "examId": "2024-upper",
+    "examLabel": "令和6年度 上期",
+    "examDate": "2024年5月26日",
+    "paper": "https://www.shiken.or.jp/construction/upload/20240526_co_second_q01.pdf",
+    "answers": "https://www.shiken.or.jp/construction/upload/20240526_co_second_a01.pdf"
+  },
+  {
+    "id": "R6U18",
+    "cat": "tools",
+    "topic": "手回し工具の写真識別",
+    "stem": "公式PDFの問18を開いて解答しよう。手回し工具の写真識別の理解を確認する問題です。",
+    "page": 8,
+    "a": 0,
+    "reason": "写真は手回しのブレース。金属管の切り口のバリを整えるリーマと組み合わせる用途が対応する。",
+    "why": [
+      "ブレースとリーマの組合せ。",
+      "ダクトの端面処理用の組合せとは異なる。",
+      "羽根ぎりは鉄板用の穴あけ工具ではない。",
+      "ホルソを組み合わせてコンクリートに穴を開ける用途とは異なる。"
+    ],
+    "visual": {
+      "type": "flow",
+      "steps": [
+        "手回しブレース",
+        "リーマ",
+        "管の端部処理"
+      ],
+      "caption": "解説図・原図と選択肢は公式PDF参照"
+    },
+    "number": 18,
+    "kind": "official",
+    "choices": [
+      "イ",
+      "ロ",
+      "ハ",
+      "ニ"
+    ],
+    "source": "answers",
+    "examId": "2024-upper",
+    "examLabel": "令和6年度 上期",
+    "examDate": "2024年5月26日",
+    "paper": "https://www.shiken.or.jp/construction/upload/20240526_co_second_q01.pdf",
+    "answers": "https://www.shiken.or.jp/construction/upload/20240526_co_second_a01.pdf"
+  },
+  {
+    "id": "R6U24",
+    "cat": "tools",
+    "topic": "アナログ回路計の抵抗表示",
+    "stem": "公式PDFの問24を開いて解答しよう。アナログ回路計の抵抗表示の理解を確認する問題です。",
+    "page": 9,
+    "a": 3,
+    "reason": "抵抗測定の倍率は目盛を読んだ値に掛ける。×10レンジで目盛20なら200Ωと読む。",
+    "why": [
+      "内蔵電池の状態が抵抗測定に関わる。",
+      "適切な抵抗レンジを選ぶ考え方。",
+      "アナログ抵抗計の0Ω調整に関する説明。",
+      "読んだ目盛を倍率で割るのは誤り。"
+    ],
+    "visual": {
+      "type": "flow",
+      "steps": [
+        "目盛20",
+        "×10レンジ",
+        "200Ω"
+      ],
+      "caption": "解説図・原図と選択肢は公式PDF参照"
+    },
+    "number": 24,
+    "kind": "official",
+    "choices": [
+      "イ",
+      "ロ",
+      "ハ",
+      "ニ"
+    ],
+    "source": "answers",
+    "examId": "2024-upper",
+    "examLabel": "令和6年度 上期",
+    "examDate": "2024年5月26日",
+    "paper": "https://www.shiken.or.jp/construction/upload/20240526_co_second_q01.pdf",
+    "answers": "https://www.shiken.or.jp/construction/upload/20240526_co_second_a01.pdf"
+  },
+  {
+    "id": "R6U25",
+    "cat": "tools",
+    "topic": "絶縁抵抗測定の基本",
+    "stem": "公式PDFの問25を開いて解答しよう。絶縁抵抗測定の基本の理解を確認する問題です。",
+    "page": 9,
+    "a": 3,
+    "reason": "絶縁抵抗計の測定では測定対象の電源を遮断した状態が前提。通電状態で測るという選択肢が誤り。",
+    "why": [
+      "電池状態の確認は必要。",
+      "零点を確認する考え方は適切。",
+      "電子機器に適した測定電圧への配慮が必要。",
+      "電源電圧が加わった状態で測定するのは誤り。"
+    ],
+    "visual": {
+      "type": "flow",
+      "steps": [
+        "専用測定器",
+        "絶縁状態",
+        "通電状態とは区別"
+      ],
+      "caption": "解説図・原図と選択肢は公式PDF参照"
+    },
+    "number": 25,
+    "kind": "official",
+    "choices": [
+      "イ",
+      "ロ",
+      "ハ",
+      "ニ"
+    ],
+    "source": "answers",
+    "examId": "2024-upper",
+    "examLabel": "令和6年度 上期",
+    "examDate": "2024年5月26日",
+    "paper": "https://www.shiken.or.jp/construction/upload/20240526_co_second_q01.pdf",
+    "answers": "https://www.shiken.or.jp/construction/upload/20240526_co_second_a01.pdf"
+  },
+  {
+    "id": "R6U27",
+    "cat": "tools",
+    "topic": "計器の目盛板と記号",
+    "stem": "公式PDFの問27を開いて解答しよう。計器の目盛板と記号の理解を確認する問題です。",
+    "page": 10,
+    "a": 1,
+    "reason": "Vは電圧計、波線は交流用。目盛板の計器方式記号は可動鉄片形を示し、永久磁石可動コイル形とする記述が誤り。",
+    "why": [
+      "Vの単位は電圧。",
+      "方式記号は可動鉄片形。",
+      "水平使用を示す記号がある。",
+      "波線は交流を示す。"
+    ],
+    "visual": {
+      "type": "flow",
+      "steps": [
+        "V",
+        "交流の波線",
+        "計器方式の記号"
+      ],
+      "caption": "解説図・原図と選択肢は公式PDF参照"
+    },
+    "number": 27,
+    "kind": "official",
+    "choices": [
+      "イ",
+      "ロ",
+      "ハ",
+      "ニ"
+    ],
+    "source": "answers",
+    "examId": "2024-upper",
+    "examLabel": "令和6年度 上期",
+    "examDate": "2024年5月26日",
+    "paper": "https://www.shiken.or.jp/construction/upload/20240526_co_second_q01.pdf",
+    "answers": "https://www.shiken.or.jp/construction/upload/20240526_co_second_a01.pdf"
   }
 ]);

@@ -1,6 +1,6 @@
 (()=>{'use strict';
 const MID='G-G18J14BE1V',key='denkikoujizukan.analytics.v1';
-const production=location.hostname==='denkikoujizukan.github.io'&&['/','/index.html','/kakomon.html','/exam-2027.html','/materials.html','/material-resistance.html','/material-power.html','/material-power-factor.html','/material-single-phase-three-wire.html','/material-electric-meters.html','/material-insulation-ground.html'].includes(location.pathname),qa=new URLSearchParams(location.search).has('qa');
+const production=location.hostname==='denkikoujizukan.github.io'&&['/','/index.html','/kakomon.html','/exam-2027.html','/materials.html','/material-resistance.html','/material-power.html','/material-power-factor.html','/material-single-phase-three-wire.html','/material-electric-meters.html','/material-insulation-ground.html','/material-three-phase.html'].includes(location.pathname),qa=new URLSearchParams(location.search).has('qa');
 const browserOptOut=navigator.globalPrivacyControl===true||navigator.doNotTrack==='1'||window.doNotTrack==='1';
 const eligible=production&&!qa&&!browserOptOut;
 let preference=null,started=false,storageAvailable=true;
