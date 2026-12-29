@@ -1259,3 +1259,589 @@ OFF.sort((a,b)=>a.number-b.number);
 const DENKI_REGULATION='https://www.meti.go.jp/policy/safety_security/industrial_safety/law/files/dengikaishaku.pdf';
 const REGS={P08:[DENKI_REGULATION,'電技解釈 第146条'],P09:[DENKI_REGULATION,'電技解釈 第148条'],P10:[DENKI_REGULATION,'電技解釈 第149条'],P15:[DENKI_REGULATION,'電技解釈 第33条'],P20:[DENKI_REGULATION,'電技解釈 第164条'],P22:[DENKI_REGULATION,'電技解釈 第17条・第29条'],P28:['https://www.meti.go.jp/information/license/c_text24.html','経済産業省：電気工事士'],P29:['https://www.kansai.meti.go.jp/3-3seihinanzen/denkiannzen/jigyousyanominasamahe.html','経済産業省：電気用品安全法'],P30:['https://www.meti.go.jp/policy/safety_security/industrial_safety/oshirase/2022/06/20220610-06.pdf','電気設備に関する技術基準を定める省令の解説'],P32:[SRC.law,'省令第58条：絶縁抵抗'],P36:[DENKI_REGULATION,'電技解釈 第17条'],P39:[DENKI_REGULATION,'電技解釈 第181条']};
 for(const question of OFF)if(REGS[question.id])question.authority=REGS[question.id];
+
+// 2026 upper official paper references, independent explanations.
+OFF.push(...[
+  {
+    "id": "U01",
+    "cat": "theory",
+    "topic": "短絡と合成抵抗",
+    "stem": "公式PDFの問1を開いて解答しよう。短絡と合成抵抗を確認する問題です。",
+    "page": 5,
+    "a": 0,
+    "reason": "右側の抵抗は導線で迂回され、両端の電位差がゼロになる。左側の等しい2抵抗だけが並列に残る。5÷2で2.5 Ω。",
+    "why": [
+      "右側を短絡と見抜き、並列の合成値を求めた結果。",
+      "枝を1本だけ数えた値。",
+      "短絡された抵抗を直列に加えた値。",
+      "3抵抗すべてを直列にした値。"
+    ],
+    "visual": {
+      "type": "flow",
+      "steps": [
+        "導線で迂回",
+        "5 Ω ∥ 5 Ω",
+        "2.5 Ω"
+      ],
+      "caption": "解説図・原図と選択肢は公式PDF参照"
+    },
+    "number": 1,
+    "kind": "official",
+    "choices": [
+      "イ",
+      "ロ",
+      "ハ",
+      "ニ"
+    ],
+    "source": "answers",
+    "examId": "2026-upper",
+    "examLabel": "令和8年度 上期",
+    "examDate": "2026年5月24日",
+    "paper": "https://www.shiken.or.jp/construction/upload/20260524_co_second_q01.pdf",
+    "answers": "https://www.shiken.or.jp/construction/upload/20260524_co_second_a01.pdf"
+  },
+  {
+    "id": "U02",
+    "cat": "theory",
+    "topic": "断面積と抵抗",
+    "stem": "公式PDFの問2を開いて解答しよう。断面積と抵抗を確認する問題です。",
+    "page": 5,
+    "a": 1,
+    "reason": "抵抗の式 R=ρL/A では、断面積Aの1乗に反比例する。直径の2乗に反比例することとは区別しよう。誤りを選ぶ問題。",
+    "why": [
+      "金属では温度上昇に伴い抵抗が増える。",
+      "断面積の2乗という説明は誤り。",
+      "同じ材質と太さなら長さに比例する。",
+      "銅の抵抗率はアルミニウムより小さい。"
+    ],
+    "visual": {
+      "type": "flow",
+      "steps": [
+        "R = ρL/A",
+        "Aが2倍",
+        "Rが1/2"
+      ],
+      "caption": "解説図・原図と選択肢は公式PDF参照"
+    },
+    "number": 2,
+    "kind": "official",
+    "choices": [
+      "イ",
+      "ロ",
+      "ハ",
+      "ニ"
+    ],
+    "source": "answers",
+    "examId": "2026-upper",
+    "examLabel": "令和8年度 上期",
+    "examDate": "2026年5月24日",
+    "paper": "https://www.shiken.or.jp/construction/upload/20260524_co_second_q01.pdf",
+    "answers": "https://www.shiken.or.jp/construction/upload/20260524_co_second_a01.pdf"
+  },
+  {
+    "id": "U03",
+    "cat": "theory",
+    "topic": "電熱器の熱量",
+    "stem": "公式PDFの問3を開いて解答しよう。電熱器の熱量を確認する問題です。",
+    "page": 5,
+    "a": 2,
+    "reason": "1 Wは1秒あたり1 J。2時間を7,200秒に換算し、300×7,200=2,160,000 J。1,000で割ると2,160 kJ。",
+    "why": [
+      "時間を秒に換算していない。",
+      "1時間分の熱量。",
+      "2時間を秒に換算した結果。",
+      "1 kWhの熱量をそのまま使った値。"
+    ],
+    "visual": {
+      "type": "flow",
+      "steps": [
+        "300 W × 7200 s",
+        "2,160,000 J",
+        "2,160 kJ"
+      ],
+      "caption": "解説図・原図と選択肢は公式PDF参照"
+    },
+    "number": 3,
+    "kind": "official",
+    "choices": [
+      "イ",
+      "ロ",
+      "ハ",
+      "ニ"
+    ],
+    "source": "answers",
+    "examId": "2026-upper",
+    "examLabel": "令和8年度 上期",
+    "examDate": "2026年5月24日",
+    "paper": "https://www.shiken.or.jp/construction/upload/20260524_co_second_q01.pdf",
+    "answers": "https://www.shiken.or.jp/construction/upload/20260524_co_second_a01.pdf"
+  },
+  {
+    "id": "U04",
+    "cat": "theory",
+    "topic": "力率改善と電源電流",
+    "stem": "公式PDFの問4を開いて解答しよう。力率改善と電源電流を確認する問題です。",
+    "page": 5,
+    "a": 3,
+    "reason": "負荷が必要とする有効電力は変わらない。進相コンデンサが遅れの無効電流を打ち消すため、電源側の電流が小さくなる。",
+    "why": [
+      "負荷の有効電力に必要な電流は残る。",
+      "無効電流が減るので電源電流は変化する。",
+      "改善により電源側の電流はむしろ減る。",
+      "力率1で同じ有効電力に必要な電流が最小になる。"
+    ],
+    "visual": {
+      "type": "flow",
+      "steps": [
+        "P = VI × 力率",
+        "力率が1へ",
+        "Iは減少"
+      ],
+      "caption": "解説図・原図と選択肢は公式PDF参照"
+    },
+    "number": 4,
+    "kind": "official",
+    "choices": [
+      "イ",
+      "ロ",
+      "ハ",
+      "ニ"
+    ],
+    "source": "answers",
+    "examId": "2026-upper",
+    "examLabel": "令和8年度 上期",
+    "examDate": "2026年5月24日",
+    "paper": "https://www.shiken.or.jp/construction/upload/20260524_co_second_q01.pdf",
+    "answers": "https://www.shiken.or.jp/construction/upload/20260524_co_second_a01.pdf"
+  },
+  {
+    "id": "U05",
+    "cat": "theory",
+    "topic": "三相Y結線の断線",
+    "stem": "公式PDFの問5を開いて解答しよう。三相Y結線の断線を確認する問題です。",
+    "page": 5,
+    "a": 1,
+    "reason": "断線前は対称なY結線で相電圧が200÷√3≒116 V。1枝が断線すると残る等しい2抵抗は線間200 Vを等分するので100 Vになる。",
+    "why": [
+      "断線後は対称な3相負荷ではなくなる。",
+      "断線前116 V、断線後100 Vの組合せ。",
+      "断線前を2抵抗の分圧と誤認している。",
+      "断線前の相電圧は100 Vではない。"
+    ],
+    "visual": {
+      "type": "flow",
+      "steps": [
+        "200 ÷ 1.73 ≒116 V",
+        "断線後は2抵抗直列",
+        "200 ÷ 2 =100 V"
+      ],
+      "caption": "解説図・原図と選択肢は公式PDF参照"
+    },
+    "number": 5,
+    "kind": "official",
+    "choices": [
+      "イ",
+      "ロ",
+      "ハ",
+      "ニ"
+    ],
+    "source": "answers",
+    "examId": "2026-upper",
+    "examLabel": "令和8年度 上期",
+    "examDate": "2026年5月24日",
+    "paper": "https://www.shiken.or.jp/construction/upload/20260524_co_second_q01.pdf",
+    "answers": "https://www.shiken.or.jp/construction/upload/20260524_co_second_a01.pdf"
+  },
+  {
+    "id": "U06",
+    "cat": "theory",
+    "topic": "往復配線の電圧降下",
+    "stem": "公式PDFの問6を開いて解答しよう。往復配線の電圧降下を確認する問題です。",
+    "page": 6,
+    "a": 1,
+    "reason": "負荷電流は1,600÷100=16 A。往路と復路の合計24 mの抵抗は5×24÷1,000=0.12 Ω。降下は16×0.12=1.92 V。",
+    "why": [
+      "片道だけの電線抵抗で計算した値に近い。",
+      "往復の抵抗を含めた1.92 Vに最も近い。",
+      "電線の合計抵抗を大きく見積もっている。",
+      "1.92 Vより大き過ぎる。"
+    ],
+    "visual": {
+      "type": "flow",
+      "steps": [
+        "I = 16 A",
+        "R = 0.12 Ω",
+        "IR = 1.92 V"
+      ],
+      "caption": "解説図・原図と選択肢は公式PDF参照"
+    },
+    "number": 6,
+    "kind": "official",
+    "choices": [
+      "イ",
+      "ロ",
+      "ハ",
+      "ニ"
+    ],
+    "source": "answers",
+    "examId": "2026-upper",
+    "examLabel": "令和8年度 上期",
+    "examDate": "2026年5月24日",
+    "paper": "https://www.shiken.or.jp/construction/upload/20260524_co_second_q01.pdf",
+    "answers": "https://www.shiken.or.jp/construction/upload/20260524_co_second_a01.pdf"
+  },
+  {
+    "id": "U07",
+    "cat": "theory",
+    "topic": "単相3線式の中性線電流",
+    "stem": "公式PDFの問7を開いて解答しよう。単相3線式の中性線電流を確認する問題です。",
+    "page": 6,
+    "a": 3,
+    "reason": "負荷を両側同じにすると中性線の電流は打ち消し合う。各負荷と外線0.1Ωで分圧するのでV=105×3.3/(3.3+0.1)≒102 V。99 Vから約3 V上昇。",
+    "why": [
+      "中性線の電圧降下がなくなるため下がらない。",
+      "両側の負荷が平衡になるので変化する。",
+      "分圧結果は約102 Vで、上昇幅は約3 V。",
+      "中性線電流がゼロになり約3 V上昇する。"
+    ],
+    "visual": {
+      "type": "flow",
+      "steps": [
+        "負荷が平衡",
+        "中性線の電圧降下0",
+        "99 V → 約102 V"
+      ],
+      "caption": "解説図・原図と選択肢は公式PDF参照"
+    },
+    "number": 7,
+    "kind": "official",
+    "choices": [
+      "イ",
+      "ロ",
+      "ハ",
+      "ニ"
+    ],
+    "source": "answers",
+    "examId": "2026-upper",
+    "examLabel": "令和8年度 上期",
+    "examDate": "2026年5月24日",
+    "paper": "https://www.shiken.or.jp/construction/upload/20260524_co_second_q01.pdf",
+    "answers": "https://www.shiken.or.jp/construction/upload/20260524_co_second_a01.pdf"
+  },
+  {
+    "id": "U09",
+    "cat": "wiring",
+    "topic": "幹線電流の合計",
+    "stem": "公式PDFの問9を開いて解答しよう。幹線電流の合計を確認する問題です。",
+    "page": 6,
+    "a": 0,
+    "reason": "電動機群10 Aがその他の負荷35 A以下なので、設問条件ではそれぞれの定格電流を合計して最小45 A。電動機群への割増条件と区別する。",
+    "why": [
+      "10+15+20で45 A。",
+      "与えられた負荷合計より大きい。",
+      "電動機群の割増条件に該当しない。",
+      "その他の負荷にも割増を掛ける必要はない。"
+    ],
+    "visual": {
+      "type": "flow",
+      "steps": [
+        "電動機10 A",
+        "その他35 A",
+        "合計45 A"
+      ],
+      "caption": "解説図・原図と選択肢は公式PDF参照"
+    },
+    "number": 9,
+    "kind": "official",
+    "choices": [
+      "イ",
+      "ロ",
+      "ハ",
+      "ニ"
+    ],
+    "source": "answers",
+    "examId": "2026-upper",
+    "examLabel": "令和8年度 上期",
+    "examDate": "2026年5月24日",
+    "paper": "https://www.shiken.or.jp/construction/upload/20260524_co_second_q01.pdf",
+    "answers": "https://www.shiken.or.jp/construction/upload/20260524_co_second_a01.pdf",
+    "authority": [
+      "https://www.meti.go.jp/policy/safety_security/industrial_safety/law/files/dengikaishaku.pdf",
+      "電気設備の技術基準の解釈 第148条"
+    ]
+  },
+  {
+    "id": "U11",
+    "cat": "tools",
+    "topic": "TSカップリングの役割",
+    "stem": "公式PDFの問11を開いて解答しよう。TSカップリングの役割を確認する問題です。",
+    "page": 7,
+    "a": 0,
+    "reason": "TSカップリングは硬質樹脂管同士の接続に使う継手。接続する相手が箱・別種類の管・管端かを区別すると覚えやすい。",
+    "why": [
+      "同じ種類の硬質樹脂管同士の接続。",
+      "箱への接続は主にコネクタの役割。",
+      "端部の保護はブッシングなどの役割。",
+      "種類の異なる管をつなぐ継手とは区別する。"
+    ],
+    "visual": {
+      "type": "flow",
+      "steps": [
+        "樹脂管",
+        "TSカップリング",
+        "樹脂管"
+      ],
+      "caption": "解説図・原図と選択肢は公式PDF参照"
+    },
+    "number": 11,
+    "kind": "official",
+    "choices": [
+      "イ",
+      "ロ",
+      "ハ",
+      "ニ"
+    ],
+    "source": "answers",
+    "examId": "2026-upper",
+    "examLabel": "令和8年度 上期",
+    "examDate": "2026年5月24日",
+    "paper": "https://www.shiken.or.jp/construction/upload/20260524_co_second_q01.pdf",
+    "answers": "https://www.shiken.or.jp/construction/upload/20260524_co_second_a01.pdf"
+  },
+  {
+    "id": "U13",
+    "cat": "tools",
+    "topic": "工具と加工する材料",
+    "stem": "公式PDFの問13を開いて解答しよう。工具と加工する材料を確認する問題です。",
+    "page": 7,
+    "a": 3,
+    "reason": "プリカナイフは金属製可とう電線管などの切断に用いる工具。薄鋼電線管を切るための工具と取り違えた組合せが誤り。",
+    "why": [
+      "ノックアウトパンチャは金属板の穴あけに使う。",
+      "羽根ぎりは木材の穴あけに用いる。",
+      "張線器は電線などを張るための工具。",
+      "プリカナイフと薄鋼電線管の組合せが不適切。"
+    ],
+    "visual": {
+      "type": "flow",
+      "steps": [
+        "穴あけ",
+        "張線",
+        "材料に合った切断"
+      ],
+      "caption": "解説図・原図と選択肢は公式PDF参照"
+    },
+    "number": 13,
+    "kind": "official",
+    "choices": [
+      "イ",
+      "ロ",
+      "ハ",
+      "ニ"
+    ],
+    "source": "answers",
+    "examId": "2026-upper",
+    "examLabel": "令和8年度 上期",
+    "examDate": "2026年5月24日",
+    "paper": "https://www.shiken.or.jp/construction/upload/20260524_co_second_q01.pdf",
+    "answers": "https://www.shiken.or.jp/construction/upload/20260524_co_second_a01.pdf"
+  },
+  {
+    "id": "U14",
+    "cat": "theory",
+    "topic": "誘導電動機の回転速度",
+    "stem": "公式PDFの問14を開いて解答しよう。誘導電動機の回転速度を確認する問題です。",
+    "page": 7,
+    "a": 2,
+    "reason": "同期速度は周波数に比例する（Ns=120f/p）。極数が同じなら60Hzから50Hzに下がると回転速度も低下する。誤りを選ぶ問題。",
+    "why": [
+      "負荷が増えると滑りが増し、速度が少し下がる。",
+      "始動時は回転中よりかなり大きい電流が流れる。",
+      "周波数が低くなるので回転速度は上がらない。",
+      "三相の相順が逆になると回転方向も逆になる。"
+    ],
+    "visual": {
+      "type": "flow",
+      "steps": [
+        "Ns = 120 f / p",
+        "f: 60 → 50 Hz",
+        "速度は低下"
+      ],
+      "caption": "解説図・原図と選択肢は公式PDF参照"
+    },
+    "number": 14,
+    "kind": "official",
+    "choices": [
+      "イ",
+      "ロ",
+      "ハ",
+      "ニ"
+    ],
+    "source": "answers",
+    "examId": "2026-upper",
+    "examLabel": "令和8年度 上期",
+    "examDate": "2026年5月24日",
+    "paper": "https://www.shiken.or.jp/construction/upload/20260524_co_second_q01.pdf",
+    "answers": "https://www.shiken.or.jp/construction/upload/20260524_co_second_a01.pdf"
+  },
+  {
+    "id": "U15",
+    "cat": "theory",
+    "topic": "進相コンデンサの役割",
+    "stem": "公式PDFの問15を開いて解答しよう。進相コンデンサの役割を確認する問題です。",
+    "page": 7,
+    "a": 0,
+    "reason": "誘導電動機では電流が電圧より遅れる。進相コンデンサの進み電流で無効電流の一部を相殺し、力率を改善するために使われる。",
+    "why": [
+      "遅れの無効電流を補償する目的。",
+      "振動を直接防ぐ装置ではない。",
+      "周波数は電源側で決まる。",
+      "回転速度を調整する装置とも異なる。"
+    ],
+    "visual": {
+      "type": "flow",
+      "steps": [
+        "誘導性負荷：遅れ",
+        "コンデンサ：進み",
+        "電源側の無効電流が減る"
+      ],
+      "caption": "解説図・原図と選択肢は公式PDF参照"
+    },
+    "number": 15,
+    "kind": "official",
+    "choices": [
+      "イ",
+      "ロ",
+      "ハ",
+      "ニ"
+    ],
+    "source": "answers",
+    "examId": "2026-upper",
+    "examLabel": "令和8年度 上期",
+    "examDate": "2026年5月24日",
+    "paper": "https://www.shiken.or.jp/construction/upload/20260524_co_second_q01.pdf",
+    "answers": "https://www.shiken.or.jp/construction/upload/20260524_co_second_a01.pdf"
+  },
+  {
+    "id": "U24",
+    "cat": "tools",
+    "topic": "測定器と単位の違い",
+    "stem": "公式PDFの問24を開いて解答しよう。測定器と単位の違いを確認する問題です。",
+    "page": 9,
+    "a": 2,
+    "reason": "電力計は瞬間の電力Wを計る。電力量は電力と時間の積で、WhやkWhを計る電力量計が必要。誤りを選ぶ問題。",
+    "why": [
+      "テスタは導通の確認に用いられる。",
+      "検相器は三相の相順を確認する。",
+      "電力Wと電力量Whを取り違えている。",
+      "クランプ式は電流の測定器。"
+    ],
+    "visual": {
+      "type": "flow",
+      "steps": [
+        "電力 W",
+        "× 時間 h",
+        "電力量 Wh"
+      ],
+      "caption": "解説図・原図と選択肢は公式PDF参照"
+    },
+    "number": 24,
+    "kind": "official",
+    "choices": [
+      "イ",
+      "ロ",
+      "ハ",
+      "ニ"
+    ],
+    "source": "answers",
+    "examId": "2026-upper",
+    "examLabel": "令和8年度 上期",
+    "examDate": "2026年5月24日",
+    "paper": "https://www.shiken.or.jp/construction/upload/20260524_co_second_q01.pdf",
+    "answers": "https://www.shiken.or.jp/construction/upload/20260524_co_second_a01.pdf"
+  },
+  {
+    "id": "U25",
+    "cat": "law",
+    "topic": "低圧電路の絶縁抵抗",
+    "stem": "公式PDFの問25を開いて解答しよう。低圧電路の絶縁抵抗を確認する問題です。",
+    "page": 9,
+    "a": 1,
+    "reason": "使用電圧300 V以下で対地電圧が150 Vを超える区分の最低値は0.2 MΩ。設問の三相回路は0.18 MΩなのでこの値を下回る。",
+    "why": [
+      "単相3線100/200 Vの対地電圧は100 V。0.1 MΩ以上の区分。",
+      "対地200 Vでは0.2 MΩ以上が必要で0.18 MΩは不足。",
+      "対地100 Vで0.12 MΩは0.1 MΩ以上。",
+      "設問の一括測定結果は最低絶縁抵抗値を上回る。"
+    ],
+    "visual": {
+      "type": "flow",
+      "steps": [
+        "対地200 V",
+        "最低0.2 MΩ",
+        "0.18 < 0.2"
+      ],
+      "caption": "解説図・原図と選択肢は公式PDF参照"
+    },
+    "number": 25,
+    "kind": "official",
+    "choices": [
+      "イ",
+      "ロ",
+      "ハ",
+      "ニ"
+    ],
+    "source": "answers",
+    "examId": "2026-upper",
+    "examLabel": "令和8年度 上期",
+    "examDate": "2026年5月24日",
+    "paper": "https://www.shiken.or.jp/construction/upload/20260524_co_second_q01.pdf",
+    "answers": "https://www.shiken.or.jp/construction/upload/20260524_co_second_a01.pdf",
+    "authority": [
+      "https://laws.e-gov.go.jp/law/409M50000400052",
+      "電気設備に関する技術基準を定める省令"
+    ]
+  },
+  {
+    "id": "U30",
+    "cat": "law",
+    "topic": "電気設備の技術基準の根拠法",
+    "stem": "公式PDFの問30を開いて解答しよう。電気設備の技術基準の根拠法を確認する問題です。",
+    "page": 10,
+    "a": 0,
+    "reason": "電気設備に関する技術基準を定める省令は電気事業法を根拠とする。工事に従事する資格の電気工事士法とは役割が違う。誤りを選ぶ問題。",
+    "why": [
+      "技術基準の根拠法は電気事業法。",
+      "省令で電圧の区分を定めている。",
+      "感電・火災等を防ぐ保安上の原則を定める。",
+      "低圧の絶縁性能の最低値を定めている。"
+    ],
+    "visual": {
+      "type": "flow",
+      "steps": [
+        "電気事業法",
+        "技術基準省令",
+        "設備の保安基準"
+      ],
+      "caption": "解説図・原図と選択肢は公式PDF参照"
+    },
+    "number": 30,
+    "kind": "official",
+    "choices": [
+      "イ",
+      "ロ",
+      "ハ",
+      "ニ"
+    ],
+    "source": "answers",
+    "examId": "2026-upper",
+    "examLabel": "令和8年度 上期",
+    "examDate": "2026年5月24日",
+    "paper": "https://www.shiken.or.jp/construction/upload/20260524_co_second_q01.pdf",
+    "answers": "https://www.shiken.or.jp/construction/upload/20260524_co_second_a01.pdf",
+    "authority": [
+      "https://laws.e-gov.go.jp/law/409M50000400052",
+      "電気設備に関する技術基準を定める省令"
+    ]
+  }
+]);

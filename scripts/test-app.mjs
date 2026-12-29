@@ -17,4 +17,5 @@ for(const q of data.items){
  const wrong=harness('#q='+q.id);wrong.click({action:'select',index:String((q.a+1)%4)});wrong.click({action:'grade'});assert(wrong.html().includes('もう一歩！'),q.id);assert.equal(wrong.record().history[q.id].last,false,q.id)
 }
 const h=harness();assert(h.html().includes('第二種電気工事士'));assert(h.html().includes('年度別過去問一覧'));h.click({action:'start',mode:'official-set',id:'2026-lower'});assert.equal(h.record().session.ids.length,data.items.filter(q=>q.kind==='official'&&(q.examId||'2026-lower')==='2026-lower').length);let ids=h.record().session.ids;h.hash('#q=P04');assert(h.html().includes('中断中の練習'));assert.deepEqual(h.record().session.ids,ids);h.click({action:'resume'});assert(h.html().includes('第1問 / '));assert.deepEqual(h.record().session.ids,ids);
+const u=harness();u.click({action:'start',mode:'official-set',id:'2026-upper'});assert.equal(u.record().session.ids.length,data.items.filter(q=>q.examId==='2026-upper').length);assert(u.record().session.ids.every(id=>id.startsWith('U')));
 console.log('App rendering/answers/wrong answers/bookmarks: '+data.items.length+' questions; official set and deep link resume verified.');
