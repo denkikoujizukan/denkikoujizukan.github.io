@@ -45,7 +45,8 @@
       "R5LA01",
       "R5LA02",
       "R5LP01",
-      "R5UA01"
+      "R5UA01",
+      "R5UP01"
     ]
   },
   {
@@ -87,7 +88,8 @@
       "R6U03",
       "R5LA03",
       "R5LP03",
-      "R5UA03"
+      "R5UA03",
+      "R5UP03"
     ]
   },
   {
@@ -132,7 +134,8 @@
       "R5LA04",
       "R5LA17",
       "R5LP04",
-      "R5UA04"
+      "R5UA04",
+      "R5UP04"
     ]
   },
   {
@@ -180,7 +183,10 @@
       "R5LA06",
       "R5LA07",
       "R5LP07",
-      "R5UA07"
+      "R5UA07",
+      "R5UP06",
+      "R5UP07",
+      "R5UP25"
     ]
   },
   {
@@ -228,7 +234,8 @@
       "R5LP24",
       "R5LP27",
       "R5UA24",
-      "R5UA27"
+      "R5UA27",
+      "R5UP27"
     ]
   },
   {
@@ -271,7 +278,8 @@
       "R5LP15",
       "R5LP25",
       "R5UA25",
-      "R5UA26"
+      "R5UA26",
+      "R5UP26"
     ]
   },
   {
@@ -319,7 +327,9 @@
       "R5LP06",
       "R5LP14",
       "R5UA05",
-      "R5UA06"
+      "R5UA06",
+      "R5UP05",
+      "R5UP14"
     ]
   },
   {
@@ -395,7 +405,8 @@
       "R6U02",
       "R5LA02",
       "R5LP02",
-      "R5UA02"
+      "R5UA02",
+      "R5UP02"
     ]
   },
   {
@@ -435,7 +446,54 @@
       "R7U17",
       "R5LP15",
       "R5UA21",
-      "R5UA30"
+      "R5UA30",
+      "R5UP17"
+    ]
+  },
+  {
+    "slug": "material-conduits.html",
+    "icon": "電線管",
+    "title": "電線管の種類と図記号",
+    "desc": "電線管のE管・VE管・PF管・CD管・金属可とう管の特徴を図解。カップリングとプルボックスの役割も電工二種学科対策。",
+    "tag": "材料・器具",
+    "lead": "電線管は電線を収めて傷や外からの力などから守るパイプです。電線を通す管の材質、曲がりやすさ、接続部品の違いを見てみよう。",
+    "parts": [
+      {
+        "title": "1. 硬い管：金属と樹脂",
+        "text": "鋼製の電線管は機械的な保護に適しています。例えばE管は管端にねじがない鋼製電線管。VE管は硬質塩化ビニル製で、樹脂製の硬い管です。どちらも直線状で、材質が異なります。",
+        "equation": "E：ねじなし鋼製管 ／ VE：硬質塩化ビニル管",
+        "svg": "<text x=\"90\" y=\"23\">E管</text><rect x=\"23\" y=\"41\" width=\"133\" height=\"45\" rx=\"9\" fill=\"#899dab\" stroke=\"#4c626e\" stroke-width=\"2\"/><ellipse cx=\"155\" cy=\"63.5\" rx=\"10\" ry=\"22.5\" fill=\"#dce4e7\" stroke=\"#4c626e\" stroke-width=\"2\"/><ellipse cx=\"155\" cy=\"63.5\" rx=\"6\" ry=\"16\" fill=\"#516772\"/><text x=\"90\" y=\"113\">金属製</text><text x=\"265\" y=\"23\">VE管</text><rect x=\"198\" y=\"41\" width=\"133\" height=\"45\" rx=\"9\" fill=\"#9caeb7\" stroke=\"#55737c\" stroke-width=\"2\"/><ellipse cx=\"330\" cy=\"63.5\" rx=\"10\" ry=\"22.5\" fill=\"#adcad2\" stroke=\"#55737c\" stroke-width=\"2\"/><ellipse cx=\"330\" cy=\"63.5\" rx=\"6\" ry=\"16\" fill=\"#587883\"/><text x=\"265\" y=\"113\">硬質樹脂製</text><text x=\"180\" y=\"147\">どちらも硬い直線状の管</text>"
+      },
+      {
+        "title": "2. 曲がる管：PF管とCD管",
+        "text": "PF管は波形構造を持つ合成樹脂製可とう電線管。CD管も曲がりやすい樹脂管で、PF管は自己消火性（火元を離すと燃え続けにくい性質）があり、CD管はありません。F2は2種金属製可とう電線管の記号で、金属製です。色だけで判断せず表示も確認します。",
+        "equation": "PF・CD：樹脂製 ／ F2：金属製可とう管",
+        "svg": "<text x=\"65\" y=\"25\">PF管</text><rect x=\"19\" y=\"43\" width=\"92\" height=\"32\" rx=\"12\" fill=\"#d4c9a7\"/><path d=\"M28 43v32\" stroke=\"#667b88\" stroke-width=\"2.5\"/><path d=\"M38 43v32\" stroke=\"#667b88\" stroke-width=\"2.5\"/><path d=\"M48 43v32\" stroke=\"#667b88\" stroke-width=\"2.5\"/><path d=\"M58 43v32\" stroke=\"#667b88\" stroke-width=\"2.5\"/><path d=\"M68 43v32\" stroke=\"#667b88\" stroke-width=\"2.5\"/><path d=\"M78 43v32\" stroke=\"#667b88\" stroke-width=\"2.5\"/><path d=\"M88 43v32\" stroke=\"#667b88\" stroke-width=\"2.5\"/><path d=\"M98 43v32\" stroke=\"#667b88\" stroke-width=\"2.5\"/><text x=\"180\" y=\"25\">CD管</text><rect x=\"134\" y=\"43\" width=\"92\" height=\"32\" rx=\"12\" fill=\"#f6a24b\"/><path d=\"M143 43v32\" stroke=\"#667b88\" stroke-width=\"2.5\"/><path d=\"M153 43v32\" stroke=\"#667b88\" stroke-width=\"2.5\"/><path d=\"M163 43v32\" stroke=\"#667b88\" stroke-width=\"2.5\"/><path d=\"M173 43v32\" stroke=\"#667b88\" stroke-width=\"2.5\"/><path d=\"M183 43v32\" stroke=\"#667b88\" stroke-width=\"2.5\"/><path d=\"M193 43v32\" stroke=\"#667b88\" stroke-width=\"2.5\"/><path d=\"M203 43v32\" stroke=\"#667b88\" stroke-width=\"2.5\"/><path d=\"M213 43v32\" stroke=\"#667b88\" stroke-width=\"2.5\"/><text x=\"295\" y=\"25\">F2管</text><rect x=\"249\" y=\"43\" width=\"92\" height=\"32\" rx=\"12\" fill=\"#b3c2c7\"/><path d=\"M258 43v32\" stroke=\"#667b88\" stroke-width=\"2.5\"/><path d=\"M268 43v32\" stroke=\"#667b88\" stroke-width=\"2.5\"/><path d=\"M278 43v32\" stroke=\"#667b88\" stroke-width=\"2.5\"/><path d=\"M288 43v32\" stroke=\"#667b88\" stroke-width=\"2.5\"/><path d=\"M298 43v32\" stroke=\"#667b88\" stroke-width=\"2.5\"/><path d=\"M308 43v32\" stroke=\"#667b88\" stroke-width=\"2.5\"/><path d=\"M318 43v32\" stroke=\"#667b88\" stroke-width=\"2.5\"/><path d=\"M328 43v32\" stroke=\"#667b88\" stroke-width=\"2.5\"/><path d=\"M20 89H225M250 89h90\" class=\"wire\"/><text x=\"123\" y=\"111\">樹脂製</text><text x=\"295\" y=\"111\">金属製</text><text x=\"180\" y=\"145\">波形・蛇腹状の外観</text>"
+      },
+      {
+        "title": "3. 管をつなぐ部材と箱",
+        "text": "同じ種類の管同士をつなぐ部品はカップリング、管をボックスにつなぐ部品はコネクタと呼ばれます。プルボックスは配管の途中などに作業空間を設け、電線を通しやすくするための箱です。実物の部材は管の種別に応じて異なります。",
+        "equation": "カップリング＝管と管 ／ コネクタ＝管と箱",
+        "svg": "<text x=\"180\" y=\"20\">管と管</text><rect x=\"25\" y=\"35\" width=\"132\" height=\"27\" rx=\"5\" fill=\"#a3b7bf\"/><rect x=\"203\" y=\"35\" width=\"132\" height=\"27\" rx=\"5\" fill=\"#a3b7bf\"/><rect x=\"151\" y=\"28\" width=\"58\" height=\"41\" rx=\"7\" class=\"res\"/><text x=\"180\" y=\"83\">カップリング</text><rect x=\"25\" y=\"107\" width=\"148\" height=\"28\" rx=\"5\" fill=\"#a3b7bf\"/><rect x=\"168\" y=\"101\" width=\"44\" height=\"40\" rx=\"5\" class=\"res\"/><rect x=\"212\" y=\"92\" width=\"123\" height=\"57\" rx=\"6\" fill=\"#c6dae1\" stroke=\"#55737c\" stroke-width=\"2\"/><text x=\"272\" y=\"117\">ボックス</text><text x=\"101\" y=\"151\">コネクタ →</text>"
+      }
+    ],
+    "check": "E管・VE管・PF管のうち、合成樹脂製で波形構造を持ち曲がりやすい管は？",
+    "answer": "PF管。E管は鋼製、VE管は硬質塩化ビニル製です。",
+    "qids": [
+      "U11",
+      "V13",
+      "V16",
+      "R7U16",
+      "R7U18",
+      "R6U13",
+      "R5LA13",
+      "R5LA21",
+      "R5LP16",
+      "R5LP18",
+      "R5UP16",
+      "R5LA11",
+      "R5UA11",
+      "R5UP13"
     ]
   }
 ]
