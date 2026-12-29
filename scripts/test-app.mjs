@@ -29,4 +29,4 @@ const r5ua=harness();r5ua.click({action:'start',mode:'official-set',id:'2023-upp
 const r5up=harness();r5up.click({action:'start',mode:'official-set',id:'2023-upper-pm'});assert.equal(r5up.record().session.ids.length,data.items.filter(q=>q.examId==='2023-upper-pm').length);assert(r5up.record().session.ids.every(id=>id.startsWith('R5UP')));
 console.log('App rendering/answers/wrong answers/bookmarks: '+data.items.length+' questions; official set and deep link resume verified.');
 
-const circuitQA=harness('#q=P01');circuitQA.click({action:'select',index:'3'});circuitQA.click({action:'grade'});assert.equal((circuitQA.html().match(/class="circuit-step"/g)||[]).length,3);assert.equal((circuitQA.html().match(/class="circuit-walkthrough"/g)||[]).length,1);
+const circuitQA=harness('#q=P01');circuitQA.click({action:'select',index:'3'});circuitQA.click({action:'grade'});assert.equal((circuitQA.html().match(/class="circuit-step"/g)||[]).length,4);assert.equal((circuitQA.html().match(/class="circuit-walkthrough"/g)||[]).length,1);
