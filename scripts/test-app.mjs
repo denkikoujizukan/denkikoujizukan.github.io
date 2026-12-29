@@ -20,4 +20,5 @@ const h=harness();assert(h.html().includes('第二種電気工事士'));assert(h
 const u=harness();u.click({action:'start',mode:'official-set',id:'2026-upper'});assert.equal(u.record().session.ids.length,data.items.filter(q=>q.examId==='2026-upper').length);assert(u.record().session.ids.every(id=>id.startsWith('U')));
 const linked=harness('#q=U01');linked.click({action:'select',index:'0'});linked.click({action:'grade'});assert(linked.html().includes('material-resistance.html'));
 const v=harness();v.click({action:'start',mode:'official-set',id:'2025-lower'});assert.equal(v.record().session.ids.length,data.items.filter(q=>q.examId==='2025-lower').length);assert(v.record().session.ids.every(id=>id.startsWith('V')));
+const r7u=harness();r7u.click({action:'start',mode:'official-set',id:'2025-upper'});assert.equal(r7u.record().session.ids.length,data.items.filter(q=>q.examId==='2025-upper').length);assert(r7u.record().session.ids.every(id=>id.startsWith('R7U')));
 console.log('App rendering/answers/wrong answers/bookmarks: '+data.items.length+' questions; official set and deep link resume verified.');
