@@ -12,4 +12,7 @@ assert(read('index.html').includes('公式過去問PDF参照'+OFF.length+'問'))
 for(const p of ['','kakomon.html','exam-2027.html','privacy.html'])assert(read('sitemap.xml').includes('https://denkikoujizukan.github.io/'+p+'</loc>'));
 assert(read('index.html').includes('google-site-verification'));
 assert(read('analytics.js').includes('G-G18J14BE1V'));
+const lessons=JSON.parse(read('scripts/materials-data.json'));
+assert(read('materials.html').includes('material-resistance.html'));
+for(const m of lessons){const html=read(m.slug);assert(html.includes('https://denkikoujizukan.github.io/'+m.slug));assert(read('sitemap.xml').includes(m.slug+'</loc>'));assert.equal((html.match(/class="lesson-figure"/g)||[]).length,3);assert(read('analytics.js').includes('/'+m.slug));for(const id of m.qids){assert(ids.has(id));assert(html.includes('./#q='+id));assert(read('app.js').includes(m.slug))}}
 console.log('Validated '+all.length+' unique questions ('+OFF.length+' official, '+Q.length+' original), exact 2026 upper/lower answer keys, metadata, sitemap, preserved IDs');

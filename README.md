@@ -9,3 +9,5 @@ GitHub Pages の main/root を使用。検索計測は URL プレフィックス
 - `node scripts/verify-bank.mjs`：問題ID・選択肢・令和8年度上期・下期公式解答キー・出典・サイトマップ・計測ID検証
 - `node scripts/test-app.mjs`：全問の描画・正誤・お気に入り・年度別モード・中断記録保護の動作テスト
 - 公式問題・図面・選択肢は電気技術者試験センターのPDF原本を参照。解説・模式図は独自作成。
+
+- `node scripts/render-materials.mjs`: question-linked lesson pages from materials-data.json. Re-run after render-static.
