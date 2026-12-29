@@ -4900,5 +4900,698 @@ OFF.push(...[
     "examDate": "2024年5月26日",
     "paper": "https://www.shiken.or.jp/construction/upload/20240526_co_second_q01.pdf",
     "answers": "https://www.shiken.or.jp/construction/upload/20240526_co_second_a01.pdf"
+  },
+
+  {
+    "id": "R5LA01",
+    "cat": "theory",
+    "topic": "直流分圧と基準電位",
+    "stem": "公式PDFの問1を開いて解答しよう。直流分圧と基準電位の理解を確認する問題です。",
+    "page": 5,
+    "a": 1,
+    "reason": "直列電源の合計200V、抵抗合計50Ωなので4A。下側の30Ωでは120V降下するため、下側電源−100Vを基準に中点bは+20V。aは0Vなので電位差は20V。",
+    "why": [
+      "電圧降下と基準点の差を計算すると10Vではない。",
+      "−100＋4×30＝20V。",
+      "抵抗値30Ωをそのまま電圧としない。",
+      "電流4Aから各抵抗の電圧降下を計算しよう。"
+    ],
+    "visual": {
+      "type": "flow",
+      "steps": [
+        "全体200V",
+        "電流4A",
+        "電位差20V"
+      ],
+      "caption": "解説図・原図と選択肢は公式PDF参照"
+    },
+    "number": 1,
+    "kind": "official",
+    "choices": [
+      "イ",
+      "ロ",
+      "ハ",
+      "ニ"
+    ],
+    "source": "answers",
+    "examId": "2023-lower-am",
+    "examLabel": "令和5年度 下期 午前",
+    "examDate": "2023年10月29日",
+    "paper": "https://www.shiken.or.jp/construction/upload/20231029_co_second_q01.pdf",
+    "answers": "https://www.shiken.or.jp/construction/upload/20231029_co_second_a01.pdf"
+  },
+  {
+    "id": "R5LA02",
+    "cat": "theory",
+    "topic": "電線の長さと直径による抵抗",
+    "stem": "公式PDFの問2を開いて解答しよう。電線の長さと直径による抵抗の理解を確認する問題です。",
+    "page": 5,
+    "a": 0,
+    "reason": "同じ材質なら抵抗は長さに比例、断面積に反比例する。BはAの2倍の長さで断面積4倍。Bの抵抗はAの1/2、AはBの2倍。",
+    "why": [
+      "長さ2倍÷断面積4倍＝1/2、逆比は2。",
+      "長さと断面積の比は3にはならない。",
+      "断面積4倍だけでなく長さ2倍も考慮。",
+      "直径ではなく断面積を使う。"
+    ],
+    "visual": {
+      "type": "flow",
+      "steps": [
+        "長さ2倍",
+        "断面積4倍",
+        "抵抗1/2"
+      ],
+      "caption": "解説図・原図と選択肢は公式PDF参照"
+    },
+    "number": 2,
+    "kind": "official",
+    "choices": [
+      "イ",
+      "ロ",
+      "ハ",
+      "ニ"
+    ],
+    "source": "answers",
+    "examId": "2023-lower-am",
+    "examLabel": "令和5年度 下期 午前",
+    "examDate": "2023年10月29日",
+    "paper": "https://www.shiken.or.jp/construction/upload/20231029_co_second_q01.pdf",
+    "answers": "https://www.shiken.or.jp/construction/upload/20231029_co_second_a01.pdf"
+  },
+  {
+    "id": "R5LA03",
+    "cat": "theory",
+    "topic": "電熱器の発熱量",
+    "stem": "公式PDFの問3を開いて解答しよう。電熱器の発熱量の理解を確認する問題です。",
+    "page": 5,
+    "a": 1,
+    "reason": "1時間20分は4800秒。400W×4800秒＝1920000J＝1920kJ。",
+    "why": [
+      "960kJでは時間を半分にしている。",
+      "400×4800÷1000＝1920kJ。",
+      "秒への換算を確認。",
+      "400Wで4800秒の熱量とは一致しない。"
+    ],
+    "visual": {
+      "type": "flow",
+      "steps": [
+        "4800秒",
+        "400J/s",
+        "1920kJ"
+      ],
+      "caption": "解説図・原図と選択肢は公式PDF参照"
+    },
+    "number": 3,
+    "kind": "official",
+    "choices": [
+      "イ",
+      "ロ",
+      "ハ",
+      "ニ"
+    ],
+    "source": "answers",
+    "examId": "2023-lower-am",
+    "examLabel": "令和5年度 下期 午前",
+    "examDate": "2023年10月29日",
+    "paper": "https://www.shiken.or.jp/construction/upload/20231029_co_second_q01.pdf",
+    "answers": "https://www.shiken.or.jp/construction/upload/20231029_co_second_a01.pdf"
+  },
+  {
+    "id": "R5LA04",
+    "cat": "theory",
+    "topic": "直列RL回路の力率",
+    "stem": "公式PDFの問4を開いて解答しよう。直列RL回路の力率の理解を確認する問題です。",
+    "page": 5,
+    "a": 2,
+    "reason": "抵抗とコイルの電圧は位相が90°異なり、電源電圧はベクトル和。力率は抵抗の電圧÷電源電圧＝90/102≒88%。",
+    "why": [
+      "48/102は無効電圧成分の比。",
+      "90/102を計算すると約88%。",
+      "抵抗成分が有効電力に対応する。",
+      "電源電圧と抵抗電圧の比からは96%にならない。"
+    ],
+    "visual": {
+      "type": "flow",
+      "steps": [
+        "抵抗90V",
+        "全体102V",
+        "約88%"
+      ],
+      "caption": "解説図・原図と選択肢は公式PDF参照"
+    },
+    "number": 4,
+    "kind": "official",
+    "choices": [
+      "イ",
+      "ロ",
+      "ハ",
+      "ニ"
+    ],
+    "source": "answers",
+    "examId": "2023-lower-am",
+    "examLabel": "令和5年度 下期 午前",
+    "examDate": "2023年10月29日",
+    "paper": "https://www.shiken.or.jp/construction/upload/20231029_co_second_q01.pdf",
+    "answers": "https://www.shiken.or.jp/construction/upload/20231029_co_second_a01.pdf"
+  },
+  {
+    "id": "R5LA05",
+    "cat": "theory",
+    "topic": "三相Δ結線の一線断線",
+    "stem": "公式PDFの問5を開いて解答しよう。三相Δ結線の一線断線の理解を確認する問題です。",
+    "page": 5,
+    "a": 2,
+    "reason": "図の断線後もaとcは電源につながっている。a–c間の1つの抵抗には線間電圧Eがそのままかかり、枝電流はE/R。",
+    "why": [
+      "E/(2R)は別の2抵抗直列枝の電流。",
+      "√3の換算はこの枝の電圧には不要。",
+      "a–cは電源と同じ2点を結ぶ抵抗。",
+      "3E/(2R)は電源から流れる合計電流。"
+    ],
+    "visual": {
+      "type": "flow",
+      "steps": [
+        "断線の位置",
+        "a–cは接続維持",
+        "I＝E/R"
+      ],
+      "caption": "解説図・原図と選択肢は公式PDF参照"
+    },
+    "number": 5,
+    "kind": "official",
+    "choices": [
+      "イ",
+      "ロ",
+      "ハ",
+      "ニ"
+    ],
+    "source": "answers",
+    "examId": "2023-lower-am",
+    "examLabel": "令和5年度 下期 午前",
+    "examDate": "2023年10月29日",
+    "paper": "https://www.shiken.or.jp/construction/upload/20231029_co_second_q01.pdf",
+    "answers": "https://www.shiken.or.jp/construction/upload/20231029_co_second_a01.pdf"
+  },
+  {
+    "id": "R5LA06",
+    "cat": "theory",
+    "topic": "複数負荷の電圧降下",
+    "stem": "公式PDFの問6を開いて解答しよう。複数負荷の電圧降下の理解を確認する問題です。",
+    "page": 6,
+    "a": 1,
+    "reason": "先端5Aの負荷区間は往復0.2Ωで1V降下。供給側区間は合計10A、往復0.1Ωで1V降下。先端100V＋2V＝102V。",
+    "why": [
+      "片方の区間の降下しか加えていない。",
+      "二つの区間を合わせて2V。",
+      "供給側と先端側の電流は異なる。",
+      "電圧降下の二重計上に注意。"
+    ],
+    "visual": {
+      "type": "flow",
+      "steps": [
+        "先端区間1V",
+        "供給側1V",
+        "102V"
+      ],
+      "caption": "解説図・原図と選択肢は公式PDF参照"
+    },
+    "number": 6,
+    "kind": "official",
+    "choices": [
+      "イ",
+      "ロ",
+      "ハ",
+      "ニ"
+    ],
+    "source": "answers",
+    "examId": "2023-lower-am",
+    "examLabel": "令和5年度 下期 午前",
+    "examDate": "2023年10月29日",
+    "paper": "https://www.shiken.or.jp/construction/upload/20231029_co_second_q01.pdf",
+    "answers": "https://www.shiken.or.jp/construction/upload/20231029_co_second_a01.pdf"
+  },
+  {
+    "id": "R5LA07",
+    "cat": "theory",
+    "topic": "平衡単相3線式の電力損失",
+    "stem": "公式PDFの問7を開いて解答しよう。平衡単相3線式の電力損失の理解を確認する問題です。",
+    "page": 6,
+    "a": 1,
+    "reason": "各負荷800W/100V＝8A。中性線電流は0A、外線2本の抵抗損失は8²×0.5×2＝64W。",
+    "why": [
+      "32Wは外線1本分。",
+      "外線2本で64W。",
+      "中性線に8A流れると仮定しない。",
+      "外線を二重に数えない。"
+    ],
+    "visual": {
+      "type": "flow",
+      "steps": [
+        "各8A",
+        "中性線0A",
+        "損失64W"
+      ],
+      "caption": "解説図・原図と選択肢は公式PDF参照"
+    },
+    "number": 7,
+    "kind": "official",
+    "choices": [
+      "イ",
+      "ロ",
+      "ハ",
+      "ニ"
+    ],
+    "source": "answers",
+    "examId": "2023-lower-am",
+    "examLabel": "令和5年度 下期 午前",
+    "examDate": "2023年10月29日",
+    "paper": "https://www.shiken.or.jp/construction/upload/20231029_co_second_q01.pdf",
+    "answers": "https://www.shiken.or.jp/construction/upload/20231029_co_second_a01.pdf"
+  },
+  {
+    "id": "R5LA11",
+    "cat": "tools",
+    "topic": "プルボックスの用途",
+    "stem": "公式PDFの問11を開いて解答しよう。プルボックスの用途の理解を確認する問題です。",
+    "page": 7,
+    "a": 0,
+    "reason": "プルボックスは電線管が集まる部分や長い経路で電線を引き込みやすくするための箱。器具の取付箱や分電盤とは役割が異なる。",
+    "why": [
+      "電線の引込・通線のための空間。",
+      "開閉器をまとめるのは分電盤など。",
+      "スイッチ用の取付箱とは異なる。",
+      "重い器具の支持を主目的とする箱ではない。"
+    ],
+    "visual": {
+      "type": "flow",
+      "steps": [
+        "管が集まる",
+        "通線の空間",
+        "器具用ボックスと区別"
+      ],
+      "caption": "解説図・原図と選択肢は公式PDF参照"
+    },
+    "number": 11,
+    "kind": "official",
+    "choices": [
+      "イ",
+      "ロ",
+      "ハ",
+      "ニ"
+    ],
+    "source": "answers",
+    "examId": "2023-lower-am",
+    "examLabel": "令和5年度 下期 午前",
+    "examDate": "2023年10月29日",
+    "paper": "https://www.shiken.or.jp/construction/upload/20231029_co_second_q01.pdf",
+    "answers": "https://www.shiken.or.jp/construction/upload/20231029_co_second_a01.pdf"
+  },
+  {
+    "id": "R5LA12",
+    "cat": "tools",
+    "topic": "MIケーブルの耐熱性",
+    "stem": "公式PDFの問12を開いて解答しよう。MIケーブルの耐熱性の理解を確認する問題です。",
+    "page": 7,
+    "a": 2,
+    "reason": "MIはMineral Insulated（無機絶縁）。酸化マグネシウムなどの無機材料を絶縁に用い、一般的なビニル絶縁線より耐熱性に優れる。",
+    "why": [
+      "ビニル絶縁の耐熱性はMIとは異なる。",
+      "一般的なIVはビニル絶縁。",
+      "無機絶縁材料を用いるMI。",
+      "ビニルシース・ビニル絶縁のケーブル。"
+    ],
+    "visual": {
+      "type": "flow",
+      "steps": [
+        "無機絶縁",
+        "耐熱性",
+        "MI"
+      ],
+      "caption": "解説図・原図と選択肢は公式PDF参照"
+    },
+    "number": 12,
+    "kind": "official",
+    "choices": [
+      "イ",
+      "ロ",
+      "ハ",
+      "ニ"
+    ],
+    "source": "answers",
+    "examId": "2023-lower-am",
+    "examLabel": "令和5年度 下期 午前",
+    "examDate": "2023年10月29日",
+    "paper": "https://www.shiken.or.jp/construction/upload/20231029_co_second_q01.pdf",
+    "answers": "https://www.shiken.or.jp/construction/upload/20231029_co_second_a01.pdf",
+    "authority": [
+      "https://www.meti.go.jp/policy/safety_security/industrial_safety/sangyo/electric/files/20210531-3.pdf",
+      "経済産業省 電気設備技術基準の解釈（MIケーブル）"
+    ]
+  },
+  {
+    "id": "R5LA13",
+    "cat": "tools",
+    "topic": "ねじなし電線管用工具",
+    "stem": "公式PDFの問13を開いて解答しよう。ねじなし電線管用工具の理解を確認する問題です。",
+    "page": 7,
+    "a": 3,
+    "reason": "金属製ねじなし電線管を曲げる用途はパイプベンダ。熱加工用・研削用・締付け用工具を区別する。",
+    "why": [
+      "トーチランプは加熱用。",
+      "ディスクグラインダは研削など。",
+      "パイプレンチは管の把持・締付け用。",
+      "パイプベンダは管を曲げるための工具。"
+    ],
+    "visual": {
+      "type": "flow",
+      "steps": [
+        "金属製の管",
+        "曲げ加工",
+        "パイプベンダ"
+      ],
+      "caption": "解説図・原図と選択肢は公式PDF参照"
+    },
+    "number": 13,
+    "kind": "official",
+    "choices": [
+      "イ",
+      "ロ",
+      "ハ",
+      "ニ"
+    ],
+    "source": "answers",
+    "examId": "2023-lower-am",
+    "examLabel": "令和5年度 下期 午前",
+    "examDate": "2023年10月29日",
+    "paper": "https://www.shiken.or.jp/construction/upload/20231029_co_second_q01.pdf",
+    "answers": "https://www.shiken.or.jp/construction/upload/20231029_co_second_a01.pdf"
+  },
+  {
+    "id": "R5LA14",
+    "cat": "theory",
+    "topic": "スターデルタ始動に対応する電動機",
+    "stem": "公式PDFの問14を開いて解答しよう。スターデルタ始動に対応する電動機の理解を確認する問題です。",
+    "page": 7,
+    "a": 0,
+    "reason": "対応する一般用三相かご形誘導電動機は、Y結線で始動してからΔ運転する方式を使うことがある。単相機や直流機とは異なる。",
+    "why": [
+      "三相かご形誘導電動機の始動方式。",
+      "巻線形は回転子にも巻線があり別の始動方式がある。",
+      "直流機は三相交流結線の切替対象ではない。",
+      "単相機では三相Y・Δ切替を利用しない。"
+    ],
+    "visual": {
+      "type": "flow",
+      "steps": [
+        "三相かご形",
+        "始動はY",
+        "運転はΔ"
+      ],
+      "caption": "解説図・原図と選択肢は公式PDF参照"
+    },
+    "number": 14,
+    "kind": "official",
+    "choices": [
+      "イ",
+      "ロ",
+      "ハ",
+      "ニ"
+    ],
+    "source": "answers",
+    "examId": "2023-lower-am",
+    "examLabel": "令和5年度 下期 午前",
+    "examDate": "2023年10月29日",
+    "paper": "https://www.shiken.or.jp/construction/upload/20231029_co_second_q01.pdf",
+    "answers": "https://www.shiken.or.jp/construction/upload/20231029_co_second_a01.pdf"
+  },
+  {
+    "id": "R5LA16",
+    "cat": "tools",
+    "topic": "銅線用裸圧着端子の写真",
+    "stem": "公式PDFの問16を開いて解答しよう。銅線用裸圧着端子の写真の理解を確認する問題です。",
+    "page": 7,
+    "a": 2,
+    "reason": "写真の丸い取付穴と電線を収める金属筒が一体になった形が丸形の裸圧着端子。",
+    "why": [
+      "スリーブは電線同士の接続用で丸い取付穴がない。",
+      "鋼管端子とは用途が異なる。",
+      "丸い穴で機器端子などに接続する裸圧着端子。",
+      "ねじ込み形コネクタとは構造が違う。"
+    ],
+    "visual": {
+      "type": "flow",
+      "steps": [
+        "丸い取付穴",
+        "金属筒",
+        "圧着端子"
+      ],
+      "caption": "解説図・原図と選択肢は公式PDF参照"
+    },
+    "number": 16,
+    "kind": "official",
+    "choices": [
+      "イ",
+      "ロ",
+      "ハ",
+      "ニ"
+    ],
+    "source": "answers",
+    "examId": "2023-lower-am",
+    "examLabel": "令和5年度 下期 午前",
+    "examDate": "2023年10月29日",
+    "paper": "https://www.shiken.or.jp/construction/upload/20231029_co_second_q01.pdf",
+    "answers": "https://www.shiken.or.jp/construction/upload/20231029_co_second_a01.pdf"
+  },
+  {
+    "id": "R5LA17",
+    "cat": "tools",
+    "topic": "低圧進相コンデンサの写真",
+    "stem": "公式PDFの問17を開いて解答しよう。低圧進相コンデンサの写真の理解を確認する問題です。",
+    "page": 8,
+    "a": 3,
+    "reason": "写真は電線付きの箱形機器で、低圧進相コンデンサに該当。誘導性負荷の無効電流成分を補償する用途がある。",
+    "why": [
+      "水銀灯用安定器は灯火用の専用機器。",
+      "変流器は電流を検出・変換する機器。",
+      "ネオン変圧器はネオン管用の高電圧電源。",
+      "低圧進相コンデンサは力率改善に用いる。"
+    ],
+    "visual": {
+      "type": "flow",
+      "steps": [
+        "コンデンサ",
+        "無効電流の補償",
+        "力率改善"
+      ],
+      "caption": "解説図・原図と選択肢は公式PDF参照"
+    },
+    "number": 17,
+    "kind": "official",
+    "choices": [
+      "イ",
+      "ロ",
+      "ハ",
+      "ニ"
+    ],
+    "source": "answers",
+    "examId": "2023-lower-am",
+    "examLabel": "令和5年度 下期 午前",
+    "examDate": "2023年10月29日",
+    "paper": "https://www.shiken.or.jp/construction/upload/20231029_co_second_q01.pdf",
+    "answers": "https://www.shiken.or.jp/construction/upload/20231029_co_second_a01.pdf"
+  },
+  {
+    "id": "R5LA18",
+    "cat": "tools",
+    "topic": "トーチランプの写真識別",
+    "stem": "公式PDFの問18を開いて解答しよう。トーチランプの写真識別の理解を確認する問題です。",
+    "page": 8,
+    "a": 0,
+    "reason": "写真はガス燃料を使うトーチランプ。試験では硬質塩化ビニル電線管の加熱加工に対応する工具として識別する。",
+    "why": [
+      "硬質塩化ビニル電線管の加熱加工用工具。",
+      "鋼製金属管の曲げ工具とは異なる。",
+      "可とう電線管は硬質管と異なる。",
+      "ライティングダクトの曲げ加工用工具ではない。"
+    ],
+    "visual": {
+      "type": "flow",
+      "steps": [
+        "ガス式",
+        "加熱用",
+        "硬質樹脂管"
+      ],
+      "caption": "解説図・原図と選択肢は公式PDF参照"
+    },
+    "number": 18,
+    "kind": "official",
+    "choices": [
+      "イ",
+      "ロ",
+      "ハ",
+      "ニ"
+    ],
+    "source": "answers",
+    "examId": "2023-lower-am",
+    "examLabel": "令和5年度 下期 午前",
+    "examDate": "2023年10月29日",
+    "paper": "https://www.shiken.or.jp/construction/upload/20231029_co_second_q01.pdf",
+    "answers": "https://www.shiken.or.jp/construction/upload/20231029_co_second_a01.pdf"
+  },
+  {
+    "id": "R5LA21",
+    "cat": "wiring",
+    "topic": "電線管の配線図記号",
+    "stem": "公式PDFの問21を開いて解答しよう。電線管の配線図記号の理解を確認する問題です。",
+    "page": 9,
+    "a": 3,
+    "reason": "F2は2種金属製可とう電線管を示す。破線・実線等による配線方式の表記も合わせて照合することがポイント。",
+    "why": [
+      "Eはねじなし電線管の記号で、厚鋼の記号ではない。",
+      "PFは合成樹脂製可とう管で硬質樹脂管とは異なる。",
+      "管種と配線方式の記号が合わない。",
+      "F2の管種と図の配線方式が一致している。"
+    ],
+    "visual": {
+      "type": "flow",
+      "steps": [
+        "管種記号",
+        "配線方式",
+        "F2"
+      ],
+      "caption": "解説図・原図と選択肢は公式PDF参照"
+    },
+    "number": 21,
+    "kind": "official",
+    "choices": [
+      "イ",
+      "ロ",
+      "ハ",
+      "ニ"
+    ],
+    "source": "answers",
+    "examId": "2023-lower-am",
+    "examLabel": "令和5年度 下期 午前",
+    "examDate": "2023年10月29日",
+    "paper": "https://www.shiken.or.jp/construction/upload/20231029_co_second_q01.pdf",
+    "answers": "https://www.shiken.or.jp/construction/upload/20231029_co_second_a01.pdf"
+  },
+  {
+    "id": "R5LA24",
+    "cat": "tools",
+    "topic": "低圧検電器の特徴",
+    "stem": "公式PDFの問24を開いて解答しよう。低圧検電器の特徴の理解を確認する問題です。",
+    "page": 9,
+    "a": 2,
+    "reason": "低圧検電器は電圧の有無を確認するための機器。接地側にだけ反応し非接地側では反応しないという説明は逆。",
+    "why": [
+      "接触式・非接触式などがある。",
+      "検電器には電池を使う方式とネオン式などがある。",
+      "接地側と非接地側の説明が逆。",
+      "充電の有無は対象線全体で確認する考え方。"
+    ],
+    "visual": {
+      "type": "flow",
+      "steps": [
+        "検電器",
+        "電圧の有無",
+        "接地側と非接地側"
+      ],
+      "caption": "解説図・原図と選択肢は公式PDF参照"
+    },
+    "number": 24,
+    "kind": "official",
+    "choices": [
+      "イ",
+      "ロ",
+      "ハ",
+      "ニ"
+    ],
+    "source": "answers",
+    "examId": "2023-lower-am",
+    "examLabel": "令和5年度 下期 午前",
+    "examDate": "2023年10月29日",
+    "paper": "https://www.shiken.or.jp/construction/upload/20231029_co_second_q01.pdf",
+    "answers": "https://www.shiken.or.jp/construction/upload/20231029_co_second_a01.pdf"
+  },
+  {
+    "id": "R5LA27",
+    "cat": "tools",
+    "topic": "アナログ計器とデジタル計器",
+    "stem": "公式PDFの問27を開いて解答しよう。アナログ計器とデジタル計器の理解を確認する問題です。",
+    "page": 10,
+    "a": 2,
+    "reason": "一般的なデジタル電圧計は高い入力抵抗を持ち、測定対象の回路に与える影響を小さくしやすい。デジタルの方が入力抵抗が低いとする説明が誤り。",
+    "why": [
+      "アナログ計器は指針の振れを読む。",
+      "アナログ信号を変換して数値表示する。",
+      "一般的なデジタル電圧計は高い入力抵抗。",
+      "指針式は変化を直感的に追いやすいが読み取り誤差に注意。"
+    ],
+    "visual": {
+      "type": "flow",
+      "steps": [
+        "指針表示",
+        "数値表示",
+        "入力抵抗"
+      ],
+      "caption": "解説図・原図と選択肢は公式PDF参照"
+    },
+    "number": 27,
+    "kind": "official",
+    "choices": [
+      "イ",
+      "ロ",
+      "ハ",
+      "ニ"
+    ],
+    "source": "answers",
+    "examId": "2023-lower-am",
+    "examLabel": "令和5年度 下期 午前",
+    "examDate": "2023年10月29日",
+    "paper": "https://www.shiken.or.jp/construction/upload/20231029_co_second_q01.pdf",
+    "answers": "https://www.shiken.or.jp/construction/upload/20231029_co_second_a01.pdf"
+  },
+  {
+    "id": "R5LA30",
+    "cat": "law",
+    "topic": "交流・直流の低圧区分",
+    "stem": "公式PDFの問30を開いて解答しよう。交流・直流の低圧区分の理解を確認する問題です。",
+    "page": 10,
+    "a": 2,
+    "reason": "電技省令上の低圧は直流750V以下・交流600V以下。電圧の種類ごとに異なる境界を区別する。",
+    "why": [
+      "直流と交流の上限が逆。",
+      "直流の上限は750V。",
+      "直流750V以下、交流600V以下。",
+      "交流300Vではなく600Vが低圧上限。"
+    ],
+    "visual": {
+      "type": "flow",
+      "steps": [
+        "直流750V",
+        "交流600V",
+        "低圧区分"
+      ],
+      "caption": "解説図・原図と選択肢は公式PDF参照"
+    },
+    "number": 30,
+    "kind": "official",
+    "choices": [
+      "イ",
+      "ロ",
+      "ハ",
+      "ニ"
+    ],
+    "source": "answers",
+    "examId": "2023-lower-am",
+    "examLabel": "令和5年度 下期 午前",
+    "examDate": "2023年10月29日",
+    "paper": "https://www.shiken.or.jp/construction/upload/20231029_co_second_q01.pdf",
+    "answers": "https://www.shiken.or.jp/construction/upload/20231029_co_second_a01.pdf",
+    "authority": [
+      "https://laws.e-gov.go.jp/law/409M50000400052",
+      "電気設備に関する技術基準を定める省令"
+    ]
   }
 ]);
