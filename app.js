@@ -47,6 +47,7 @@ function switchDividerWalkthrough(){
 }
 function diagram(v,pre=false){if(!v)return'';let content='';
 if(v.type==='switchDivider')return switchDividerWalkthrough();
+if(v.type==='walkthrough')return '<div class="circuit-walkthrough">'+v.steps.map((st,i)=>'<div class="circuit-step"><h4><span>'+(i+1)+'</span> '+esc(st.title)+'</h4>'+st.drawing+'<p>'+esc(st.body)+'</p></div>').join('')+'</div>';
 if(v.type==='formula')content='<div class="formula">'+v.steps.map(a=>'<span>'+esc(a)+'</span>').join('')+'</div>';
 else if(v.type==='flow')content='<div class="step-flow">'+v.steps.map(a=>'<span>'+esc(a)+'</span>').join('')+'</div>';
 else if(v.type==='compare')content='<div class="comp">'+v.items.map((a,i)=>'<div class="'+(i===v.active?'on':'')+'"><strong>'+esc(a[0])+'</strong><span>'+esc(a[1])+'</span></div>').join('')+'</div>';

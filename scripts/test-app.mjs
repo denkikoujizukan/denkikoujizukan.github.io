@@ -30,3 +30,5 @@ const r5up=harness();r5up.click({action:'start',mode:'official-set',id:'2023-upp
 console.log('App rendering/answers/wrong answers/bookmarks: '+data.items.length+' questions; official set and deep link resume verified.');
 
 const circuitQA=harness('#q=P01');circuitQA.click({action:'select',index:'3'});circuitQA.click({action:'grade'});assert.equal((circuitQA.html().match(/class="circuit-step"/g)||[]).length,4);assert.equal((circuitQA.html().match(/class="circuit-walkthrough"/g)||[]).length,1);
+
+for(const q of data.items.filter(q=>q.visual?.type==="walkthrough")){const h=harness("#q="+q.id);h.click({action:"select",index:String(q.a)});h.click({action:"grade"});assert(q.visual.steps.length>=3,q.id);assert.equal((h.html().match(/class="circuit-step"/g)||[]).length,q.visual.steps.length,q.id);assert.equal((h.html().match(/<svg viewBox=/g)||[]).length>=q.visual.steps.length,true,q.id)}
