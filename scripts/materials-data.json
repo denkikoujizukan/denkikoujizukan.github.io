@@ -1,1 +1,152 @@
-[{"slug":"material-resistance.html","title":"\u76f4\u5217\u30fb\u4e26\u5217\u30fb\u77ed\u7d61\u306e\u5408\u6210\u62b5\u6297","desc":"\u96fb\u6c17\u306e\u901a\u308a\u9053\u3092\u56f3\u3067\u898b\u5206\u3051\u3001\u3075\u305f\u3064\u306e\u62b5\u6297\u3092\u5408\u6210\u3059\u308b\u3002\u77ed\u7d61\u3057\u3066\u3044\u308b\u62b5\u6297\u304c\u306a\u305c\u6d88\u3048\u308b\u306e\u304b\u3082\u5b66\u3073\u307e\u3059\u3002","tag":"\u8a08\u7b97\u30fb\u57fa\u790e\u7406\u8ad6","lead":"\u62b5\u6297\u304c\u4f55\u500b\u4e26\u3093\u3067\u3044\u308b\u304b\u3088\u308a\u3001\u96fb\u6d41\u304c\u901a\u308b\u9053\u304c\u4f55\u672c\u3042\u308b\u304b\u306b\u6ce8\u76ee\u3057\u307e\u3059\u3002","parts":[{"title":"1. \u4e00\u672c\u9053\u306a\u3089\u76f4\u5217","text":"\u540c\u3058\u96fb\u6d41\u304c2\u3064\u306e\u62b5\u6297\u3092\u9806\u756a\u306b\u901a\u308a\u307e\u3059\u3002\u9032\u3080\u306e\u3092\u59a8\u3052\u308b\u90e8\u5206\u304c2\u3064\u3042\u308b\u306e\u3067\u3001\u62b5\u6297\u3092\u8db3\u3057\u307e\u3059\u3002","equation":"4 \u03a9 + 6 \u03a9 = 10 \u03a9","svg":"<path d=\"M26 75H62m70 0h60m70 0h72\" class=\"wire\"/><rect x=\"62\" y=\"57\" width=\"70\" height=\"36\" rx=\"6\" class=\"res\"/><rect x=\"192\" y=\"57\" width=\"70\" height=\"36\" rx=\"6\" class=\"res\"/><text x=\"97\" y=\"80\">4 \u03a9</text><text x=\"227\" y=\"80\">6 \u03a9</text><circle cx=\"26\" cy=\"75\" r=\"5\" class=\"dot\"/><circle cx=\"334\" cy=\"75\" r=\"5\" class=\"dot\"/><text x=\"180\" y=\"130\">\u5206\u5c90\u306a\u3057\uff1a\u540c\u3058\u96fb\u6d41</text>"},{"title":"2. \u9053\u304c2\u672c\u306a\u3089\u4e26\u5217","text":"\u4e21\u7aef\u306e\u7bc0\u70b9\u304c\u5171\u901a\u3067\u3001\u96fb\u6d41\u304c\u679d\u5206\u304b\u308c\u3057\u307e\u3059\u3002\u7b49\u3057\u30446\u03a9\u306e\u9053\u304c2\u672c\u3042\u308c\u3070\u3001\u6d41\u308c\u3084\u3059\u3055\u306f2\u500d\u306b\u306a\u308a\u3001\u5168\u4f53\u306e\u62b5\u6297\u306f\u534a\u5206\u306b\u3002\u7570\u306a\u308b\u5024\u306e\u5834\u5408\u306f\u9006\u6570\u3092\u8db3\u3057\u307e\u3059\u3002","equation":"1/R = 1/6 + 1/6 \u2192 R = 3 \u03a9","svg":"<path d=\"M24 75H58V34H136m88 0h78v41h32M58 75v40h78m88 0h78V75\" class=\"wire\"/><rect x=\"136\" y=\"16\" width=\"88\" height=\"36\" rx=\"6\" class=\"res\"/><rect x=\"136\" y=\"97\" width=\"88\" height=\"36\" rx=\"6\" class=\"res\"/><text x=\"180\" y=\"39\">6 \u03a9</text><text x=\"180\" y=\"120\">6 \u03a9</text><circle cx=\"58\" cy=\"75\" r=\"5\" class=\"dot\"/><circle cx=\"302\" cy=\"75\" r=\"5\" class=\"dot\"/>"},{"title":"3. \u62b5\u6297\u3092\u901a\u3089\u306a\u3044\u8fd1\u9053\u304c\u3042\u308b\uff1f","text":"\u7406\u60f3\u7684\u306a\u62b5\u6297\u30bc\u30ed\u306e\u5c0e\u7dda\u3067\u62b5\u6297\u306e\u4e21\u7aef\u304c\u3064\u306a\u304c\u308b\u3068\u3001\u305d\u306e\u62b5\u6297\u306e\u4e21\u7aef\u306e\u96fb\u4f4d\u5dee\u306f0\u306b\u306a\u308a\u307e\u3059\u3002\u8a66\u9a13\u306e\u56de\u8def\u56f3\u3067\u306f\u3001\u3053\u306e\u62b5\u6297\u306f\u5408\u6210\u62b5\u6297\u306b\u5bc4\u4e0e\u3057\u307e\u305b\u3093\u3002\u3053\u308c\u306f\u6a21\u5f0f\u56f3\u4e0a\u306e\u8003\u3048\u65b9\u3067\u3059\u3002","equation":"6 \u03a9 \u3068 0 \u03a9 \u306e\u4e26\u5217 \u2192 0 \u03a9","svg":"<path d=\"M24 75H58V34H136m88 0h78v41h32M58 75v40h244V75\" class=\"wire\"/><rect x=\"136\" y=\"16\" width=\"88\" height=\"36\" rx=\"6\" class=\"res\"/><text x=\"180\" y=\"39\">6 \u03a9</text><path d=\"M58 75v40h244V75\" class=\"em\"/><text x=\"180\" y=\"143\">\u62b5\u6297\u30bc\u30ed\u306e\u5c0e\u7dda</text><circle cx=\"58\" cy=\"75\" r=\"5\" class=\"dot\"/><circle cx=\"302\" cy=\"75\" r=\"5\" class=\"dot\"/>"}],"check":"\u540c\u30588 \u03a9\u306e\u62b5\u6297\u30922\u500b\u4e26\u5217\u306b\u3057\u305f\u5408\u6210\u62b5\u6297\u306f\uff1f","answer":"4 \u03a9\u3002\u7b49\u3057\u3044\u62b5\u6297\u30922\u672c\u4e26\u5217\u306b\u3059\u308b\u3068\u3001\u6d41\u308c\u3084\u3059\u3055\u304c2\u500d\u3001\u62b5\u6297\u306f\u534a\u5206\u3002","qids":["U01","U02","P01","P02","T01"]},{"slug":"material-power.html","title":"\u96fb\u529b\u30fb\u96fb\u529b\u91cf\u30fb\u767a\u71b1\u91cf\u306e\u9055\u3044","desc":"W\u30fbWh\u30fbJ\u30fbkJ\u306f\u4f55\u3092\u8868\u3059\uff1f \u96fb\u71b1\u5668\u306e\u8a08\u7b97\u3092\u3001\u6642\u9593\u3068\u5358\u4f4d\u306e\u56f3\u3067\u7406\u89e3\u3057\u307e\u3059\u3002","tag":"\u8a08\u7b97\u30fb\u57fa\u790e\u7406\u8ad6","lead":"\u300c\u3069\u308c\u3060\u3051\u306e\u52e2\u3044\u3067\u96fb\u6c17\u3092\u4f7f\u3046\u304b\u300d\u3068\u300c\u3069\u308c\u3060\u3051\u4f7f\u3063\u305f\u304b\u300d\u3092\u5206\u3051\u308b\u3068\u3001\u8a08\u7b97\u554f\u984c\u304c\u7c21\u5358\u306b\u306a\u308a\u307e\u3059\u3002","parts":[{"title":"1. \u96fb\u529bW\u306f\u3001\u77ac\u9593\u306e\u4f7f\u3046\u52e2\u3044","text":"100W\u306e\u96fb\u71b1\u5668\u306f\u30011\u79d2\u3042\u305f\u308a100J\u306e\u96fb\u6c17\u30a8\u30cd\u30eb\u30ae\u30fc\u3092\u53d7\u3051\u53d6\u308a\u307e\u3059\u3002W\u306f\u96fb\u529b\u3001J\u306f\u30a8\u30cd\u30eb\u30ae\u30fc\u3002","equation":"P = VI\uff0f1 W = 1 J/s","svg":"<rect x=\"20\" y=\"34\" width=\"106\" height=\"86\" rx=\"10\" class=\"res\"/><text x=\"73\" y=\"66\">\u96fb\u529b</text><text x=\"73\" y=\"92\">100 W</text><path d=\"M142 77H212m-12-9 12 9-12 9\" class=\"em\"/><rect x=\"230\" y=\"34\" width=\"110\" height=\"86\" rx=\"10\" class=\"res\"/><text x=\"285\" y=\"66\">1\u79d2</text><text x=\"285\" y=\"92\">100 J</text>"},{"title":"2. \u6642\u9593\u304c\u9577\u3044\u307b\u3069\u96fb\u529b\u91cf\u304c\u5897\u3048\u308b","text":"200W\u306e\u6a5f\u5668\u30923\u6642\u9593\u4f7f\u3046\u3068600Wh\u30021kWh\u306f1000Wh\u306a\u306e\u30670.6kWh\u3067\u3059\u3002\u96fb\u6c17\u4ee3\u306e\u8a08\u7b97\u3067\u3088\u304f\u898b\u308bkWh\u306f\u3001\u96fb\u529b\u91cf\u3092\u8868\u3057\u3066\u3044\u307e\u3059\u3002","equation":"200 W \u00d7 3 h = 600 Wh = 0.6 kWh","svg":"<g class=\"res\"><rect x=\"24\" y=\"42\" width=\"96\" height=\"78\" rx=\"8\"/><rect x=\"132\" y=\"42\" width=\"96\" height=\"78\" rx=\"8\"/><rect x=\"240\" y=\"42\" width=\"96\" height=\"78\" rx=\"8\"/></g><text x=\"72\" y=\"72\">1h</text><text x=\"72\" y=\"97\">200Wh</text><text x=\"180\" y=\"72\">2h</text><text x=\"180\" y=\"97\">200Wh</text><text x=\"288\" y=\"72\">3h</text><text x=\"288\" y=\"97\">200Wh</text><text x=\"180\" y=\"143\">\u5408\u8a08 600 Wh</text>"},{"title":"3. J\u3067\u7b54\u3048\u308b\u306a\u3089\u6642\u9593\u3092\u79d2\u306b","text":"\u540c\u3058200W\u30923\u6642\u9593\u4f7f\u3063\u305f\u3068\u304d\u30013h\uff1d10,800s\u3002200\u00d710,800\uff1d2,160,000J\u3067\u3059\u30021kJ\u306f1000J\u3002\u96fb\u71b1\u5668\u306e\u767a\u71b1\u91cf\u306f\u7406\u60f3\u7684\u306b\u5165\u529b\u30a8\u30cd\u30eb\u30ae\u30fc\u306b\u7b49\u3057\u3044\u3068\u3057\u3066\u8a08\u7b97\u3057\u307e\u3059\u3002","equation":"200 \u00d7 10,800 \u00f7 1,000 = 2,160 kJ","svg":"<rect x=\"18\" y=\"40\" width=\"98\" height=\"78\" rx=\"9\" class=\"res\"/><text x=\"67\" y=\"72\">3 \u6642\u9593</text><text x=\"67\" y=\"97\">h</text><path d=\"M122 79h25m-8-7 8 7-8 7\" class=\"em\"/><rect x=\"152\" y=\"40\" width=\"108\" height=\"78\" rx=\"9\" class=\"res\"/><text x=\"206\" y=\"72\">10,800</text><text x=\"206\" y=\"97\">\u79d2</text><path d=\"M265 79h20m-8-7 8 7-8 7\" class=\"em\"/><rect x=\"290\" y=\"40\" width=\"54\" height=\"78\" rx=\"9\" class=\"res\"/><text x=\"317\" y=\"82\">J</text>"}],"check":"500 W\u306e\u96fb\u71b1\u5668\u309230\u5206\u4f7f\u3046\u3068\u4f55kJ\uff1f","answer":"900 kJ\u300230\u5206\uff1d1,800\u79d2\u3002500\u00d71,800\uff1d900,000 J\uff1d900 kJ\u3002","qids":["U03","U24","U06"]},{"slug":"material-power-factor.html","title":"\u529b\u7387\u3068\u306f\uff1f \u30b3\u30f3\u30c7\u30f3\u30b5\u3067\u96fb\u6d41\u304c\u6e1b\u308b\u7406\u7531","desc":"\u76ae\u76f8\u96fb\u529b\u30fb\u6709\u52b9\u96fb\u529b\u30fb\u7121\u52b9\u96fb\u529b\u3092\u4e09\u89d2\u5f62\u3068\u6bd4\u8f03\u56f3\u3067\u5b66\u3073\u3001\u529b\u7387\u6539\u5584\u306e\u8a08\u7b97\u3078\u3002","tag":"\u4ea4\u6d41\u30fb\u57fa\u790e\u7406\u8ad6","lead":"\u540c\u3058\u4ed5\u4e8b\u3092\u3059\u308b\u96fb\u52d5\u6a5f\u3067\u3082\u3001\u96fb\u6e90\u304b\u3089\u6d41\u308c\u308b\u96fb\u6d41\u304c\u7570\u306a\u308b\u3053\u3068\u304c\u3042\u308a\u307e\u3059\u3002\u305d\u306e\u7406\u7531\u304c\u529b\u7387\u3067\u3059\u3002","parts":[{"title":"1. \u6709\u52b9\u96fb\u529b\u3068\u76ae\u76f8\u96fb\u529b","text":"\u5358\u76f8\u4ea4\u6d41\u3067\u306f\u3001\u6709\u52b9\u96fb\u529bP\uff08W\uff09\u306f\u5b9f\u969b\u306e\u4ed5\u4e8b\u306b\u4f7f\u308f\u308c\u308b\u96fb\u529b\u3002\u5b9f\u52b9\u5024\u306e\u96fb\u5727\u3068\u96fb\u6d41\u3092\u639b\u3051\u305f\u76ae\u76f8\u96fb\u529bS\uff08VA\uff09\u306b\u5bfe\u3059\u308b\u5272\u5408\u304c\u529b\u7387\u3067\u3059\u3002 \u7121\u52b9\u96fb\u529bQ\uff08var\uff09\u306f\u96fb\u6e90\u3068\u8ca0\u8377\u306e\u9593\u3067\u884c\u304d\u6765\u3059\u308b\u6210\u5206\u306e\u5927\u304d\u3055\u3067\u3059\u3002","equation":"\u529b\u7387 = P/S\u3001S = VI","svg":"<path d=\"M50 125H292V37Z\" fill=\"#dbedf0\" stroke=\"#38777f\" stroke-width=\"3\"/><path d=\"M50 125H292\" class=\"em\"/><text x=\"174\" y=\"146\">P \u6709\u52b9\u96fb\u529b\uff08W\uff09</text><text x=\"255\" y=\"75\">Q</text><text x=\"144\" y=\"61\">S \u76ae\u76f8\u96fb\u529b</text><text x=\"144\" y=\"80\">\uff08VA\uff09</text>"},{"title":"2. \u529b\u7387\u306e\u9055\u3044\u3067\u96fb\u6e90\u96fb\u6d41\u3092\u6bd4\u8f03","text":"\u540c\u3058\u5358\u76f8100V\u3001800W\u306e\u8ca0\u8377\u306a\u3089\u3001\u529b\u73870.8\u306710A\u3001\u529b\u73871.0\u30678A\u3002\u5fc5\u8981\u306a\u4ed5\u4e8b\u306f\u540c\u3058\u306a\u306e\u306b\u96fb\u6e90\u5074\u306e\u96fb\u6d41\u304c\u6e1b\u308a\u307e\u3059\u3002","equation":"I = P/(V \u00d7 \u529b\u7387)","svg":"<rect x=\"25\" y=\"18\" width=\"310\" height=\"58\" rx=\"8\" fill=\"#d7e9f0\"/><rect x=\"40\" y=\"36\" width=\"240\" height=\"22\" rx=\"8\" fill=\"#357889\"/><text x=\"45\" y=\"30\" class=\"left\">\u529b\u7387 0.8</text><text x=\"310\" y=\"53\">10A</text><rect x=\"25\" y=\"88\" width=\"310\" height=\"58\" rx=\"8\" fill=\"#e8f1e1\"/><rect x=\"40\" y=\"105\" width=\"192\" height=\"22\" rx=\"8\" fill=\"#73a54b\"/><text x=\"45\" y=\"100\" class=\"left\">\u529b\u7387 1.0</text><text x=\"265\" y=\"122\">8A</text>"},{"title":"3. \u30b3\u30f3\u30c7\u30f3\u30b5\u304c\u9045\u308c\u3092\u88dc\u3046","text":"\u8a98\u5c0e\u6027\u306e\u8ca0\u8377\u3067\u306f\u9045\u308c\u306e\u7121\u52b9\u96fb\u6d41\u304c\u751f\u3058\u307e\u3059\u3002\u9032\u76f8\u30b3\u30f3\u30c7\u30f3\u30b5\u306e\u9032\u307f\u96fb\u6d41\u304c\u305d\u308c\u3092\u88dc\u3044\u3001\u96fb\u6e90\u304b\u3089\u898b\u305f\u7121\u52b9\u96fb\u6d41\u304c\u6e1b\u308b\u3068\u3001\u529b\u7387\u306f1\u306b\u8fd1\u3065\u304d\u307e\u3059\u3002\u5b9f\u969b\u306e\u8a2d\u5099\u306e\u9078\u5b9a\u3067\u306f\u5c02\u9580\u7684\u306a\u8a2d\u8a08\u304c\u5fc5\u8981\u3067\u3059\u3002","equation":"\u9045\u308c\u306e\u6210\u5206 \uff0b \u9032\u307f\u306e\u6210\u5206 \u2192 \u76f8\u6bba","svg":"<path d=\"M180 25v104\" class=\"wire\"/><path d=\"M175 32v83m-9-10 9 10 9-10\" stroke=\"#357889\" stroke-width=\"6\" fill=\"none\"/><text x=\"83\" y=\"75\">\u8ca0\u8377</text><text x=\"83\" y=\"96\">\u9045\u308c</text><path d=\"M190 115V32m-9 10 9-10 9 10\" stroke=\"#d49b2a\" stroke-width=\"6\" fill=\"none\"/><text x=\"279\" y=\"75\">\u30b3\u30f3\u30c7\u30f3\u30b5</text><text x=\"279\" y=\"96\">\u9032\u307f</text><text x=\"180\" y=\"148\">\u9006\u5411\u304d\u306e\u7121\u52b9\u6210\u5206</text>"}],"check":"\u5358\u76f8200V\u30fb\u6709\u52b9\u96fb\u529b1600W\u30fb\u529b\u73870.8\u306e\u5834\u5408\u306e\u96fb\u6d41\u306f\uff1f","answer":"10 A\u3002I\uff1d1,600\u00f7(200\u00d70.8)\uff1d10\u3002","qids":["U04","U15","P04"]}]
+[
+  {
+    "slug": "material-resistance.html",
+    "title": "直列・並列・短絡の合成抵抗",
+    "desc": "電気の通り道を図で見分け、ふたつの抵抗を合成する。短絡している抵抗がなぜ消えるのかも学びます。",
+    "tag": "計算・基礎理論",
+    "lead": "抵抗が何個並んでいるかより、電流が通る道が何本あるかに注目します。",
+    "parts": [
+      {
+        "title": "1. 一本道なら直列",
+        "text": "同じ電流が2つの抵抗を順番に通ります。進むのを妨げる部分が2つあるので、抵抗を足します。",
+        "equation": "4 Ω + 6 Ω = 10 Ω",
+        "svg": "<path d=\"M26 75H62m70 0h60m70 0h72\" class=\"wire\"/><rect x=\"62\" y=\"57\" width=\"70\" height=\"36\" rx=\"6\" class=\"res\"/><rect x=\"192\" y=\"57\" width=\"70\" height=\"36\" rx=\"6\" class=\"res\"/><text x=\"97\" y=\"80\">4 Ω</text><text x=\"227\" y=\"80\">6 Ω</text><circle cx=\"26\" cy=\"75\" r=\"5\" class=\"dot\"/><circle cx=\"334\" cy=\"75\" r=\"5\" class=\"dot\"/><text x=\"180\" y=\"130\">分岐なし：同じ電流</text>"
+      },
+      {
+        "title": "2. 道が2本なら並列",
+        "text": "両端の節点が共通で、電流が枝分かれします。等しい6Ωの道が2本あれば、流れやすさは2倍になり、全体の抵抗は半分に。異なる値の場合は逆数を足します。",
+        "equation": "1/R = 1/6 + 1/6 → R = 3 Ω",
+        "svg": "<path d=\"M24 75H58V34H136m88 0h78v41h32M58 75v40h78m88 0h78V75\" class=\"wire\"/><rect x=\"136\" y=\"16\" width=\"88\" height=\"36\" rx=\"6\" class=\"res\"/><rect x=\"136\" y=\"97\" width=\"88\" height=\"36\" rx=\"6\" class=\"res\"/><text x=\"180\" y=\"39\">6 Ω</text><text x=\"180\" y=\"120\">6 Ω</text><circle cx=\"58\" cy=\"75\" r=\"5\" class=\"dot\"/><circle cx=\"302\" cy=\"75\" r=\"5\" class=\"dot\"/>"
+      },
+      {
+        "title": "3. 抵抗を通らない近道がある？",
+        "text": "理想的な抵抗ゼロの導線で抵抗の両端がつながると、その抵抗の両端の電位差は0になります。試験の回路図では、この抵抗は合成抵抗に寄与しません。これは模式図上の考え方です。",
+        "equation": "6 Ω と 0 Ω の並列 → 0 Ω",
+        "svg": "<path d=\"M24 75H58V34H136m88 0h78v41h32M58 75v40h244V75\" class=\"wire\"/><rect x=\"136\" y=\"16\" width=\"88\" height=\"36\" rx=\"6\" class=\"res\"/><text x=\"180\" y=\"39\">6 Ω</text><path d=\"M58 75v40h244V75\" class=\"em\"/><text x=\"180\" y=\"143\">抵抗ゼロの導線</text><circle cx=\"58\" cy=\"75\" r=\"5\" class=\"dot\"/><circle cx=\"302\" cy=\"75\" r=\"5\" class=\"dot\"/>"
+      }
+    ],
+    "check": "同じ8 Ωの抵抗を2個並列にした合成抵抗は？",
+    "answer": "4 Ω。等しい抵抗を2本並列にすると、流れやすさが2倍、抵抗は半分。",
+    "qids": [
+      "U01",
+      "U02",
+      "P01",
+      "P02",
+      "T01",
+      "V01",
+      "V02",
+      "V06"
+    ]
+  },
+  {
+    "slug": "material-power.html",
+    "title": "電力・電力量・発熱量の違い",
+    "desc": "W・Wh・J・kJは何を表す？ 電熱器の計算を、時間と単位の図で理解します。",
+    "tag": "計算・基礎理論",
+    "lead": "「どれだけの勢いで電気を使うか」と「どれだけ使ったか」を分けると、計算問題が簡単になります。",
+    "parts": [
+      {
+        "title": "1. 電力Wは、瞬間の使う勢い",
+        "text": "100Wの電熱器は、1秒あたり100Jの電気エネルギーを受け取ります。Wは電力、Jはエネルギー。",
+        "equation": "P = VI／1 W = 1 J/s",
+        "svg": "<rect x=\"20\" y=\"34\" width=\"106\" height=\"86\" rx=\"10\" class=\"res\"/><text x=\"73\" y=\"66\">電力</text><text x=\"73\" y=\"92\">100 W</text><path d=\"M142 77H212m-12-9 12 9-12 9\" class=\"em\"/><rect x=\"230\" y=\"34\" width=\"110\" height=\"86\" rx=\"10\" class=\"res\"/><text x=\"285\" y=\"66\">1秒</text><text x=\"285\" y=\"92\">100 J</text>"
+      },
+      {
+        "title": "2. 時間が長いほど電力量が増える",
+        "text": "200Wの機器を3時間使うと600Wh。1kWhは1000Whなので0.6kWhです。電気代の計算でよく見るkWhは、電力量を表しています。",
+        "equation": "200 W × 3 h = 600 Wh = 0.6 kWh",
+        "svg": "<g class=\"res\"><rect x=\"24\" y=\"42\" width=\"96\" height=\"78\" rx=\"8\"/><rect x=\"132\" y=\"42\" width=\"96\" height=\"78\" rx=\"8\"/><rect x=\"240\" y=\"42\" width=\"96\" height=\"78\" rx=\"8\"/></g><text x=\"72\" y=\"72\">1h</text><text x=\"72\" y=\"97\">200Wh</text><text x=\"180\" y=\"72\">2h</text><text x=\"180\" y=\"97\">200Wh</text><text x=\"288\" y=\"72\">3h</text><text x=\"288\" y=\"97\">200Wh</text><text x=\"180\" y=\"143\">合計 600 Wh</text>"
+      },
+      {
+        "title": "3. Jで答えるなら時間を秒に",
+        "text": "同じ200Wを3時間使ったとき、3h＝10,800s。200×10,800＝2,160,000Jです。1kJは1000J。電熱器の発熱量は理想的に入力エネルギーに等しいとして計算します。",
+        "equation": "200 × 10,800 ÷ 1,000 = 2,160 kJ",
+        "svg": "<rect x=\"18\" y=\"40\" width=\"98\" height=\"78\" rx=\"9\" class=\"res\"/><text x=\"67\" y=\"72\">3 時間</text><text x=\"67\" y=\"97\">h</text><path d=\"M122 79h25m-8-7 8 7-8 7\" class=\"em\"/><rect x=\"152\" y=\"40\" width=\"108\" height=\"78\" rx=\"9\" class=\"res\"/><text x=\"206\" y=\"72\">10,800</text><text x=\"206\" y=\"97\">秒</text><path d=\"M265 79h20m-8-7 8 7-8 7\" class=\"em\"/><rect x=\"290\" y=\"40\" width=\"54\" height=\"78\" rx=\"9\" class=\"res\"/><text x=\"317\" y=\"82\">J</text>"
+      }
+    ],
+    "check": "500 Wの電熱器を30分使うと何kJ？",
+    "answer": "900 kJ。30分＝1,800秒。500×1,800＝900,000 J＝900 kJ。",
+    "qids": [
+      "U03",
+      "U24",
+      "U06",
+      "V03",
+      "P03",
+      "T06"
+    ]
+  },
+  {
+    "slug": "material-power-factor.html",
+    "title": "力率とは？ コンデンサで電流が減る理由",
+    "desc": "皮相電力・有効電力・無効電力を三角形と比較図で学び、力率改善の計算へ。",
+    "tag": "交流・基礎理論",
+    "lead": "同じ仕事をする電動機でも、電源から流れる電流が異なることがあります。その理由が力率です。",
+    "parts": [
+      {
+        "title": "1. 有効電力と皮相電力",
+        "text": "単相交流では、有効電力P（W）は実際の仕事に使われる電力。実効値の電圧と電流を掛けた皮相電力S（VA）に対する割合が力率です。 無効電力Q（var）は電源と負荷の間で行き来する成分の大きさです。",
+        "equation": "力率 = P/S、S = VI",
+        "svg": "<path d=\"M50 125H292V37Z\" fill=\"#dbedf0\" stroke=\"#38777f\" stroke-width=\"3\"/><path d=\"M50 125H292\" class=\"em\"/><text x=\"174\" y=\"146\">P 有効電力（W）</text><text x=\"255\" y=\"75\">Q</text><text x=\"144\" y=\"61\">S 皮相電力</text><text x=\"144\" y=\"80\">（VA）</text>"
+      },
+      {
+        "title": "2. 力率の違いで電源電流を比較",
+        "text": "同じ単相100V、800Wの負荷なら、力率0.8で10A、力率1.0で8A。必要な仕事は同じなのに電源側の電流が減ります。",
+        "equation": "I = P/(V × 力率)",
+        "svg": "<rect x=\"25\" y=\"18\" width=\"310\" height=\"58\" rx=\"8\" fill=\"#d7e9f0\"/><rect x=\"40\" y=\"36\" width=\"240\" height=\"22\" rx=\"8\" fill=\"#357889\"/><text x=\"45\" y=\"30\" class=\"left\">力率 0.8</text><text x=\"310\" y=\"53\">10A</text><rect x=\"25\" y=\"88\" width=\"310\" height=\"58\" rx=\"8\" fill=\"#e8f1e1\"/><rect x=\"40\" y=\"105\" width=\"192\" height=\"22\" rx=\"8\" fill=\"#73a54b\"/><text x=\"45\" y=\"100\" class=\"left\">力率 1.0</text><text x=\"265\" y=\"122\">8A</text>"
+      },
+      {
+        "title": "3. コンデンサが遅れを補う",
+        "text": "誘導性の負荷では遅れの無効電流が生じます。進相コンデンサの進み電流がそれを補い、電源から見た無効電流が減ると、力率は1に近づきます。実際の設備の選定では専門的な設計が必要です。",
+        "equation": "遅れの成分 ＋ 進みの成分 → 相殺",
+        "svg": "<path d=\"M180 25v104\" class=\"wire\"/><path d=\"M175 32v83m-9-10 9 10 9-10\" stroke=\"#357889\" stroke-width=\"6\" fill=\"none\"/><text x=\"83\" y=\"75\">負荷</text><text x=\"83\" y=\"96\">遅れ</text><path d=\"M190 115V32m-9 10 9-10 9 10\" stroke=\"#d49b2a\" stroke-width=\"6\" fill=\"none\"/><text x=\"279\" y=\"75\">コンデンサ</text><text x=\"279\" y=\"96\">進み</text><text x=\"180\" y=\"148\">逆向きの無効成分</text>"
+      }
+    ],
+    "check": "単相200V・有効電力1600W・力率0.8の場合の電流は？",
+    "answer": "10 A。I＝1,600÷(200×0.8)＝10。",
+    "qids": [
+      "U04",
+      "U15",
+      "P04",
+      "V04",
+      "T05"
+    ]
+  },
+  {
+    "slug": "material-single-phase-three-wire.html",
+    "icon": "3線",
+    "title": "単相3線式とは？ 中性線と電圧降下",
+    "desc": "家庭で100Vと200Vが使える仕組み、中性線の電流、電圧降下の計算を図解。",
+    "tag": "配電・基礎理論",
+    "lead": "なぜ電線が3本あるのか。100Vと200Vの関係を絵で追うと、計算問題も理解できます。",
+    "parts": [
+      {
+        "title": "1. 中央の線が電圧の基準",
+        "text": "単相3線式は外側の2線と中性線でできています。中性線と片側の外線の間は100V、外線同士の間は200V。家庭向け電力の代表的な方式です。",
+        "equation": "外線―中性線 100 V／外線同士 200 V",
+        "svg": "<path d=\"M34 28H326M34 80H326M34 132H326\" class=\"wire\"/><circle cx=\"34\" cy=\"28\" r=\"4\" class=\"dot\"/><circle cx=\"34\" cy=\"80\" r=\"4\" class=\"dot\"/><circle cx=\"34\" cy=\"132\" r=\"4\" class=\"dot\"/><text x=\"72\" y=\"20\">外線</text><text x=\"72\" y=\"72\">中性線</text><text x=\"72\" y=\"124\">外線</text><path d=\"M166 30v48m-4-44 4-4 4 4m-8 40 4 4 4-4M166 82v48m-4-44 4-4 4 4m-8 40 4 4 4-4\" class=\"em\"/><text x=\"205\" y=\"58\">100 V</text><text x=\"205\" y=\"110\">100 V</text><path d=\"M290 30v100m-4-96 4-4 4 4m-8 92 4 4 4-4\" stroke=\"#d49b2a\" stroke-width=\"4\" fill=\"none\"/><rect x=\"263\" y=\"70\" width=\"54\" height=\"21\" rx=\"4\" fill=\"#fff\"/><text x=\"290\" y=\"85\">200 V</text>"
+      },
+      {
+        "title": "2. 負荷が同じなら中性線の電流は0",
+        "text": "上下に同じ抵抗負荷があり、両方に8Aが流れる理想モデルでは、中性線に向かう電流と中性線から出る電流が打ち消し合い、8−8＝0A。負荷が異なる場合は、抵抗負荷の同位相条件なら電流の差が中性線へ流れます。",
+        "equation": "上8 A − 下8 A = 0 A（平衡）",
+        "svg": "<path d=\"M25 26H280V45M25 80H280M25 134H280V115\" class=\"wire\"/><rect x=\"258\" y=\"43\" width=\"44\" height=\"37\" rx=\"6\" class=\"res\"/><rect x=\"258\" y=\"80\" width=\"44\" height=\"37\" rx=\"6\" class=\"res\"/><text x=\"280\" y=\"66\">負荷</text><text x=\"280\" y=\"103\">負荷</text><path d=\"M80 26h65m-9-8 9 8-9 8M145 134H80m9-8-9 8 9 8\" class=\"em\"/><text x=\"108\" y=\"19\">8 A</text><text x=\"108\" y=\"126\">8 A</text><text x=\"124\" y=\"72\">中性線 0 A</text><circle cx=\"280\" cy=\"80\" r=\"5\" class=\"dot\"/>"
+      },
+      {
+        "title": "3. 外線の抵抗があると電圧が低下",
+        "text": "平衡している例で、片側の電源電圧が106V、外線抵抗0.25Ω、外線電流8Aなら、外線で2Vだけ降下します。中性線の電流は0なので中性線の電圧降下は0。負荷電圧は106−2＝104Vです。中性線が断線した場合は負荷電圧が変わり、危険な異常状態となることがあります。",
+        "equation": "106 − 8×0.25 = 104 V",
+        "svg": "<rect x=\"18\" y=\"38\" width=\"86\" height=\"84\" rx=\"8\" class=\"res\"/><text x=\"61\" y=\"70\">電源</text><text x=\"61\" y=\"95\">106 V</text><path d=\"M104 80h22m-6-6 6 6-6 6\" class=\"wire\"/><rect x=\"130\" y=\"43\" width=\"100\" height=\"74\" rx=\"8\" fill=\"#f9e3a0\" stroke=\"#d49b2a\" stroke-width=\"2\"/><text x=\"180\" y=\"70\">外線降下</text><text x=\"180\" y=\"93\">2 V</text><path d=\"M230 80h24m-6-6 6 6-6 6\" class=\"wire\"/><rect x=\"258\" y=\"38\" width=\"84\" height=\"84\" rx=\"8\" class=\"res\"/><text x=\"300\" y=\"70\">負荷</text><text x=\"300\" y=\"95\">104 V</text>"
+      }
+    ],
+    "check": "上下の抵抗負荷に6Aと6Aが流れ、片側の外線の抵抗が0.5Ω。電源電圧が105Vなら負荷電圧は？",
+    "answer": "102V。中性線は6−6＝0A。外線の降下は6×0.5＝3Vなので105−3＝102V。",
+    "qids": [
+      "V07",
+      "U07",
+      "W04",
+      "W03",
+      "P07",
+      "U06"
+    ]
+  }
+]
