@@ -12,7 +12,7 @@ function harness(hash='',initial=null){
 }
 for(const q of data.items){
  const h=harness('#q='+q.id); assert(h.html().includes(q.topic),q.id);assert.equal((h.html().match(/class="option /g)||[]).length,4,q.id);
- if(q.kind==='official'){assert(h.html().includes('#page='+q.page),q.id);if(q.shared)assert(h.html().includes('共有配線図 p.'+q.shared),q.id)}
+ if(q.kind==='official'){assert(h.html().includes(q.officialImage.stem.src),q.id);for(const x of q.officialImage.choices||[q.officialImage.panel])assert(h.html().includes(x.src),q.id);assert(h.html().includes('#page='+q.page),q.id);if(q.shared)assert(h.html().includes('共有配線図 p.'+q.shared),q.id)}
  h.click({action:'select',index:String(q.a)});h.click({action:'grade'});assert(h.html().includes('✓ 正解！'),q.id);assert(h.html().includes('全選択肢の理由を見る'),q.id);assert.equal(h.record().history[q.id].correct,1,q.id);h.click({action:'bookmark'});assert(h.record().bookmarks.includes(q.id),q.id);
  const wrong=harness('#q='+q.id);wrong.click({action:'select',index:String((q.a+1)%4)});wrong.click({action:'grade'});assert(wrong.html().includes('もう一歩！'),q.id);assert.equal(wrong.record().history[q.id].last,false,q.id)
 }
