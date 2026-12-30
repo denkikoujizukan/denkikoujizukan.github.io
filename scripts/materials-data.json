@@ -47,7 +47,33 @@
       "R5LP01",
       "R5UA01",
       "R5UP01"
-    ]
+    ],
+    "worked": {
+      "title": "例題：直列・並列が混じった回路の合成抵抗と電流",
+      "prompt": "12 Vの直流電源に、2 Ωの抵抗と、6 Ω・3 Ωの並列部分をつなぎました。回路全体の合成抵抗と、各抵抗を流れる電流は？（理想回路）",
+      "parts": [
+        {
+          "title": "① 電流の道を追う",
+          "text": "電源の＋端子から出る電流は2 Ωを通り、黒い点で2本に分かれます。6 Ωと3 Ωは左右の接続点を共有しているため並列です。分岐した電流は右で合流し、電源へ戻ります。",
+          "svg": "<path d=\"M30 68V28H78M142 28H180V28H220M284 28H324V128H30V102M180 28V86H220M284 86H324V28\" class=\"wire\"/><circle cx=\"30\" cy=\"85\" r=\"17\" class=\"res\"/><text x=\"30\" y=\"83\">＋</text><text x=\"30\" y=\"96\">−</text><rect x=\"78\" y=\"16\" width=\"64\" height=\"24\" rx=\"4\" class=\"res\"/><text x=\"110\" y=\"33\">2 Ω</text><rect x=\"220\" y=\"16\" width=\"64\" height=\"24\" rx=\"4\" class=\"res\"/><text x=\"252\" y=\"33\">6 Ω</text><rect x=\"220\" y=\"74\" width=\"64\" height=\"24\" rx=\"4\" class=\"res\"/><text x=\"252\" y=\"91\">3 Ω</text><circle cx=\"180\" cy=\"28\" r=\"4\" class=\"dot\"/><circle cx=\"324\" cy=\"86\" r=\"4\" class=\"dot\"/><text x=\"63\" y=\"64\">12 V</text><path d=\"M47 28L71 28M65 32L71 28L65 24\" fill=\"none\" stroke=\"#007d77\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M185 28L211 28M205 32L211 28L205 24\" fill=\"none\" stroke=\"#007d77\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M184 86L213 86M207 90L213 86L207 82\" fill=\"none\" stroke=\"#007d77\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M175 128L145 128M151 124L145 128L151 132\" fill=\"none\" stroke=\"#007d77\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"172\" y=\"151\">電流は分岐して合流</text>",
+          "equation": "2 Ω ＋（6 Ω と 3 Ω の並列）"
+        },
+        {
+          "title": "② 並列部分をひとつの抵抗にまとめる",
+          "text": "並列部分の逆数を足すと、1/6 + 1/3 = 1/2。逆数をもう一度取ると2 Ωです。元の2 Ωとは直列なので、全体は2 + 2 = 4 Ωになります。",
+          "svg": "<path d=\"M30 64V32H75M139 32H220M284 32H324V126H30V98\" class=\"wire\"/><circle cx=\"30\" cy=\"81\" r=\"17\" class=\"res\"/><text x=\"30\" y=\"79\">＋</text><text x=\"30\" y=\"92\">−</text><rect x=\"75\" y=\"20\" width=\"64\" height=\"24\" rx=\"4\" class=\"res\"/><text x=\"107\" y=\"37\">2 Ω</text><rect x=\"220\" y=\"20\" width=\"64\" height=\"24\" rx=\"4\" class=\"res\"/><text x=\"252\" y=\"37\">2 Ω</text><text x=\"63\" y=\"64\">12 V</text><text x=\"252\" y=\"63\">並列の合成</text><path d=\"M164 32L202 32M196 36L202 32L196 28\" fill=\"none\" stroke=\"#007d77\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"170\" y=\"105\">全体 4 Ω</text>",
+          "equation": "合成抵抗 4 Ω → 全電流 12 ÷ 4 = 3 A"
+        },
+        {
+          "title": "③ それぞれの枝の電流まで求める",
+          "text": "最初の2 Ωには全電流3 Aが流れるので、そこで6 V下がります。並列部にかかる電圧も残りの6 Vです。6 Ωの枝は6÷6＝1 A、3 Ωの枝は6÷3＝2 A。合流すると1+2＝3 Aとなり、最初の電流と一致します。",
+          "svg": "<path d=\"M30 68V28H78M142 28H180V28H220M284 28H324V128H30V102M180 28V86H220M284 86H324V28\" class=\"wire\"/><circle cx=\"30\" cy=\"85\" r=\"17\" class=\"res\"/><text x=\"30\" y=\"83\">＋</text><text x=\"30\" y=\"96\">−</text><rect x=\"78\" y=\"16\" width=\"64\" height=\"24\" rx=\"4\" class=\"res\"/><text x=\"110\" y=\"33\">2 Ω</text><rect x=\"220\" y=\"16\" width=\"64\" height=\"24\" rx=\"4\" class=\"res\"/><text x=\"252\" y=\"33\">6 Ω</text><rect x=\"220\" y=\"74\" width=\"64\" height=\"24\" rx=\"4\" class=\"res\"/><text x=\"252\" y=\"91\">3 Ω</text><circle cx=\"180\" cy=\"28\" r=\"4\" class=\"dot\"/><circle cx=\"324\" cy=\"86\" r=\"4\" class=\"dot\"/><text x=\"63\" y=\"64\">12 V</text><path d=\"M47 28L71 28M65 32L71 28L65 24\" fill=\"none\" stroke=\"#007d77\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M185 28L211 28M205 32L211 28L205 24\" fill=\"none\" stroke=\"#007d77\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M184 86L213 86M207 90L213 86L207 82\" fill=\"none\" stroke=\"#007d77\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M175 128L145 128M151 124L145 128L151 132\" fill=\"none\" stroke=\"#007d77\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"62\" y=\"17\">3 A</text><text x=\"199\" y=\"17\">1 A</text><text x=\"198\" y=\"76\">2 A</text><text x=\"151\" y=\"151\">3 A が戻る</text>",
+          "equation": "全体4 Ω・分岐前3 A・枝1 Aと2 A"
+        }
+      ],
+      "qid": "R6L01"
+    },
+    "metaDesc": "第二種電気工事士の合成抵抗の求め方を初心者向けに図解。直列・並列・短絡の違い、12Vの例題で計算と電流の道筋を確認し、関連過去問に挑戦できます。"
   },
   {
     "slug": "material-power.html",
@@ -294,7 +320,7 @@
         "title": "1. Y結線は中心でつながる",
         "text": "3つの抵抗を中心の1点でつなぐとYの形になります。負荷が3つとも等しいとき、線間電圧は相電圧の√3倍です。線電流と相電流は等しくなります。",
         "equation": "Y：相電圧＝線間電圧÷√3",
-        "svg": "<path d=\"M180 17V45M180 77V91L108 133M180 91L252 133\" class=\"wire\"/><rect x=\"169\" y=\"45\" width=\"22\" height=\"32\" class=\"res\"/><rect x=\"123\" y=\"104\" width=\"38\" height=\"20\" transform=\"rotate(-30 142 114)\" class=\"res\"/><rect x=\"199\" y=\"104\" width=\"38\" height=\"20\" transform=\"rotate(30 218 114)\" class=\"res\"/><circle cx=\"180\" cy=\"91\" r=\"5\" class=\"dot\"/><circle cx=\"180\" cy=\"17\" r=\"4\" class=\"dot\"/><circle cx=\"108\" cy=\"133\" r=\"4\" class=\"dot\"/><circle cx=\"252\" cy=\"133\" r=\"4\" class=\"dot\"/><text x=\"205\" y=\"20\">L1</text><text x=\"85\" y=\"153\">L2</text><text x=\"270\" y=\"153\">L3</text><text x=\"220\" y=\"84\">中心点</text><path d=\"M72 20V133m-6-106 6-7 6 7m-12 99 6 7 6-7\" class=\"em\"/><text x=\"48\" y=\"70\">線間</text><text x=\"48\" y=\"89\">200V</text><text x=\"253\" y=\"46\">相約115.6V</text>"
+        "svg": "<path d=\"M180 17V45M180 77V91L108 133M180 91L252 133\" class=\"wire\"/><rect x=\"169\" y=\"45\" width=\"22\" height=\"32\" class=\"res\"/><rect x=\"123\" y=\"104\" width=\"38\" height=\"20\" transform=\"rotate(-30 142 114)\" class=\"res\"/><rect x=\"199\" y=\"104\" width=\"38\" height=\"20\" transform=\"rotate(30 218 114)\" class=\"res\"/><circle cx=\"180\" cy=\"91\" r=\"5\" class=\"dot\"/><circle cx=\"180\" cy=\"17\" r=\"4\" class=\"dot\"/><circle cx=\"108\" cy=\"133\" r=\"4\" class=\"dot\"/><circle cx=\"252\" cy=\"133\" r=\"4\" class=\"dot\"/><text x=\"205\" y=\"20\">L1</text><text x=\"85\" y=\"153\">L2</text><text x=\"270\" y=\"153\">L3</text><text x=\"220\" y=\"84\">中心点</text><path d=\"M72 20V133m-6-106 6-7 6 7m-12 99 6 7 6-7\" class=\"em\"/><text x=\"48\" y=\"70\">線間</text><text x=\"48\" y=\"89\">200V</text><text x=\"253\" y=\"46\">相約115.5V</text>"
       },
       {
         "title": "2. Δ結線は三角形",
@@ -304,13 +330,13 @@
       },
       {
         "title": "3. 同じ抵抗でも電流が違う",
-        "text": "例えば線間200V、各抵抗10Ωなら、Y結線では約11.6A、Δ結線では各抵抗20A・線電流約34.6Aです。平衡な同一抵抗を比較するとYの線電流はΔの3分の1。対応する三相電動機の始動時に電流を抑える考え方にもつながります。",
-        "equation": "Y：約11.6A ／ Δ：約34.6A",
-        "svg": "<rect x=\"35\" y=\"88\" width=\"110\" height=\"24\" rx=\"4\" fill=\"#97c9d2\"/><rect x=\"215\" y=\"40\" width=\"110\" height=\"72\" rx=\"4\" fill=\"#f4b86d\"/><text x=\"90\" y=\"80\">11.6A</text><text x=\"270\" y=\"31\">34.6A</text><path d=\"M25 113H335\" class=\"wire\"/><text x=\"90\" y=\"131\">Y結線</text><text x=\"270\" y=\"131\">Δ結線</text><text x=\"180\" y=\"152\">同じ線間200V・各10Ω</text>"
+        "text": "例えば線間200V、各抵抗10Ωなら、Y結線では約11.5A、Δ結線では各抵抗20A・線電流約34.6Aです。平衡な同一抵抗を比較するとYの線電流はΔの3分の1。対応する三相電動機の始動時に電流を抑える考え方にもつながります。",
+        "equation": "Y：約11.5A ／ Δ：約34.6A",
+        "svg": "<rect x=\"35\" y=\"88\" width=\"110\" height=\"24\" rx=\"4\" fill=\"#97c9d2\"/><rect x=\"215\" y=\"40\" width=\"110\" height=\"72\" rx=\"4\" fill=\"#f4b86d\"/><text x=\"90\" y=\"80\">11.5A</text><text x=\"270\" y=\"31\">34.6A</text><path d=\"M25 113H335\" class=\"wire\"/><text x=\"90\" y=\"131\">Y結線</text><text x=\"270\" y=\"131\">Δ結線</text><text x=\"180\" y=\"152\">同じ線間200V・各10Ω</text>"
       }
     ],
     "check": "線間200V、平衡Y結線で、1つの抵抗にかかる電圧は？",
-    "answer": "約115.6V。200Vを√3で割る。",
+    "answer": "約115.5V。200Vを√3で割ると115.470…V。小数第1位まで丸めると約115.5Vです。",
     "qids": [
       "P05",
       "P14",
@@ -330,7 +356,33 @@
       "R5UA06",
       "R5UP05",
       "R5UP14"
-    ]
+    ],
+    "worked": {
+      "title": "例題：線間200 VのY結線で、相電圧は何V？",
+      "prompt": "三相交流の線間電圧が200 V、3つの負荷が等しい平衡Y結線のとき、1個の負荷にかかる相電圧を小数第1位まで求めます。",
+      "parts": [
+        {
+          "title": "① どの2点の電圧か見分ける",
+          "text": "線間電圧は外側の線L1とL2など2本の線の間の電圧です。相電圧は外側の線と中心点Nの間、つまり1個の負荷にかかる電圧です。青緑の矢印で測る区間を見比べましょう。",
+          "svg": "<path d=\"M180 20V50M180 80V96L106 142M180 96L254 142\" class=\"wire\"/><rect x=\"168\" y=\"50\" width=\"24\" height=\"30\" class=\"res\"/><rect x=\"123\" y=\"107\" width=\"36\" height=\"18\" transform=\"rotate(-32 141 116)\" class=\"res\"/><rect x=\"201\" y=\"107\" width=\"36\" height=\"18\" transform=\"rotate(32 219 116)\" class=\"res\"/><circle cx=\"180\" cy=\"20\" r=\"4\" class=\"dot\"/><circle cx=\"106\" cy=\"142\" r=\"4\" class=\"dot\"/><circle cx=\"254\" cy=\"142\" r=\"4\" class=\"dot\"/><circle cx=\"180\" cy=\"96\" r=\"4\" class=\"dot\"/><text x=\"198\" y=\"17\">L1</text><text x=\"92\" y=\"157\">L2</text><text x=\"270\" y=\"157\">L3</text><text x=\"204\" y=\"97\">N</text><path d=\"M168 20H35V142H98M35 25V137\" fill=\"none\" stroke=\"#346ba1\" stroke-width=\"2\" stroke-dasharray=\"5 3\"/><path d=\"M35 80L35 20M39 26L35 20L31 26\" fill=\"none\" stroke=\"#007d77\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M35 80L35 142M31 136L35 142L39 136\" fill=\"none\" stroke=\"#007d77\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"73\" y=\"74\">線間</text><text x=\"73\" y=\"93\">200 V</text><path d=\"M194 20H293V96H218\" fill=\"none\" stroke=\"#a1530b\" stroke-width=\"2\" stroke-dasharray=\"4 3\"/><path d=\"M293 58L293 20M297 26L293 20L289 26\" fill=\"none\" stroke=\"#007d77\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M293 58L293 96M289 90L293 96L297 90\" fill=\"none\" stroke=\"#007d77\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"320\" y=\"42\">相</text><text x=\"319\" y=\"60\">電圧</text><text x=\"315\" y=\"81\">？</text>",
+          "equation": "線間：L1−L2 ／ 相：L1−N"
+        },
+        {
+          "title": "② 120°ずれた電圧を比較する",
+          "text": "三相交流の相電圧は120°ずつ位相がずれています。相電圧2本の矢印を同じ起点Nから描くと、先端を結ぶ青い線の長さが線間電圧になります。角度が120°のとき、この長さは相電圧の√3倍です（余弦定理による）。",
+          "svg": "<path d=\"M180 82L180 12M184 18L180 12L176 18\" fill=\"none\" stroke=\"#007d77\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M180 82L119.38 117M123 111L119.38 117L126 117\" fill=\"none\" stroke=\"#007d77\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M180 12L119.38 117\" stroke=\"#346ba1\" stroke-width=\"3\" fill=\"none\"/><path d=\"M180 60A22 22 0 0 0 160.95 93\" fill=\"none\" stroke=\"#a1530b\" stroke-width=\"2\"/><circle cx=\"180\" cy=\"82\" r=\"4\" class=\"dot\"/><text x=\"199\" y=\"87\">N</text><text x=\"204\" y=\"15\">L1</text><text x=\"96\" y=\"133\">L2</text><text x=\"129\" y=\"51\">200 V</text><text x=\"203\" y=\"48\">相電圧</text><text x=\"174\" y=\"128\">相電圧</text><text x=\"99\" y=\"79\">120°</text><text x=\"180\" y=\"149\">電圧の大きさと位相を矢印で表す</text>",
+          "equation": "線間電圧 ＝ √3 × 相電圧"
+        },
+        {
+          "title": "③ 200 Vを√3で割る",
+          "text": "今回は相電圧を求めたいので、式を変形して線間電圧を√3で割ります。200÷√3＝115.470… V、小数第1位までなら約115.5 Vです。試験で√3≈1.73などの近似値が指定された場合は、その指定を使いましょう。",
+          "svg": "<rect x=\"25\" y=\"25\" width=\"130\" height=\"58\" class=\"res\" rx=\"5\"/><text x=\"90\" y=\"45\">線間電圧</text><text x=\"90\" y=\"68\">200 V</text><path d=\"M159 54L200 54M194 58L200 54L194 50\" fill=\"none\" stroke=\"#007d77\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"180\" y=\"38\">÷√3</text><rect x=\"205\" y=\"25\" width=\"130\" height=\"58\" class=\"res\" rx=\"5\"/><text x=\"270\" y=\"45\">相電圧</text><text x=\"270\" y=\"68\">115.470… V</text><text x=\"180\" y=\"125\">小数第1位に丸める</text><text x=\"180\" y=\"146\">約 115.5 V</text>",
+          "equation": "200 ÷ √3 ≈ 115.5 V"
+        }
+      ],
+      "qid": "R7U05"
+    },
+    "metaDesc": "第二種電気工事士の三相交流を図解。Y結線・Δ結線の線間電圧と相電圧の違い、200V÷√3の計算を例題で理解し、関連過去問で練習できます。"
   },
   {
     "slug": "material-ac-phase.html",
