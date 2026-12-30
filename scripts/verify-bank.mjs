@@ -22,6 +22,7 @@ assert(read('index.html').includes('google-site-verification'));
 assert(read('analytics.js').includes('G-G18J14BE1V'));
 const lessons=JSON.parse(read('scripts/materials-data.json'));
 assert(read('materials.html').includes('material-resistance.html'));
+assert(lessons.every(m=>m.worked?.parts.length===3 && m.qids.includes(m.worked.qid)), 'Every material must have a three-step worked example and a valid linked exercise');
 for(const m of lessons){const html=read(m.slug);assert(html.includes('https://denkikoujizukan.github.io/'+m.slug));assert(read('sitemap.xml').includes(m.slug+'</loc>'));assert.equal((html.match(/class="lesson-figure"/g)||[]).length,m.parts.length+(m.worked?.parts.length||0));if(m.worked){assert(m.qids.includes(m.worked.qid));assert(html.includes('class="btn primary worked-cta" href="./#q='+m.worked.qid+'"'));assert.equal(m.worked.parts.length,3)}assert(read('analytics.js').includes('/'+m.slug));for(const id of m.qids){assert(ids.has(id));assert(html.includes('./#q='+id));assert(read('app.js').includes(m.slug))}}
 console.log('Validated '+all.length+' unique questions ('+OFF.length+' official, '+Q.length+' original), exact ten official exam answer keys, metadata, sitemap, preserved IDs');
 
