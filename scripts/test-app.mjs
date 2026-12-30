@@ -34,3 +34,5 @@ const circuitQA=harness('#q=P01');circuitQA.click({action:'select',index:'3'});c
 for(const q of data.items.filter(q=>q.visual?.type==="walkthrough")){const h=harness("#q="+q.id);h.click({action:"select",index:String(q.a)});h.click({action:"grade"});assert(q.visual.steps.length>=3,q.id);assert.equal((h.html().match(/class="circuit-step"/g)||[]).length,q.visual.steps.length,q.id);assert.equal((h.html().match(/<svg viewBox=/g)||[]).length>=q.visual.steps.length,true,q.id)}
 
 for(const id of ["W05","W06","W07"]){const h=harness("#q="+id);assert(h.html().includes("部屋A"),id+" prompt absent");assert(h.html().includes("部屋B"),id+" prompt absent");assert(h.html().includes("data-action=\"figure\""),id+" zoom absent");assert(!h.html().includes("class=\"circuit-step\""),id+" answer revealed before grade");}
+
+assert.equal(data.items.filter(q=>q.visual?.type==="walkthrough"||q.visual?.type==="switchDivider").length,data.items.length,"All questions must include beginner walkthroughs");
