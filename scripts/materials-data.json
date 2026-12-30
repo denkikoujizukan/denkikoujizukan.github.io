@@ -162,7 +162,33 @@
       "R5LP04",
       "R5UA04",
       "R5UP04"
-    ]
+    ],
+    "metaDesc": "力率とは何か、進相コンデンサで電流が減る理由を第二種電気工事士向けに図解。100V・600Wの例題で有効電力、無効電流、力率改善を計算し、関連過去問へ。",
+    "worked": {
+      "title": "例題：600Wのモーター、力率が変わると電流はなぜ減る？",
+      "prompt": "正弦波の単相100 Vで有効電力600 W、力率0.6（60%）の誘導性負荷を考えます。理想的な進相コンデンサで力率を1に改善すると、電源側の電流は何Aになるでしょうか。",
+      "parts": [
+        {
+          "title": "① 有効電力と皮相電力を分ける",
+          "text": "力率0.6とは、電圧と電流の積である皮相電力Sに対して、有効電力Pが60%という意味です。P＝S×力率なので、S＝600÷0.6＝1000 VA。100 Vで1000 VAなら電流は1000÷100＝10 Aです。",
+          "svg": "<rect x=\"15\" y=\"19\" width=\"330\" height=\"43\" rx=\"4\" fill=\"#f2f7f8\" stroke=\"#346ba1\" stroke-width=\"2\"/><text x=\"180\" y=\"36\">皮相電力 S = 1000 VA</text><rect x=\"21\" y=\"45\" width=\"198\" height=\"13\" rx=\"4\" fill=\"#007d77\" stroke=\"#007d77\" stroke-width=\"2\"/><rect x=\"20\" y=\"83\" width=\"185\" height=\"44\" rx=\"4\" fill=\"#e1f3ea\" stroke=\"#007d77\" stroke-width=\"2\"/><text x=\"112\" y=\"101\">有効電力 P</text><text x=\"112\" y=\"118\">600 W</text><text x=\"278\" y=\"94\">力率</text><text x=\"278\" y=\"116\">60%</text><text x=\"180\" y=\"149\">1000 VA ÷ 100 V = 10 A</text>",
+          "equation": "S＝600 ÷ 0.6＝1000 VA、I＝10 A"
+        },
+        {
+          "title": "② 10Aを2つの成分に分ける",
+          "text": "10 Aのうち、実際の有効電力に対応する電流成分は600÷100＝6 A。残りは単純に10−6＝4 Aとはなりません。遅れ無効成分は位相が90°ずれているため直角三角形で表し、√(10²−6²)＝8 Aとなります。",
+          "svg": "<path d=\"M90 22H162V118Z\" fill=\"#e3f3ee\" stroke=\"#9daeb5\" stroke-width=\"1.5\"/><path d=\"M90 22L162 22M156 26L162 22L156 18\" fill=\"none\" stroke=\"#007d77\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M162 22L162 118M158 112L162 118L166 112\" fill=\"none\" stroke=\"#b26316\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M90 22L162 118M155 115L162 118L161 111\" fill=\"none\" stroke=\"#346ba1\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"124\" y=\"14\">有効6 A</text><text x=\"238\" y=\"75\">遅れ無効8 A</text><text x=\"89\" y=\"85\">合成10 A</text><path d=\"M151 22V33H162\" fill=\"none\" stroke=\"#193c50\" stroke-width=\"1.5\"/><text x=\"180\" y=\"149\">6²＋8²＝10²</text>",
+          "equation": "有効成分6 A・遅れ無効成分8 A"
+        },
+        {
+          "title": "③ コンデンサが遅れ成分を補う",
+          "text": "理想的な補償では、コンデンサの進み無効電流8 Aが負荷の遅れ無効成分8 Aを打ち消します。負荷自体の電流10 Aは変わらず、電源から供給する電流は有効成分6 Aだけになります。電源側の配線損失を減らせますが、設備での選定は専門家が行います。",
+          "svg": "<path d=\"M30 52V20H122M156 20H319V56M319 90V128H30V86M232 20V59M232 87V128\" class=\"wire\"/><circle cx=\"30\" cy=\"69\" r=\"17\" class=\"res\"/><text x=\"30\" y=\"74\">~</text><circle cx=\"139\" cy=\"20\" r=\"17\" class=\"res\"/><text x=\"139\" y=\"25\">A</text><circle cx=\"319\" cy=\"73\" r=\"17\" class=\"res\"/><text x=\"319\" y=\"78\">M</text><path d=\"M217 59H247M217 87H247\" stroke=\"#a1530b\" stroke-width=\"4\" fill=\"none\"/><circle cx=\"232\" cy=\"20\" r=\"4\" class=\"dot\"/><circle cx=\"232\" cy=\"128\" r=\"4\" class=\"dot\"/><path d=\"M61 20L109 20M103 24L109 20L103 16\" fill=\"none\" stroke=\"#007d77\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"84\" y=\"14\">6 A</text><text x=\"66\" y=\"73\">100 V</text><text x=\"277\" y=\"106\">負荷10 A</text><text x=\"251\" y=\"47\">C</text><text x=\"176\" y=\"113\">無効8 A</text><text x=\"180\" y=\"149\">進み・遅れの成分が相殺</text>",
+          "equation": "力率1：I＝600÷(100×1)＝6 A"
+        }
+      ],
+      "qid": "U04"
+    }
   },
   {
     "slug": "material-single-phase-three-wire.html",
@@ -598,6 +624,32 @@
       "R5LA11",
       "R5UA11",
       "R5UP13"
-    ]
+    ],
+    "metaDesc": "電線管の種類・図記号を第二種電気工事士向けに図解。E管・VE管・PF管・CD管・F2、VE管のTSカップリングとボックスコネクタ、プルボックスの役割を具体例で理解できます。",
+    "worked": {
+      "title": "例題：壁沿いのVE管を延ばしてボックスへつなぐには？",
+      "prompt": "配線図にVEと書かれた直線の配管があり、途中で2本の管をつなぎ、さらに先の箱へ電線を通します。学習用の模式図で、管と部材を見分けてみましょう。",
+      "parts": [
+        {
+          "title": "① 図記号・管の材質を照合する",
+          "text": "VEは硬質塩化ビニル電線管の呼び名です。Eはねじなし鋼製電線管、PFは合成樹脂製可とう電線管。VE管は通常、硬く滑らかな樹脂製の管です。外観だけでなく配線図の文字や実物の表示を確認します。",
+          "svg": "<text x=\"60\" y=\"20\">E</text><text x=\"180\" y=\"20\">VE</text><text x=\"300\" y=\"20\">PF</text><rect x=\"13\" y=\"35\" width=\"85\" height=\"30\" rx=\"4\" fill=\"#899dab\" stroke=\"#55737c\" stroke-width=\"2\"/><ellipse cx=\"98\" cy=\"50\" rx=\"6\" ry=\"15\" fill=\"#d4e1e6\" stroke=\"#55737c\" stroke-width=\"2\"/><ellipse cx=\"98\" cy=\"50\" rx=\"3\" ry=\"11\" fill=\"#55737c\"/><rect x=\"133\" y=\"35\" width=\"85\" height=\"30\" rx=\"4\" fill=\"#b4c8cd\" stroke=\"#55737c\" stroke-width=\"2\"/><ellipse cx=\"218\" cy=\"50\" rx=\"6\" ry=\"15\" fill=\"#d4e1e6\" stroke=\"#55737c\" stroke-width=\"2\"/><ellipse cx=\"218\" cy=\"50\" rx=\"3\" ry=\"11\" fill=\"#55737c\"/><rect x=\"253\" y=\"35\" width=\"85\" height=\"30\" rx=\"4\" fill=\"#c8bda1\" stroke=\"#6f786f\" stroke-width=\"2\"/><path d=\"M261 35v30\" stroke=\"#687a81\" stroke-width=\"2\" fill=\"none\"/><path d=\"M269 35v30\" stroke=\"#687a81\" stroke-width=\"2\" fill=\"none\"/><path d=\"M277 35v30\" stroke=\"#687a81\" stroke-width=\"2\" fill=\"none\"/><path d=\"M285 35v30\" stroke=\"#687a81\" stroke-width=\"2\" fill=\"none\"/><path d=\"M293 35v30\" stroke=\"#687a81\" stroke-width=\"2\" fill=\"none\"/><path d=\"M301 35v30\" stroke=\"#687a81\" stroke-width=\"2\" fill=\"none\"/><path d=\"M309 35v30\" stroke=\"#687a81\" stroke-width=\"2\" fill=\"none\"/><path d=\"M317 35v30\" stroke=\"#687a81\" stroke-width=\"2\" fill=\"none\"/><path d=\"M325 35v30\" stroke=\"#687a81\" stroke-width=\"2\" fill=\"none\"/><text x=\"60\" y=\"88\">鋼製</text><text x=\"180\" y=\"88\">硬質樹脂</text><text x=\"300\" y=\"88\">可とう樹脂</text><rect x=\"120\" y=\"98\" width=\"120\" height=\"39\" rx=\"4\" fill=\"#e1f3ea\" stroke=\"#007d77\" stroke-width=\"2\"/><text x=\"180\" y=\"114\">図記号 VE</text><text x=\"180\" y=\"131\">今回の管</text>",
+          "equation": "今回の対象：VE管"
+        },
+        {
+          "title": "② 管を延ばす部材はTSカップリング",
+          "text": "同じVE管2本を直線につなぐ部材はTSカップリングです。中央に管を受ける継手が入り、管1と管2を連続した電線の通り道にします。管を箱へつなぐ部品とは形も役割も違います。",
+          "svg": "<rect x=\"18\" y=\"43\" width=\"120\" height=\"38\" rx=\"4\" fill=\"#a3b9c2\" stroke=\"#55737c\" stroke-width=\"2\"/><ellipse cx=\"138\" cy=\"62\" rx=\"6\" ry=\"19\" fill=\"#d4e1e6\" stroke=\"#55737c\" stroke-width=\"2\"/><ellipse cx=\"138\" cy=\"62\" rx=\"3\" ry=\"15\" fill=\"#55737c\"/><rect x=\"222\" y=\"43\" width=\"120\" height=\"38\" rx=\"4\" fill=\"#a3b9c2\" stroke=\"#55737c\" stroke-width=\"2\"/><ellipse cx=\"342\" cy=\"62\" rx=\"6\" ry=\"19\" fill=\"#d4e1e6\" stroke=\"#55737c\" stroke-width=\"2\"/><ellipse cx=\"342\" cy=\"62\" rx=\"3\" ry=\"15\" fill=\"#55737c\"/><rect x=\"127\" y=\"33\" width=\"106\" height=\"58\" rx=\"4\" fill=\"#ccdee0\" stroke=\"#38777f\" stroke-width=\"2\"/><rect x=\"128\" y=\"52\" width=\"104\" height=\"20\" rx=\"4\" fill=\"#f2f7f8\" stroke=\"#55737c\" stroke-width=\"2\"/><path d=\"M18 62H342\" class=\"wire\"/><text x=\"76\" y=\"105\">VE管1</text><text x=\"284\" y=\"105\">VE管2</text><text x=\"180\" y=\"22\">TSカップリング</text><path d=\"M180 107L180 91M184 97L180 91L176 97\" fill=\"none\" stroke=\"#007d77\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"180\" y=\"130\">管と管をつなぐ</text><text x=\"180\" y=\"150\">断面の模式図</text>",
+          "equation": "VE管 ＋ TSカップリング ＋ VE管"
+        },
+        {
+          "title": "③ 管と箱にはボックスコネクタ",
+          "text": "VE管を箱につなぐ箇所には適合する2号ボックスコネクタを使います。配管が集まったり長くなったりする場所のプルボックスは、電線を通すための作業空間を確保する箱です。TSカップリングは管と管、コネクタは管と箱、と接続先で覚えます。",
+          "svg": "<rect x=\"15\" y=\"57\" width=\"108\" height=\"32\" rx=\"4\" fill=\"#a3b9c2\" stroke=\"#55737c\" stroke-width=\"2\"/><ellipse cx=\"123\" cy=\"73\" rx=\"6\" ry=\"16\" fill=\"#d4e1e6\" stroke=\"#55737c\" stroke-width=\"2\"/><ellipse cx=\"123\" cy=\"73\" rx=\"3\" ry=\"12\" fill=\"#55737c\"/><rect x=\"108\" y=\"50\" width=\"54\" height=\"46\" rx=\"4\" fill=\"#ccdee0\" stroke=\"#38777f\" stroke-width=\"2\"/><rect x=\"162\" y=\"25\" width=\"164\" height=\"105\" rx=\"4\" fill=\"#dbe8e9\" stroke=\"#55737c\" stroke-width=\"2\"/><rect x=\"175\" y=\"37\" width=\"138\" height=\"79\" rx=\"4\" fill=\"#fff\" stroke=\"#55737c\" stroke-width=\"2\"/><path d=\"M15 73H246Q270 73 270 99V106\" fill=\"none\" stroke=\"#007d77\" stroke-width=\"3\"/><path d=\"M205 73L240 73M234 77L240 73L234 69\" fill=\"none\" stroke=\"#007d77\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"246\" y=\"52\">プルボックス</text><text x=\"55\" y=\"45\">VE管</text><text x=\"102\" y=\"118\">コネクタ</text><path d=\"M115 108L135 95M139 101L135 95L131 101\" fill=\"none\" stroke=\"#007d77\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"181\" y=\"149\">管と箱・電線の通り道</text>",
+          "equation": "カップリング＝管＋管 ／ コネクタ＝管＋箱"
+        }
+      ],
+      "qid": "R7U16"
+    }
   }
 ]
