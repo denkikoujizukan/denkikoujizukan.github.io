@@ -213,7 +213,33 @@
       "R5UP06",
       "R5UP07",
       "R5UP25"
-    ]
+    ],
+    "metaDesc": "第二種電気工事士の単相3線式を初心者向けに図解。100Vと200V、中性線電流が相殺される理由、不平衡負荷と中性線断線時の電圧を例題で理解できます。",
+    "worked": {
+      "title": "例題：中性線の電流はなぜ0A・5Aになる？",
+      "prompt": "100/200 Vの単相3線式を、抵抗負荷と理想的な配線で考えます。矢印は交流のある半周期の向き、電流・電圧の数値は実効値です。反対の半周期では向きが逆になります。",
+      "parts": [
+        {
+          "title": "① 両側が同じ負荷なら打ち消し合う",
+          "text": "中性線と各外線の間は100 Vです。両方の抵抗が10 Ωなら100÷10＝10 Aずつ。上の負荷から中性線側の合流点に10 A入り、下の負荷へ10 A出るので、電源に戻る中性線には電流が流れません（0 A）。",
+          "svg": "<path d=\"M37 15H270V30M270 58V101M270 129V145H37M37 15V30M37 60V100M37 130V145M37 77H270\" class=\"wire\"/><circle cx=\"37\" cy=\"45\" r=\"15\" class=\"res\"/><text x=\"37\" y=\"50\">~</text><circle cx=\"37\" cy=\"115\" r=\"15\" class=\"res\"/><text x=\"37\" y=\"120\">~</text><text x=\"73\" y=\"45\">100 V</text><text x=\"73\" y=\"116\">100 V</text><text x=\"17\" y=\"15\">L1</text><text x=\"17\" y=\"77\">N</text><text x=\"17\" y=\"145\">L2</text><rect x=\"246\" y=\"30\" width=\"48\" height=\"28\" rx=\"4\" class=\"res\"/><text x=\"270\" y=\"48\">10 Ω</text><rect x=\"246\" y=\"101\" width=\"48\" height=\"28\" rx=\"4\" class=\"res\"/><text x=\"270\" y=\"119\">10 Ω</text><circle cx=\"37\" cy=\"77\" r=\"4\" class=\"dot\"/><circle cx=\"270\" cy=\"77\" r=\"4\" class=\"dot\"/><path d=\"M140 15L190 15M184 19L190 15L184 11\" fill=\"none\" stroke=\"#007d77\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"165\" y=\"10\">10 A</text><path d=\"M190 145L140 145M146 141L140 145L146 149\" fill=\"none\" stroke=\"#007d77\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"165\" y=\"139\">10 A</text><text x=\"170\" y=\"67\">10−10=0 A</text><text x=\"325\" y=\"45\">100 V</text><text x=\"325\" y=\"119\">100 V</text>",
+          "equation": "中性線：10 A − 10 A = 0 A"
+        },
+        {
+          "title": "② 負荷が違うと余った電流が戻る",
+          "text": "下側の抵抗を20 Ωにすると、上は100÷10＝10 A、下は100÷20＝5 Aです。合流点に入る10 Aのうち5 Aが下へ出て、残り5 Aが中性線を通って電源へ戻ります。抵抗負荷の例ではこのように電流の差が流れます。",
+          "svg": "<path d=\"M37 15H270V30M270 58V101M270 129V145H37M37 15V30M37 60V100M37 130V145M37 77H270\" class=\"wire\"/><circle cx=\"37\" cy=\"45\" r=\"15\" class=\"res\"/><text x=\"37\" y=\"50\">~</text><circle cx=\"37\" cy=\"115\" r=\"15\" class=\"res\"/><text x=\"37\" y=\"120\">~</text><text x=\"73\" y=\"45\">100 V</text><text x=\"73\" y=\"116\">100 V</text><text x=\"17\" y=\"15\">L1</text><text x=\"17\" y=\"77\">N</text><text x=\"17\" y=\"145\">L2</text><rect x=\"246\" y=\"30\" width=\"48\" height=\"28\" rx=\"4\" class=\"res\"/><text x=\"270\" y=\"48\">10 Ω</text><rect x=\"246\" y=\"101\" width=\"48\" height=\"28\" rx=\"4\" class=\"res\"/><text x=\"270\" y=\"119\">20 Ω</text><circle cx=\"37\" cy=\"77\" r=\"4\" class=\"dot\"/><circle cx=\"270\" cy=\"77\" r=\"4\" class=\"dot\"/><path d=\"M140 15L190 15M184 19L190 15L184 11\" fill=\"none\" stroke=\"#007d77\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"165\" y=\"10\">10 A</text><path d=\"M190 145L140 145M146 141L140 145L146 149\" fill=\"none\" stroke=\"#007d77\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"165\" y=\"139\">5 A</text><path d=\"M198 77L143 77M149 73L143 77L149 81\" fill=\"none\" stroke=\"#007d77\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"170\" y=\"68\">差の5 A</text><text x=\"325\" y=\"45\">100 V</text><text x=\"325\" y=\"119\">100 V</text>",
+          "equation": "中性線：10 A − 5 A = 5 A"
+        },
+        {
+          "title": "③ 中性線が断線すると100Vを保てない",
+          "text": "中性線が切れると、残った10 Ωと20 Ωは外線間200 Vに対して直列になります。全電流は200÷30≈6.67 A。10 Ωには約66.7 V、20 Ωには約133.3 Vがかかります。100 V機器に過電圧がかかる危険があるため、実設備で再現してはいけません。",
+          "svg": "<path d=\"M37 15H270V30M270 58V101M270 129V145H37M37 15V30M37 60V100M37 130V145M37 77H142M174 77H270\" class=\"wire\"/><circle cx=\"37\" cy=\"45\" r=\"15\" class=\"res\"/><text x=\"37\" y=\"50\">~</text><circle cx=\"37\" cy=\"115\" r=\"15\" class=\"res\"/><text x=\"37\" y=\"120\">~</text><text x=\"73\" y=\"45\">100 V</text><text x=\"73\" y=\"116\">100 V</text><text x=\"17\" y=\"15\">L1</text><text x=\"17\" y=\"77\">N</text><text x=\"17\" y=\"145\">L2</text><rect x=\"246\" y=\"30\" width=\"48\" height=\"28\" rx=\"4\" class=\"res\"/><text x=\"270\" y=\"48\">10 Ω</text><rect x=\"246\" y=\"101\" width=\"48\" height=\"28\" rx=\"4\" class=\"res\"/><text x=\"270\" y=\"119\">20 Ω</text><circle cx=\"37\" cy=\"77\" r=\"4\" class=\"dot\"/><circle cx=\"270\" cy=\"77\" r=\"4\" class=\"dot\"/><path d=\"M140 15L190 15M184 19L190 15L184 11\" fill=\"none\" stroke=\"#007d77\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"165\" y=\"10\">6.67 A</text><path d=\"M190 145L140 145M146 141L140 145L146 149\" fill=\"none\" stroke=\"#007d77\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"165\" y=\"139\">6.67 A</text><path d=\"M145 68L166 86M166 68L145 86\" stroke=\"#ab303a\" stroke-width=\"3\" fill=\"none\"/><text x=\"155\" y=\"59\">断線</text><text x=\"325\" y=\"45\">66.7 V</text><text x=\"325\" y=\"119\">133.3 V</text>",
+          "equation": "断線後：66.7V＋133.3V＝200V"
+        }
+      ],
+      "qid": "R7U07"
+    }
   },
   {
     "slug": "material-electric-meters.html",
@@ -225,15 +251,15 @@
     "parts": [
       {
         "title": "1. 電流計は流れを数える",
-        "text": "電流は電荷が通過する量です。理想的な電流計は回路の流れと同じ経路にあり、内部抵抗はほぼ0。直列の図で覚えると、電流計の記号が読みやすくなります。",
+        "text": "電流は1秒あたりに通過する電荷の量です。電流計は測りたい負荷と同じ経路に入り、理想的な内部抵抗は0 Ωです。実際の計器は内部抵抗が小さいほど回路への影響が小さくなります。",
         "equation": "電流 I [A]：同じ直列経路の電流",
-        "svg": "<path d=\"M38 50H148M192 50H300V129H38V106M38 78V50\" class=\"wire\"/><circle cx=\"170\" cy=\"50\" r=\"22\" class=\"res\"/><text x=\"170\" y=\"57\">A</text><rect x=\"265\" y=\"85\" width=\"42\" height=\"32\" rx=\"4\" class=\"res\"/><text x=\"286\" y=\"105\">負荷</text><path d=\"M20 78H56M28 106H48\" class=\"wire\"/><path d=\"M72 50h44m-8-7 8 7-8 7\" class=\"em\"/><text x=\"95\" y=\"36\">電流</text><text x=\"83\" y=\"97\">電源</text><text x=\"180\" y=\"151\">回路と同じ経路</text>"
+        "svg": "<path d=\"M33 65V25H143M177 25H285V53M285 87V128H33V95\" class=\"wire\"/><circle cx=\"33\" cy=\"80\" r=\"15\" class=\"res\"/><text x=\"33\" y=\"78\">＋</text><text x=\"33\" y=\"90\">−</text><text x=\"68\" y=\"78\">電源</text><rect x=\"260\" y=\"53\" width=\"50\" height=\"34\" rx=\"4\" class=\"res\"/><text x=\"285\" y=\"65\">抵抗</text><text x=\"285\" y=\"82\">負荷</text><circle cx=\"160\" cy=\"25\" r=\"17\" class=\"res\"/><text x=\"160\" y=\"30\">A</text><path d=\"M82 25L126 25M120 29L126 25L120 21\" fill=\"none\" stroke=\"#007d77\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"104\" y=\"16\">電流</text><text x=\"160\" y=\"57\">直列</text><text x=\"163\" y=\"149\">電流の通り道は1本</text>"
       },
       {
         "title": "2. 電圧計は2点間の差を測る",
-        "text": "電圧は電気的な位置エネルギーの差です。理想的な電圧計の内部抵抗は非常に大きく、測りたい負荷の両端に並列に描きます。",
+        "text": "電圧は2点間の電位差です。電圧計は測りたい負荷の両端に並列につなぎます。理想的な内部抵抗は無限大で、実際も非常に大きな値のため、回路から余計な電流をほとんど取りません。",
         "equation": "電圧 V [V]：負荷の両端の電位差",
-        "svg": "<path d=\"M38 32H300V128H38V94M38 66V32M190 32V64M190 108V128\" class=\"wire\"/><path d=\"M20 66H56M28 94H48\" class=\"wire\"/><rect x=\"280\" y=\"64\" width=\"40\" height=\"44\" rx=\"4\" class=\"res\"/><text x=\"300\" y=\"90\">負荷</text><circle cx=\"190\" cy=\"86\" r=\"22\" class=\"res\"/><text x=\"190\" y=\"92\">V</text><circle cx=\"190\" cy=\"32\" r=\"4\" class=\"dot\"/><circle cx=\"190\" cy=\"128\" r=\"4\" class=\"dot\"/><text x=\"244\" y=\"22\">同じ2点</text><text x=\"83\" y=\"83\">電源</text><text x=\"180\" y=\"153\">負荷と並列</text>"
+        "svg": "<path d=\"M33 65V25H285V53M285 87V128H33V95M174 25V53M174 87V128\" class=\"wire\"/><circle cx=\"33\" cy=\"80\" r=\"15\" class=\"res\"/><text x=\"33\" y=\"78\">＋</text><text x=\"33\" y=\"90\">−</text><text x=\"68\" y=\"78\">電源</text><rect x=\"260\" y=\"53\" width=\"50\" height=\"34\" rx=\"4\" class=\"res\"/><text x=\"285\" y=\"65\">抵抗</text><text x=\"285\" y=\"82\">負荷</text><circle cx=\"174\" cy=\"70\" r=\"17\" class=\"res\"/><text x=\"174\" y=\"75\">V</text><circle cx=\"174\" cy=\"25\" r=\"4\" class=\"dot\"/><circle cx=\"174\" cy=\"128\" r=\"4\" class=\"dot\"/><text x=\"210\" y=\"72\">電圧</text><path d=\"M84 25L127 25M121 29L127 25L121 21\" fill=\"none\" stroke=\"#007d77\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"105\" y=\"16\">電流</text><text x=\"174\" y=\"149\">負荷と同じ2点</text>"
       },
       {
         "title": "3. 抵抗計は流れにくさを見る",
@@ -262,7 +288,33 @@
       "R5UA24",
       "R5UA27",
       "R5UP27"
-    ]
+    ],
+    "metaDesc": "電流計はなぜ直列、電圧計はなぜ並列につなぐ？ 第二種電気工事士向けに内部抵抗と測定する電圧・電流の違いを12Vの回路図で解説。関連過去問で練習できます。",
+    "worked": {
+      "title": "例題：12Vの回路で、電流計と電圧計はどこに置く？",
+      "prompt": "12 Vの理想直流電源と6 Ωの抵抗1個からなる回路を考えます。電流は2 A、負荷の両端は12 Vです。回路の状態をできるだけ変えずに測定するには？",
+      "parts": [
+        {
+          "title": "① 電流計は負荷と同じ道へ",
+          "text": "電流を測るには、負荷に流れる電流と同じ電流が計器を通る必要があります。直列なら2 Aを測れます。理想の電流計は内部抵抗0 Ω。例えば内部抵抗0.1 Ωなら12÷(6＋0.1)≈1.97 Aとなるため、小さいほど元の電流に近づきます。",
+          "svg": "<path d=\"M33 65V25H143M177 25H285V53M285 87V128H33V95\" class=\"wire\"/><circle cx=\"33\" cy=\"80\" r=\"15\" class=\"res\"/><text x=\"33\" y=\"78\">＋</text><text x=\"33\" y=\"90\">−</text><text x=\"68\" y=\"78\">12 V</text><rect x=\"260\" y=\"53\" width=\"50\" height=\"34\" rx=\"4\" class=\"res\"/><text x=\"285\" y=\"65\">6 Ω</text><text x=\"285\" y=\"82\">負荷</text><circle cx=\"160\" cy=\"25\" r=\"17\" class=\"res\"/><text x=\"160\" y=\"30\">A</text><path d=\"M82 25L126 25M120 29L126 25L120 21\" fill=\"none\" stroke=\"#007d77\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"104\" y=\"16\">2 A</text><text x=\"160\" y=\"57\">直列</text><text x=\"163\" y=\"149\">電流の通り道は1本</text>",
+          "equation": "電流計A：直列・内部抵抗は小さい"
+        },
+        {
+          "title": "② 電圧計は負荷と同じ2点へ",
+          "text": "電圧を測るには、負荷の両端の電位差を計器にも与えます。並列なら同じ12 Vです。図は理想的な電圧計で、そこには電流が流れず、負荷だけに2 A流れます。理想の電圧計は内部抵抗無限大。例えば1 MΩなら計器には12÷1,000,000＝12 µAしか流れないため、負荷への影響を抑えられます。",
+          "svg": "<path d=\"M33 65V25H285V53M285 87V128H33V95M174 25V53M174 87V128\" class=\"wire\"/><circle cx=\"33\" cy=\"80\" r=\"15\" class=\"res\"/><text x=\"33\" y=\"78\">＋</text><text x=\"33\" y=\"90\">−</text><text x=\"68\" y=\"78\">12 V</text><rect x=\"260\" y=\"53\" width=\"50\" height=\"34\" rx=\"4\" class=\"res\"/><text x=\"285\" y=\"65\">6 Ω</text><text x=\"285\" y=\"82\">負荷</text><circle cx=\"174\" cy=\"70\" r=\"17\" class=\"res\"/><text x=\"174\" y=\"75\">V</text><circle cx=\"174\" cy=\"25\" r=\"4\" class=\"dot\"/><circle cx=\"174\" cy=\"128\" r=\"4\" class=\"dot\"/><text x=\"210\" y=\"72\">12 V</text><path d=\"M84 25L127 25M121 29L127 25L121 21\" fill=\"none\" stroke=\"#007d77\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"105\" y=\"16\">2 A</text><text x=\"174\" y=\"149\">負荷と同じ2点</text>",
+          "equation": "電圧計V：並列・内部抵抗は大きい"
+        },
+        {
+          "title": "③ 内部抵抗が接続位置を決める理由",
+          "text": "電流計を電源と並列に置くと、内部抵抗が非常に小さいため短絡に近づき、大電流や計器の破損につながります。逆に電圧計を直列に置くと、大きな抵抗が入り負荷電流はほとんど流れなくなります。どちらも測定したい回路の状態を変えてしまうため不適切です。",
+          "svg": "<rect x=\"12\" y=\"14\" width=\"162\" height=\"131\" rx=\"6\" fill=\"#fff0e8\" stroke=\"#ab303a\"/><rect x=\"186\" y=\"14\" width=\"162\" height=\"131\" rx=\"6\" fill=\"#edf5f6\" stroke=\"#a1530b\"/><text x=\"93\" y=\"34\">Aを並列にした場合</text><text x=\"267\" y=\"34\">Vを直列にした場合</text><circle cx=\"93\" cy=\"65\" r=\"17\" class=\"res\"/><text x=\"93\" y=\"70\">A</text><circle cx=\"267\" cy=\"65\" r=\"17\" class=\"res\"/><text x=\"267\" y=\"70\">V</text><text x=\"93\" y=\"100\">内部抵抗：小</text><text x=\"267\" y=\"100\">内部抵抗：大</text><text x=\"93\" y=\"124\">短絡に近づく</text><text x=\"267\" y=\"124\">電流がほぼ0</text>",
+          "equation": "理想回路上の比較：実機で試さない"
+        }
+      ],
+      "qid": "R5UA27"
+    }
   },
   {
     "slug": "material-insulation-ground.html",
