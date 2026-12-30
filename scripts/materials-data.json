@@ -116,7 +116,33 @@
       "R5LP03",
       "R5UA03",
       "R5UP03"
-    ]
+    ],
+    "metaDesc": "電力W・電力量Wh/kWh・発熱量J/kJの違いと計算方法を第二種電気工事士向けに図解。400Wの電熱器を45分使う例で時間と単位の変換を解説。",
+    "worked": {
+      "title": "例題：400Wの電熱器を45分使うと、電力量と熱量はいくら？",
+      "prompt": "交流100 Vの電源で4 A（実効値）が流れる抵抗式電熱器を45分間、一定の電力で使います。理想的に受け取った電気エネルギーがすべて熱になる場合を考えます。",
+      "parts": [
+        {
+          "title": "① 電力は1秒あたりのエネルギー",
+          "text": "電熱器は100 Vで4 A流れる抵抗負荷なので、電力は100×4＝400 Wです。これは1秒あたり400 Jの電気エネルギーを受け取り、熱に変える速さです。",
+          "svg": "<path d=\"M35 58V28H300V51M300 92V129H35V92\" class=\"wire\"/><circle cx=\"35\" cy=\"75\" r=\"17\" class=\"res\"/><text x=\"35\" y=\"80\">~</text><text x=\"79\" y=\"80\">100 V</text><rect x=\"263\" y=\"51\" width=\"74\" height=\"41\" rx=\"5\" fill=\"#f8dfab\" stroke=\"#a1530b\" stroke-width=\"2\"/><text x=\"300\" y=\"76\">電熱器</text><path d=\"M90 28L145 28M139 32L145 28L139 24\" fill=\"none\" stroke=\"#007d77\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"118\" y=\"17\">4 A</text><path d=\"M234 43q-10 7 0 14t0 14m-12-28q-10 7 0 14t0 14m-12-28q-10 7 0 14t0 14\" fill=\"none\" stroke=\"#a1530b\" stroke-width=\"2.5\"/><text x=\"224\" y=\"104\">発熱</text><text x=\"175\" y=\"151\">100 V × 4 A = 400 W</text>",
+          "equation": "電力 400 W＝400 J/s"
+        },
+        {
+          "title": "② 45分は0.75時間、電力量は0.3kWh",
+          "text": "電力量は電力×使用時間です。45分÷60＝0.75時間なので400×0.75＝300 Wh。1000 Whが1 kWhだから0.3 kWhです。15分ごとに100 Whずつ貯まると考えると分かりやすくなります。",
+          "svg": "<rect x=\"16\" y=\"30\" width=\"108\" height=\"77\" rx=\"5\" fill=\"#e1f3ea\" stroke=\"#007d77\" stroke-width=\"2\"/><text x=\"70\" y=\"54\">0〜15分</text><text x=\"70\" y=\"81\">100 Wh</text><rect x=\"126\" y=\"30\" width=\"108\" height=\"77\" rx=\"5\" fill=\"#e1f3ea\" stroke=\"#007d77\" stroke-width=\"2\"/><text x=\"180\" y=\"54\">15〜30分</text><text x=\"180\" y=\"81\">100 Wh</text><rect x=\"236\" y=\"30\" width=\"108\" height=\"77\" rx=\"5\" fill=\"#e1f3ea\" stroke=\"#007d77\" stroke-width=\"2\"/><text x=\"290\" y=\"54\">30〜45分</text><text x=\"290\" y=\"81\">100 Wh</text><path d=\"M16 116V125H344V116\" class=\"wire\"/><text x=\"180\" y=\"148\">45分で 300 Wh = 0.3 kWh</text>",
+          "equation": "400 W × 0.75 h＝300 Wh＝0.3 kWh"
+        },
+        {
+          "title": "③ Jで求めるときは秒に変換",
+          "text": "1 W＝1 J/sなので、熱量をJで答えるには時間を秒にします。45分×60＝2700秒。400 J/s×2700秒＝1,080,000 J＝1080 kJです。WhとJは同じエネルギーを異なる単位で表したものです。",
+          "svg": "<rect x=\"15\" y=\"25\" width=\"120\" height=\"49\" rx=\"5\" fill=\"#e1f3ea\" stroke=\"#007d77\" stroke-width=\"2\"/><text x=\"75\" y=\"42\">時間</text><text x=\"75\" y=\"64\">45 分</text><path d=\"M139 50L220 50M214 54L220 50L214 46\" fill=\"none\" stroke=\"#007d77\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"179\" y=\"40\">×60</text><rect x=\"225\" y=\"25\" width=\"120\" height=\"49\" rx=\"5\" fill=\"#fff\" stroke=\"#38777f\" stroke-width=\"2\"/><text x=\"285\" y=\"42\">秒へ</text><text x=\"285\" y=\"64\">2700 秒</text><rect x=\"22\" y=\"91\" width=\"316\" height=\"38\" rx=\"5\" fill=\"#f8dfab\" stroke=\"#a1530b\" stroke-width=\"2\"/><text x=\"180\" y=\"116\">400 J/s × 2700 s = 1,080,000 J</text><text x=\"180\" y=\"151\">1000 J = 1 kJ</text>",
+          "equation": "発熱量 1,080,000 J＝1080 kJ"
+        }
+      ],
+      "qid": "U03"
+    }
   },
   {
     "slug": "material-power-factor.html",
@@ -384,7 +410,33 @@
       "R5UA25",
       "R5UA26",
       "R5UP26"
-    ]
+    ],
+    "metaDesc": "絶縁抵抗はなぜ大きいほどよく、接地抵抗はなぜ小さいほどよい？ 第二種電気工事士向けに漏電の経路、MΩとΩ、D種接地と絶縁抵抗の基準を例題で比較。",
+    "worked": {
+      "title": "例題：絶縁0.5MΩ・接地80Ω、どちらも基準を満たす？",
+      "prompt": "使用電圧・対地電圧がいずれも100 Vの低圧電路で、D種接地が必要な機器を想定します。接地抵抗の緩和条件は適用しない場合です。検査の例として絶縁抵抗0.5 MΩ、接地抵抗80 Ωが得られたとき、各数値の基準を確認します。",
+      "parts": [
+        {
+          "title": "① 絶縁抵抗は電気が外へ漏れるのを防ぐ",
+          "text": "導体を囲う絶縁体は、本来流れてほしい経路から電気が漏れないようにします。絶縁抵抗が大きいほど漏れにくくなります。この電圧区分の絶縁抵抗の基準は0.1 MΩ以上（省令第58条の表）。0.5 MΩは0.1 MΩ以上です。",
+          "svg": "<rect x=\"18\" y=\"25\" width=\"216\" height=\"104\" rx=\"5\" fill=\"#e4edf4\" stroke=\"#55737c\" stroke-width=\"2\"/><rect x=\"40\" y=\"45\" width=\"172\" height=\"42\" rx=\"5\" fill=\"#a4d0e6\" stroke=\"#38777f\" stroke-width=\"2\"/><rect x=\"56\" y=\"59\" width=\"142\" height=\"14\" rx=\"5\" fill=\"#b9793e\"/><text x=\"125\" y=\"18\">金属外箱</text><text x=\"124\" y=\"42\">絶縁被覆</text><text x=\"126\" y=\"71\">導体</text><path d=\"M181 74V122\" stroke=\"#ab303a\" stroke-dasharray=\"5 3\" stroke-width=\"2\" fill=\"none\"/><path d=\"M175 100L187 112M187 100L175 112\" stroke=\"#ab303a\" stroke-width=\"3\"/><text x=\"117\" y=\"113\">漏れにくい</text><rect x=\"244\" y=\"47\" width=\"103\" height=\"60\" rx=\"5\" fill=\"#e1f3ea\" stroke=\"#007d77\" stroke-width=\"2\"/><text x=\"295\" y=\"65\">絶縁抵抗</text><text x=\"295\" y=\"84\">0.5 MΩ</text><text x=\"295\" y=\"99\">基準以上</text>",
+          "equation": "0.5 MΩ ≥ 0.1 MΩ"
+        },
+        {
+          "title": "② 接地抵抗は異常時の大地への経路",
+          "text": "絶縁不良などで外箱に電圧がかかると、接地は大地への電流経路の抵抗を小さくし、感電リスクを減らすために役立ちます。D種接地の原則は100 Ω以下（電技解釈第17条）。80 Ωは100 Ω以下です。接地と遮断装置などを組み合わせて安全を確保します。",
+          "svg": "<rect x=\"18\" y=\"25\" width=\"216\" height=\"104\" rx=\"5\" fill=\"#e4edf4\" stroke=\"#55737c\" stroke-width=\"2\"/><rect x=\"40\" y=\"45\" width=\"172\" height=\"42\" rx=\"5\" fill=\"#a4d0e6\" stroke=\"#38777f\" stroke-width=\"2\"/><rect x=\"56\" y=\"59\" width=\"142\" height=\"14\" rx=\"5\" fill=\"#b9793e\"/><text x=\"125\" y=\"18\">金属外箱</text><text x=\"124\" y=\"42\">絶縁被覆</text><text x=\"126\" y=\"71\">導体</text><path d=\"M198 66H234\" stroke=\"#ab303a\" stroke-width=\"3\" fill=\"none\"/><circle cx=\"234\" cy=\"66\" r=\"4\" class=\"dot\"/><rect x=\"15\" y=\"132\" width=\"330\" height=\"22\" rx=\"3\" fill=\"#c9ab77\"/><text x=\"60\" y=\"148\">大地</text><path d=\"M234 66H290V150\" class=\"wire\"/><path d=\"M290 84L290 126M286 120L290 126L294 120\" fill=\"none\" stroke=\"#007d77\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"287\" y=\"49\">接地線</text><text x=\"258\" y=\"101\">80 Ω</text><text x=\"192\" y=\"114\">異常時</text><text x=\"322\" y=\"149\">接地極</text>",
+          "equation": "80 Ω ≤ 100 Ω"
+        },
+        {
+          "title": "③ 判定は大きい・小さいが逆",
+          "text": "絶縁抵抗と接地抵抗は役割が違うので、不等号も逆になります。たとえば絶縁0.08 MΩは0.1 MΩ未満、接地140 Ωは100 Ω超で、今回の条件ではどちらも基準外です。数値が基準内でも、実設備の安全は必要な検査・条件全体で判断します。",
+          "svg": "<rect x=\"14\" y=\"18\" width=\"160\" height=\"126\" rx=\"5\" fill=\"#fff\" stroke=\"#38777f\" stroke-width=\"2\"/><rect x=\"186\" y=\"18\" width=\"160\" height=\"126\" rx=\"5\" fill=\"#fff\" stroke=\"#38777f\" stroke-width=\"2\"/><text x=\"94\" y=\"38\">絶縁抵抗</text><text x=\"266\" y=\"38\">接地抵抗</text><text x=\"94\" y=\"58\">0.1 MΩ 以上</text><text x=\"266\" y=\"58\">100 Ω 以下</text><rect x=\"23\" y=\"70\" width=\"142\" height=\"28\" rx=\"5\" fill=\"#e1f3ea\" stroke=\"#007d77\" stroke-width=\"2\"/><text x=\"94\" y=\"89\">0.5 MΩ　適合</text><rect x=\"195\" y=\"70\" width=\"142\" height=\"28\" rx=\"5\" fill=\"#e1f3ea\" stroke=\"#007d77\" stroke-width=\"2\"/><text x=\"266\" y=\"89\">80 Ω　適合</text><rect x=\"23\" y=\"105\" width=\"142\" height=\"28\" rx=\"5\" fill=\"#fae7e7\" stroke=\"#ab303a\" stroke-width=\"2\"/><text x=\"94\" y=\"124\">0.08 MΩ　基準外</text><rect x=\"195\" y=\"105\" width=\"142\" height=\"28\" rx=\"5\" fill=\"#fae7e7\" stroke=\"#ab303a\" stroke-width=\"2\"/><text x=\"266\" y=\"124\">140 Ω　基準外</text>",
+          "equation": "絶縁は大きく、接地は小さく"
+        }
+      ],
+      "qid": "R5UA26"
+    }
   },
   {
     "slug": "material-three-phase.html",
