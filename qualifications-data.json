@@ -295,6 +295,308 @@
           "差 ΔI"
         ]
       }
+    ],
+    "officialQuestions": [
+      {
+        "id": "D1R7L01",
+        "kind": "official-past",
+        "subject": "基礎理論",
+        "prompt": "平行平板間の電界",
+        "options": [
+          "イ",
+          "ロ",
+          "ハ",
+          "ニ"
+        ],
+        "answer": 3,
+        "steps": [
+          "電界は電圧がどれだけ短い距離で変わるかを表す。",
+          "極板間の距離は1 mm、すなわち0.001 m。電圧を距離で割る。",
+          "E=100÷0.001=100,000 V/m。選択肢ニ。"
+        ],
+        "labels": [
+          "電圧100 V",
+          "間隔0.001 m",
+          "電界10⁵ V/m"
+        ],
+        "diagram": "capacitor-single",
+        "exam": "令和7年度下期 第一種電気工事士 学科試験（2025年10月5日）",
+        "number": 1,
+        "page": 3,
+        "paper": "https://www.shiken.or.jp/construction/upload/20251005_co_first_q01.pdf",
+        "answers": "https://www.shiken.or.jp/construction/upload/20251005_co_first_a01.pdf",
+        "source": "https://www.shiken.or.jp/construction/first/qa/"
+      },
+      {
+        "id": "D1R7L03",
+        "kind": "official-past",
+        "subject": "基礎理論",
+        "prompt": "直列RL回路の交流電流",
+        "options": [
+          "イ",
+          "ロ",
+          "ハ",
+          "ニ"
+        ],
+        "answer": 2,
+        "steps": [
+          "コイルのリアクタンスは角周波数×インダクタンス。",
+          "500×0.008=4 Ω。抵抗3 Ωと直角に合成すると√(3²+4²)=5 Ω。",
+          "I=100/5=20 A。選択肢ハ。"
+        ],
+        "labels": [
+          "R=3 Ω",
+          "X=4 Ω",
+          "Z=5 Ω、I=20 A"
+        ],
+        "diagram": "vector",
+        "exam": "令和7年度下期 第一種電気工事士 学科試験（2025年10月5日）",
+        "number": 3,
+        "page": 3,
+        "paper": "https://www.shiken.or.jp/construction/upload/20251005_co_first_q01.pdf",
+        "answers": "https://www.shiken.or.jp/construction/upload/20251005_co_first_a01.pdf",
+        "source": "https://www.shiken.or.jp/construction/first/qa/"
+      },
+      {
+        "id": "D1R7L04",
+        "kind": "official-past",
+        "subject": "基礎理論",
+        "prompt": "半波整流と抵抗の消費電力",
+        "options": [
+          "イ",
+          "ロ",
+          "ハ",
+          "ニ"
+        ],
+        "answer": 2,
+        "steps": [
+          "ダイオードは一方向だけ電流を通す。1周期の半分だけ抵抗に電流が流れる。",
+          "整流前の100 V実効値なら抵抗10 Ωで100²/10=1,000 W。半波では平均電力が半分。",
+          "1,000÷2=500 W。選択肢ハ。"
+        ],
+        "labels": [
+          "交流100 V",
+          "半周期だけ通電",
+          "平均500 W"
+        ],
+        "diagram": "half-wave",
+        "exam": "令和7年度下期 第一種電気工事士 学科試験（2025年10月5日）",
+        "number": 4,
+        "page": 3,
+        "paper": "https://www.shiken.or.jp/construction/upload/20251005_co_first_q01.pdf",
+        "answers": "https://www.shiken.or.jp/construction/upload/20251005_co_first_a01.pdf",
+        "source": "https://www.shiken.or.jp/construction/first/qa/"
+      },
+      {
+        "id": "D1R7L07",
+        "kind": "official-past",
+        "subject": "受電・配電",
+        "prompt": "単相3線式配電の電線損失",
+        "options": [
+          "イ",
+          "ロ",
+          "ハ",
+          "ニ"
+        ],
+        "answer": 2,
+        "steps": [
+          "2つの負荷は同じ電力・力率でバランスしている。中性線の電流は相殺される。",
+          "各外線の電流は800÷(100×0.8)=10 A。1本の電線損失は10²×0.4=40 W。",
+          "外線2本で40×2=80 W。選択肢ハ。"
+        ],
+        "labels": [
+          "外線10 Aずつ",
+          "中性線0 A",
+          "合計80 W"
+        ],
+        "diagram": "three",
+        "exam": "令和7年度下期 第一種電気工事士 学科試験（2025年10月5日）",
+        "number": 7,
+        "page": 4,
+        "paper": "https://www.shiken.or.jp/construction/upload/20251005_co_first_q01.pdf",
+        "answers": "https://www.shiken.or.jp/construction/upload/20251005_co_first_a01.pdf",
+        "source": "https://www.shiken.or.jp/construction/first/qa/"
+      },
+      {
+        "id": "D1R7L10",
+        "kind": "official-past",
+        "subject": "電気機器",
+        "prompt": "誘導電動機の回転速度",
+        "options": [
+          "イ",
+          "ロ",
+          "ハ",
+          "ニ"
+        ],
+        "answer": 1,
+        "steps": [
+          "回転磁界が作る同期速度は120f/p。",
+          "60 Hz、4極なので同期速度は120×60/4=1,800 rpm。回転子は滑り5%だけ遅い。",
+          "1,800×(1−0.05)=1,710 rpm。選択肢ロ。"
+        ],
+        "labels": [
+          "4極・60 Hz",
+          "同期1,800 rpm",
+          "実速度1,710 rpm"
+        ],
+        "diagram": "motor",
+        "exam": "令和7年度下期 第一種電気工事士 学科試験（2025年10月5日）",
+        "number": 10,
+        "page": 5,
+        "paper": "https://www.shiken.or.jp/construction/upload/20251005_co_first_q01.pdf",
+        "answers": "https://www.shiken.or.jp/construction/upload/20251005_co_first_a01.pdf",
+        "source": "https://www.shiken.or.jp/construction/first/qa/"
+      },
+      {
+        "id": "D1R7L11",
+        "kind": "official-past",
+        "subject": "電気機器",
+        "prompt": "変圧器の鉄損と印加電圧",
+        "options": [
+          "イ",
+          "ロ",
+          "ハ",
+          "ニ"
+        ],
+        "answer": 1,
+        "steps": [
+          "鉄心の磁化を繰り返すとヒステリシス損、鉄心中のうず電流でうず電流損が生じる。",
+          "周波数一定のもとで電圧を上げると鉄心の磁束密度が大きくなる。",
+          "両損失の合計である鉄損は増える。選択肢ロ。"
+        ],
+        "labels": [
+          "鉄心の磁化",
+          "電圧↑・磁束密度↑",
+          "鉄損↑"
+        ],
+        "diagram": "transform",
+        "exam": "令和7年度下期 第一種電気工事士 学科試験（2025年10月5日）",
+        "number": 11,
+        "page": 5,
+        "paper": "https://www.shiken.or.jp/construction/upload/20251005_co_first_q01.pdf",
+        "answers": "https://www.shiken.or.jp/construction/upload/20251005_co_first_a01.pdf",
+        "source": "https://www.shiken.or.jp/construction/first/qa/"
+      },
+      {
+        "id": "D1R7L12",
+        "kind": "official-past",
+        "subject": "電気機器",
+        "prompt": "LEDの発光に必要な電圧",
+        "options": [
+          "イ",
+          "ロ",
+          "ハ",
+          "ニ"
+        ],
+        "answer": 1,
+        "steps": [
+          "LEDは半導体の接合部で電子と正孔が再結合すると光を放つ。",
+          "チップ1個を光らせる順方向電圧は色や種類によるが数V程度。交流100 Vの製品には電源回路がある。",
+          "チップの動作電圧が直流100 V以上という記述が誤り。選択肢ロ。"
+        ],
+        "labels": [
+          "pn接合",
+          "順方向数V",
+          "電源100 V≠チップ電圧"
+        ],
+        "diagram": "led",
+        "exam": "令和7年度下期 第一種電気工事士 学科試験（2025年10月5日）",
+        "number": 12,
+        "page": 6,
+        "paper": "https://www.shiken.or.jp/construction/upload/20251005_co_first_q01.pdf",
+        "answers": "https://www.shiken.or.jp/construction/upload/20251005_co_first_a01.pdf",
+        "source": "https://www.shiken.or.jp/construction/first/qa/"
+      },
+      {
+        "id": "D1R7L15",
+        "kind": "official-past",
+        "subject": "電気機器",
+        "prompt": "自然冷媒を使う給湯機器",
+        "options": [
+          "イ",
+          "ロ",
+          "ハ",
+          "ニ"
+        ],
+        "answer": 0,
+        "steps": [
+          "写真の機器は冷媒を圧縮・循環させる方式の給湯機器。",
+          "二酸化炭素を自然冷媒として使い、外気の熱をお湯へ移動させる。",
+          "自然冷媒ヒートポンプ給湯器（エコキュート）。選択肢イ。"
+        ],
+        "labels": [
+          "空気の熱",
+          "CO₂冷媒循環",
+          "お湯へ熱を移動"
+        ],
+        "diagram": "heatpump",
+        "exam": "令和7年度下期 第一種電気工事士 学科試験（2025年10月5日）",
+        "number": 15,
+        "page": 6,
+        "paper": "https://www.shiken.or.jp/construction/upload/20251005_co_first_q01.pdf",
+        "answers": "https://www.shiken.or.jp/construction/upload/20251005_co_first_a01.pdf",
+        "source": "https://www.shiken.or.jp/construction/first/qa/"
+      },
+      {
+        "id": "D1R7L18",
+        "kind": "official-past",
+        "subject": "受電・配電",
+        "prompt": "架空送電線のがいしの雷害対策",
+        "options": [
+          "イ",
+          "ロ",
+          "ハ",
+          "ニ"
+        ],
+        "answer": 0,
+        "steps": [
+          "がいしは電線を支持し、鉄塔などに電気が流れないよう絶縁する。",
+          "雷の異常電圧がかかった時に、がいしの表面を通るアークを防止・誘導するためアークホーンを設ける。",
+          "ダンパは風で生じる振動対策。雷害対策としてアークホーンを選ぶ。選択肢イ。"
+        ],
+        "labels": [
+          "電線とがいし",
+          "雷による異常電圧",
+          "アークホーン"
+        ],
+        "diagram": "lightning",
+        "exam": "令和7年度下期 第一種電気工事士 学科試験（2025年10月5日）",
+        "number": 18,
+        "page": 7,
+        "paper": "https://www.shiken.or.jp/construction/upload/20251005_co_first_q01.pdf",
+        "answers": "https://www.shiken.or.jp/construction/upload/20251005_co_first_a01.pdf",
+        "source": "https://www.shiken.or.jp/construction/first/qa/"
+      },
+      {
+        "id": "D1R7L19",
+        "kind": "official-past",
+        "subject": "電気機器",
+        "prompt": "変圧器を並列運転する際の条件",
+        "options": [
+          "イ",
+          "ロ",
+          "ハ",
+          "ニ"
+        ],
+        "answer": 3,
+        "steps": [
+          "極性が合わないと電圧差により大きな循環電流が流れる。変圧比を合わせるのも同じ理由。",
+          "インピーダンス電圧が異なると負荷の分担が不均衡になるため揃える。",
+          "効率が同じこと自体は並列運転の必須条件ではない。選択肢ニ。"
+        ],
+        "labels": [
+          "極性一致",
+          "変圧比・インピーダンス一致",
+          "効率一致は必須でない"
+        ],
+        "diagram": "parallel-transform",
+        "exam": "令和7年度下期 第一種電気工事士 学科試験（2025年10月5日）",
+        "number": 19,
+        "page": 7,
+        "paper": "https://www.shiken.or.jp/construction/upload/20251005_co_first_q01.pdf",
+        "answers": "https://www.shiken.or.jp/construction/upload/20251005_co_first_a01.pdf",
+        "source": "https://www.shiken.or.jp/construction/first/qa/"
+      }
     ]
   },
   {
@@ -702,6 +1004,318 @@
           "最大 40 kW",
           "負荷率50%"
         ]
+      }
+    ],
+    "officialQuestions": [
+      {
+        "id": "D3R7UT01",
+        "kind": "official-past",
+        "subject": "理論",
+        "prompt": "コンデンサ間の電荷移動とエネルギー",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "answer": 1,
+        "steps": [
+          "接続前の全電荷はCV。2個目は未充電。",
+          "並列接続後は容量3Cなので共通電圧はCV/(3C)=V/3。",
+          "全エネルギーは½×3C×(V/3)²=CV²/6。選択肢2。"
+        ],
+        "labels": [
+          "初期電荷 CV",
+          "合計3C、電圧V/3",
+          "CV²/6"
+        ],
+        "diagram": "capacitor",
+        "exam": "令和7年度上期 第三種電気主任技術者 理論科目（2025年8月31日）",
+        "number": 1,
+        "page": 4,
+        "paper": "https://www.shiken.or.jp/chief/upload/20250831_ch_third_q01.pdf",
+        "answers": "https://www.shiken.or.jp/chief/upload/20250831_ch_third_a01.pdf",
+        "source": "https://www.shiken.or.jp/chief/third/qa/"
+      },
+      {
+        "id": "D3R7UT02",
+        "kind": "official-past",
+        "subject": "理論",
+        "prompt": "誘電率が静電容量に与える影響",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "answer": 4,
+        "steps": [
+          "球状導体は電荷Qを保ったまま周囲の媒質が変わる。",
+          "静電容量はC=4πεr。比誘電率が2になるとCは2倍。V=Q/Cより電位は半分。",
+          "電束密度は自由電荷が一定なので変わらない。正しいのは静電容量が2倍。選択肢5。"
+        ],
+        "labels": [
+          "電荷Qは一定",
+          "誘電率2倍",
+          "静電容量2倍"
+        ],
+        "diagram": "sphere",
+        "exam": "令和7年度上期 第三種電気主任技術者 理論科目（2025年8月31日）",
+        "number": 2,
+        "page": 5,
+        "paper": "https://www.shiken.or.jp/chief/upload/20250831_ch_third_q01.pdf",
+        "answers": "https://www.shiken.or.jp/chief/upload/20250831_ch_third_a01.pdf",
+        "source": "https://www.shiken.or.jp/chief/third/qa/"
+      },
+      {
+        "id": "D3R7UT03",
+        "kind": "official-past",
+        "subject": "理論",
+        "prompt": "コイルの巻数と自己インダクタンス",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "answer": 2,
+        "steps": [
+          "同じ鉄心で磁気飽和や漏れ磁束がなければ、磁束は巻数×電流に比例する。",
+          "インダクタンスは鎖交磁束/電流なので、Lは巻数の2乗に比例する。",
+          "9Lとなるには巻数を√9=3倍にする。n=3N、選択肢3。"
+        ],
+        "labels": [
+          "同じ磁気回路",
+          "L∝N²",
+          "巻数3N"
+        ],
+        "diagram": "transform",
+        "exam": "令和7年度上期 第三種電気主任技術者 理論科目（2025年8月31日）",
+        "number": 3,
+        "page": 6,
+        "paper": "https://www.shiken.or.jp/chief/upload/20250831_ch_third_q01.pdf",
+        "answers": "https://www.shiken.or.jp/chief/upload/20250831_ch_third_a01.pdf",
+        "source": "https://www.shiken.or.jp/chief/third/qa/"
+      },
+      {
+        "id": "D3R7UT04",
+        "kind": "official-past",
+        "subject": "理論",
+        "prompt": "直線電流と円形コイルの磁界",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "answer": 4,
+        "steps": [
+          "直線電流から距離aでの磁界はI₁/(2πa)。",
+          "一巻き円形コイル中心の磁界はI₂/(2a)。",
+          "両者を等しいと置くとI₁=πI₂。選択肢5。"
+        ],
+        "labels": [
+          "直線：I₁/(2πa)",
+          "円形：I₂/(2a)",
+          "I₁=πI₂"
+        ],
+        "diagram": "field",
+        "exam": "令和7年度上期 第三種電気主任技術者 理論科目（2025年8月31日）",
+        "number": 4,
+        "page": 7,
+        "paper": "https://www.shiken.or.jp/chief/upload/20250831_ch_third_q01.pdf",
+        "answers": "https://www.shiken.or.jp/chief/upload/20250831_ch_third_a01.pdf",
+        "source": "https://www.shiken.or.jp/chief/third/qa/"
+      },
+      {
+        "id": "D3R7UT05",
+        "kind": "official-past",
+        "subject": "理論",
+        "prompt": "RLC回路の放電とエネルギー保存",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "answer": 4,
+        "steps": [
+          "最初に電気エネルギーを持つのは充電されたコンデンサ。量は½CV²。",
+          "スイッチを閉じるとコンデンサとコイルで一時的にエネルギーをやり取りするが、抵抗には熱損失が生じる。",
+          "十分時間が経過すると蓄積エネルギーは0。抵抗に消費された量は½CV²。選択肢5。"
+        ],
+        "labels": [
+          "蓄積½CV²",
+          "抵抗で熱に変換",
+          "消費½CV²"
+        ],
+        "diagram": "rlc",
+        "exam": "令和7年度上期 第三種電気主任技術者 理論科目（2025年8月31日）",
+        "number": 5,
+        "page": 8,
+        "paper": "https://www.shiken.or.jp/chief/upload/20250831_ch_third_q01.pdf",
+        "answers": "https://www.shiken.or.jp/chief/upload/20250831_ch_third_a01.pdf",
+        "source": "https://www.shiken.or.jp/chief/third/qa/"
+      },
+      {
+        "id": "D3R7UT06",
+        "kind": "official-past",
+        "subject": "理論",
+        "prompt": "テブナン等価回路と短絡電流",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "answer": 1,
+        "steps": [
+          "端子の開放電圧は10 V。その端子に15 Ωの抵抗を接続すると4 Vになる。",
+          "等価内部抵抗Rthと15 Ωの分圧から4=10×15/(Rth+15)。Rth=22.5 Ω。",
+          "短絡電流は10/22.5≒0.44 A。選択肢2。"
+        ],
+        "labels": [
+          "開放10 V",
+          "等価内部抵抗22.5 Ω",
+          "短絡0.44 A"
+        ],
+        "diagram": "thevenin",
+        "exam": "令和7年度上期 第三種電気主任技術者 理論科目（2025年8月31日）",
+        "number": 6,
+        "page": 9,
+        "paper": "https://www.shiken.or.jp/chief/upload/20250831_ch_third_q01.pdf",
+        "answers": "https://www.shiken.or.jp/chief/upload/20250831_ch_third_a01.pdf",
+        "source": "https://www.shiken.or.jp/chief/third/qa/"
+      },
+      {
+        "id": "D3R7UT08",
+        "kind": "official-past",
+        "subject": "理論",
+        "prompt": "正弦波電流が指定値に達する時刻",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "answer": 4,
+        "steps": [
+          "振幅4√2 Aの正弦波。初めて4 Aになるのは振幅の1/√2になった瞬間。",
+          "sinθ=1/√2となる最初の角度はπ/4。角周波数は120π rad/s。",
+          "120πt=π/4からt=1/480 s。選択肢5。"
+        ],
+        "labels": [
+          "最大4√2 A",
+          "位相π/4",
+          "1/480 s"
+        ],
+        "diagram": "wave",
+        "exam": "令和7年度上期 第三種電気主任技術者 理論科目（2025年8月31日）",
+        "number": 8,
+        "page": 11,
+        "paper": "https://www.shiken.or.jp/chief/upload/20250831_ch_third_q01.pdf",
+        "answers": "https://www.shiken.or.jp/chief/upload/20250831_ch_third_a01.pdf",
+        "source": "https://www.shiken.or.jp/chief/third/qa/"
+      },
+      {
+        "id": "D3R7UT09",
+        "kind": "official-past",
+        "subject": "理論",
+        "prompt": "並列交流負荷の電流と力率",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "answer": 2,
+        "steps": [
+          "誘導性負荷30 Aのうち有効成分は30×0.8=24 A、無効成分は30×0.6=18 A。",
+          "抵抗を追加しても無効成分18 Aは変わらない。全電流82 Aなので有効成分は√(82²−18²)=80 A。",
+          "増えた有効電流80−24=56 A。追加抵抗140/56=2.5 Ω。選択肢3。"
+        ],
+        "labels": [
+          "24 A・18 A",
+          "全体の有効80 A",
+          "R=2.5 Ω"
+        ],
+        "diagram": "vector",
+        "exam": "令和7年度上期 第三種電気主任技術者 理論科目（2025年8月31日）",
+        "number": 9,
+        "page": 12,
+        "paper": "https://www.shiken.or.jp/chief/upload/20250831_ch_third_q01.pdf",
+        "answers": "https://www.shiken.or.jp/chief/upload/20250831_ch_third_a01.pdf",
+        "source": "https://www.shiken.or.jp/chief/third/qa/"
+      },
+      {
+        "id": "D3R7UT12",
+        "kind": "official-past",
+        "subject": "理論",
+        "prompt": "電界と熱電子の運動エネルギー",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "answer": 4,
+        "steps": [
+          "6 mmは0.006 m。平等電界なので電圧を距離で割る。",
+          "2,000/0.006≒3.3×10⁵ V/m。加熱した金属表面から熱電子が放出される。",
+          "電子が得るエネルギーeV=1.6×10⁻¹⁹×2,000=3.2×10⁻¹⁶ J。選択肢5。"
+        ],
+        "labels": [
+          "電極間6 mm",
+          "電界3.3×10⁵ V/m",
+          "熱電子3.2×10⁻¹⁶ J"
+        ],
+        "diagram": "electron",
+        "exam": "令和7年度上期 第三種電気主任技術者 理論科目（2025年8月31日）",
+        "number": 12,
+        "page": 15,
+        "paper": "https://www.shiken.or.jp/chief/upload/20250831_ch_third_q01.pdf",
+        "answers": "https://www.shiken.or.jp/chief/upload/20250831_ch_third_a01.pdf",
+        "source": "https://www.shiken.or.jp/chief/third/qa/"
+      },
+      {
+        "id": "D3R7UT14",
+        "kind": "official-past",
+        "subject": "理論",
+        "prompt": "磁束と磁束密度の単位",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "answer": 3,
+        "steps": [
+          "磁束はある面を通る磁界の量を表す。その単位はWb（ウェーバ）。",
+          "磁束密度は単位面積あたりの磁束でT（テスラ）。1 T=1 Wb/m²。",
+          "磁束とTの組合せが誤り。選択肢4。"
+        ],
+        "labels": [
+          "磁束 Φ：Wb",
+          "面積 S：m²",
+          "磁束密度 B：T=Wb/m²"
+        ],
+        "diagram": "flux",
+        "exam": "令和7年度上期 第三種電気主任技術者 理論科目（2025年8月31日）",
+        "number": 14,
+        "page": 17,
+        "paper": "https://www.shiken.or.jp/chief/upload/20250831_ch_third_q01.pdf",
+        "answers": "https://www.shiken.or.jp/chief/upload/20250831_ch_third_a01.pdf",
+        "source": "https://www.shiken.or.jp/chief/third/qa/"
       }
     ]
   },

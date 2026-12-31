@@ -4,3 +4,5 @@
 @media(max-width:650px){.qualification-diagnostic-title{display:block}.qualification-diagnostic-title p{margin-top:4px}.qualification-diagnostic-title h2{line-height:1.45;word-break:normal}}
 
 @media(max-width:650px){.hub-nav{gap:3px;min-width:0}.hub-nav .nav{white-space:nowrap;font-size:12px;padding:9px 5px}.hub-nav .nav.active{border-radius:8px}}
+
+.official-reference{padding:14px;background:#edf5f8;border:1px solid #c7dce4;border-radius:12px;margin:12px 0;overflow-wrap:anywhere}.official-reference p{margin:0 0 10px}.official-reference .btn{display:block;text-align:center;white-space:normal}.official-qualification-box{border:2px solid #a3cbd2}.official-qualification-box h2{line-height:1.4}.qualification-diagram text{font-family:inherit}
