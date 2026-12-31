@@ -328,6 +328,36 @@
         "source": "https://www.shiken.or.jp/construction/first/qa/"
       },
       {
+        "id": "D1R7L02",
+        "kind": "official-past",
+        "subject": "基礎理論",
+        "prompt": "スイッチを閉じたときの分圧",
+        "options": [
+          "イ",
+          "ロ",
+          "ハ",
+          "ニ"
+        ],
+        "answer": 3,
+        "steps": [
+          "開いているときは2 ΩとRが直列。60 VのうちRに36 V、2 Ωに24 Vかかる。",
+          "電流は24/2=12 A、R=36/12=3 Ω。閉じると6 Ωと3 Ωが並列になり合成2 Ω。",
+          "直列2 Ωと並列部分2 Ωで60 Vを同じ割合に分ける。Rの電圧は30 V。選択肢ニ。"
+        ],
+        "labels": [
+          "開：24 V＋36 V",
+          "閉：3 Ω∥6 Ω=2 Ω",
+          "60 Vを半分：30 V"
+        ],
+        "diagram": "switch-r",
+        "exam": "令和7年度下期 第一種電気工事士 学科試験（2025年10月5日）",
+        "number": 2,
+        "page": 3,
+        "paper": "https://www.shiken.or.jp/construction/upload/20251005_co_first_q01.pdf",
+        "answers": "https://www.shiken.or.jp/construction/upload/20251005_co_first_a01.pdf",
+        "source": "https://www.shiken.or.jp/construction/first/qa/"
+      },
+      {
         "id": "D1R7L03",
         "kind": "official-past",
         "subject": "基礎理論",
@@ -388,6 +418,66 @@
         "source": "https://www.shiken.or.jp/construction/first/qa/"
       },
       {
+        "id": "D1R7L05",
+        "kind": "official-past",
+        "subject": "基礎理論",
+        "prompt": "Δ抵抗負荷とYリアクトルの消費電力",
+        "options": [
+          "イ",
+          "ロ",
+          "ハ",
+          "ニ"
+        ],
+        "answer": 0,
+        "steps": [
+          "三相の抵抗はΔ結線なので各抵抗に線間電圧Vがかかる。",
+          "5 Ωの抵抗1個の有効電力はV²/5。Y結線の理想リアクトルは無効電力をやり取りするが有効電力は消費しない。",
+          "抵抗3個の合計は3V²/5 W。選択肢イ。"
+        ],
+        "labels": [
+          "Δ：抵抗3個",
+          "1個 V²/5 W",
+          "合計 3V²/5 W"
+        ],
+        "diagram": "delta",
+        "exam": "令和7年度下期 第一種電気工事士 学科試験（2025年10月5日）",
+        "number": 5,
+        "page": 4,
+        "paper": "https://www.shiken.or.jp/construction/upload/20251005_co_first_q01.pdf",
+        "answers": "https://www.shiken.or.jp/construction/upload/20251005_co_first_a01.pdf",
+        "source": "https://www.shiken.or.jp/construction/first/qa/"
+      },
+      {
+        "id": "D1R7L06",
+        "kind": "official-past",
+        "subject": "受電・配電",
+        "prompt": "単相3線式で片側負荷を切ったとき",
+        "options": [
+          "イ",
+          "ロ",
+          "ハ",
+          "ニ"
+        ],
+        "answer": 0,
+        "steps": [
+          "両負荷が同じ場合、中性線の電流は打ち消される。片側の電線だけ電圧降下し、負荷電圧は102 V。",
+          "Bを開くとAの電流が中性線を帰る。A負荷と外線0.2 Ω、中性線0.2 Ωが直列。",
+          "104×10.2/(10.2+0.2+0.2)≒100 V。元の102 Vから約2 V下がる。選択肢イ。"
+        ],
+        "labels": [
+          "両側：中性線0 A",
+          "B切：中性線にも電流",
+          "102 V→約100 V"
+        ],
+        "diagram": "neutral-switch",
+        "exam": "令和7年度下期 第一種電気工事士 学科試験（2025年10月5日）",
+        "number": 6,
+        "page": 4,
+        "paper": "https://www.shiken.or.jp/construction/upload/20251005_co_first_q01.pdf",
+        "answers": "https://www.shiken.or.jp/construction/upload/20251005_co_first_a01.pdf",
+        "source": "https://www.shiken.or.jp/construction/first/qa/"
+      },
+      {
         "id": "D1R7L07",
         "kind": "official-past",
         "subject": "受電・配電",
@@ -416,6 +506,67 @@
         "paper": "https://www.shiken.or.jp/construction/upload/20251005_co_first_q01.pdf",
         "answers": "https://www.shiken.or.jp/construction/upload/20251005_co_first_a01.pdf",
         "source": "https://www.shiken.or.jp/construction/first/qa/"
+      },
+      {
+        "id": "D1R7L08",
+        "kind": "official-past",
+        "subject": "受電・配電",
+        "prompt": "単相3線式変圧器の一次電流",
+        "options": [
+          "イ",
+          "ロ",
+          "ハ",
+          "ニ"
+        ],
+        "answer": 1,
+        "steps": [
+          "二次側の2つの抵抗負荷にはそれぞれ100 Vがかかる。",
+          "電力は100×50+100×70=12,000 W。損失を無視するので一次側の電力も同じ。",
+          "一次側6,000 VよりI=12,000/6,000=2 A。選択肢ロ。"
+        ],
+        "labels": [
+          "二次側 50 Aと70 A",
+          "合計 12 kW",
+          "一次側6 kV：2 A"
+        ],
+        "diagram": "transform",
+        "exam": "令和7年度下期 第一種電気工事士 学科試験（2025年10月5日）",
+        "number": 8,
+        "page": 5,
+        "paper": "https://www.shiken.or.jp/construction/upload/20251005_co_first_q01.pdf",
+        "answers": "https://www.shiken.or.jp/construction/upload/20251005_co_first_a01.pdf",
+        "source": "https://www.shiken.or.jp/construction/first/qa/"
+      },
+      {
+        "id": "D1R7L09",
+        "kind": "official-past",
+        "subject": "受電・配電",
+        "prompt": "分岐回路の遮断器間距離と許容電流",
+        "options": [
+          "イ",
+          "ロ",
+          "ハ",
+          "ニ"
+        ],
+        "answer": 1,
+        "steps": [
+          "試験の条件では、幹線の過電流遮断器が100 A。原則として分岐点から3 m以下に分岐回路用の保護装置を置く。",
+          "例外は8 m以下なら許容電流35 A以上、長さの制限なしなら55 A以上。5 m・34 Aは35 A未満。",
+          "他の組合せは提示された距離・許容電流の条件を満たすため、5 m・34 Aが不適切。選択肢ロ。"
+        ],
+        "labels": [
+          "3 m以下：原則",
+          "8 m以下：35 A以上",
+          "5 m・34 Aは不足"
+        ],
+        "diagram": "distance-rule",
+        "exam": "令和7年度下期 第一種電気工事士 学科試験（2025年10月5日）",
+        "number": 9,
+        "page": 5,
+        "paper": "https://www.shiken.or.jp/construction/upload/20251005_co_first_q01.pdf",
+        "answers": "https://www.shiken.or.jp/construction/upload/20251005_co_first_a01.pdf",
+        "source": "https://www.shiken.or.jp/construction/first/qa/",
+        "noteSource": "https://www.meti.go.jp/policy/safety_security/industrial_safety/sangyo/electric/files/20231226-2.pdf#page=148"
       },
       {
         "id": "D1R7L10",
@@ -508,6 +659,66 @@
         "source": "https://www.shiken.or.jp/construction/first/qa/"
       },
       {
+        "id": "D1R7L13",
+        "kind": "official-past",
+        "subject": "電気機器",
+        "prompt": "浮動充電方式の直流電源",
+        "options": [
+          "イ",
+          "ロ",
+          "ハ",
+          "ニ"
+        ],
+        "answer": 3,
+        "steps": [
+          "通常時は交流を整流器で直流にし、負荷へ電力を送る。",
+          "蓄電池もその直流回路に並列につなぎ、満充電に近い状態を保つ。",
+          "停電時に蓄電池が同じ負荷へ電力を供給できる構成が正しく、選択肢ニ。"
+        ],
+        "labels": [
+          "交流→整流→負荷",
+          "蓄電池は並列",
+          "停電時は蓄電池→負荷"
+        ],
+        "diagram": "float-charge",
+        "exam": "令和7年度下期 第一種電気工事士 学科試験（2025年10月5日）",
+        "number": 13,
+        "page": 6,
+        "paper": "https://www.shiken.or.jp/construction/upload/20251005_co_first_q01.pdf",
+        "answers": "https://www.shiken.or.jp/construction/upload/20251005_co_first_a01.pdf",
+        "source": "https://www.shiken.or.jp/construction/first/qa/"
+      },
+      {
+        "id": "D1R7L14",
+        "kind": "official-past",
+        "subject": "電気機器",
+        "prompt": "断熱材施工対応の照明器具マーク",
+        "options": [
+          "イ",
+          "ロ",
+          "ハ",
+          "ニ"
+        ],
+        "answer": 0,
+        "steps": [
+          "天井埋込照明は周囲を断熱材で覆うと熱が逃げにくい。",
+          "断熱材施工対応の表示は、対応する断熱施工条件で使える器具かを識別するもの。",
+          "写真の表示は断熱材施工天井への埋込使用に関するもの。選択肢イ。実際の施工条件は製品説明書に従う。"
+        ],
+        "labels": [
+          "天井と断熱材",
+          "発熱に配慮した器具",
+          "断熱材施工天井向け"
+        ],
+        "diagram": "ceiling",
+        "exam": "令和7年度下期 第一種電気工事士 学科試験（2025年10月5日）",
+        "number": 14,
+        "page": 6,
+        "paper": "https://www.shiken.or.jp/construction/upload/20251005_co_first_q01.pdf",
+        "answers": "https://www.shiken.or.jp/construction/upload/20251005_co_first_a01.pdf",
+        "source": "https://www.shiken.or.jp/construction/first/qa/"
+      },
+      {
         "id": "D1R7L15",
         "kind": "official-past",
         "subject": "電気機器",
@@ -533,6 +744,66 @@
         "exam": "令和7年度下期 第一種電気工事士 学科試験（2025年10月5日）",
         "number": 15,
         "page": 6,
+        "paper": "https://www.shiken.or.jp/construction/upload/20251005_co_first_q01.pdf",
+        "answers": "https://www.shiken.or.jp/construction/upload/20251005_co_first_a01.pdf",
+        "source": "https://www.shiken.or.jp/construction/first/qa/"
+      },
+      {
+        "id": "D1R7L16",
+        "kind": "official-past",
+        "subject": "電気機器",
+        "prompt": "自然循環ボイラの加熱部と水の流れ",
+        "options": [
+          "イ",
+          "ロ",
+          "ハ",
+          "ニ"
+        ],
+        "answer": 3,
+        "steps": [
+          "給水ポンプから入った冷たい水を排ガスの熱で予熱する③が節炭器。",
+          "ドラムから循環する水を加熱し、水と蒸気の混合物を作る①が蒸発管。",
+          "ドラムから取り出した蒸気をさらに加熱してタービンへ送る②が過熱器。①蒸発管、②過熱器、③節炭器でニ。"
+        ],
+        "labels": [
+          "③給水を予熱",
+          "①水→蒸気",
+          "②蒸気をさらに加熱"
+        ],
+        "diagram": "boiler",
+        "exam": "令和7年度下期 第一種電気工事士 学科試験（2025年10月5日）",
+        "number": 16,
+        "page": 7,
+        "paper": "https://www.shiken.or.jp/construction/upload/20251005_co_first_q01.pdf",
+        "answers": "https://www.shiken.or.jp/construction/upload/20251005_co_first_a01.pdf",
+        "source": "https://www.shiken.or.jp/construction/first/qa/"
+      },
+      {
+        "id": "D1R7L17",
+        "kind": "official-past",
+        "subject": "電気機器",
+        "prompt": "揚水ポンプ電動機の入力",
+        "options": [
+          "イ",
+          "ロ",
+          "ハ",
+          "ニ"
+        ],
+        "answer": 0,
+        "steps": [
+          "水1 m³の質量は約1,000 kg。毎秒Q m³を高さH mまで揚げる仕事率は1,000×9.8×Q×H W。",
+          "kWに直すと水が得る動力は9.8QH kW。ポンプと電動機にはそれぞれ損失がある。",
+          "電動機入力は9.8QH/(ηpηm) kW。選択肢イ。"
+        ],
+        "labels": [
+          "水をH m揚げる",
+          "水動力9.8QH kW",
+          "効率2つで割る"
+        ],
+        "diagram": "pump",
+        "exam": "令和7年度下期 第一種電気工事士 学科試験（2025年10月5日）",
+        "number": 17,
+        "page": 7,
         "paper": "https://www.shiken.or.jp/construction/upload/20251005_co_first_q01.pdf",
         "answers": "https://www.shiken.or.jp/construction/upload/20251005_co_first_a01.pdf",
         "source": "https://www.shiken.or.jp/construction/first/qa/"
@@ -592,6 +863,36 @@
         "diagram": "parallel-transform",
         "exam": "令和7年度下期 第一種電気工事士 学科試験（2025年10月5日）",
         "number": 19,
+        "page": 7,
+        "paper": "https://www.shiken.or.jp/construction/upload/20251005_co_first_q01.pdf",
+        "answers": "https://www.shiken.or.jp/construction/upload/20251005_co_first_a01.pdf",
+        "source": "https://www.shiken.or.jp/construction/first/qa/"
+      },
+      {
+        "id": "D1R7L20",
+        "kind": "official-past",
+        "subject": "受電・配電",
+        "prompt": "高圧受電の短絡保護",
+        "options": [
+          "イ",
+          "ロ",
+          "ハ",
+          "ニ"
+        ],
+        "answer": 3,
+        "steps": [
+          "短絡事故では非常に大きな過電流が流れる。検出には過電流継電器を使用する。",
+          "継電器は検出と指令を担当し、大電流の遮断は遮断器が行う。",
+          "過電流継電器（OCR）と高圧真空遮断器（VCB）の組合せが短絡保護に適する。選択肢ニ。"
+        ],
+        "labels": [
+          "短絡で電流急増",
+          "OCRで検出",
+          "VCBで遮断"
+        ],
+        "diagram": "relay",
+        "exam": "令和7年度下期 第一種電気工事士 学科試験（2025年10月5日）",
+        "number": 20,
         "page": 7,
         "paper": "https://www.shiken.or.jp/construction/upload/20251005_co_first_q01.pdf",
         "answers": "https://www.shiken.or.jp/construction/upload/20251005_co_first_a01.pdf",
@@ -1194,6 +1495,37 @@
         "source": "https://www.shiken.or.jp/chief/third/qa/"
       },
       {
+        "id": "D3R7UT07",
+        "kind": "official-past",
+        "subject": "理論",
+        "prompt": "並列抵抗で電流を3倍にする",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "answer": 0,
+        "steps": [
+          "Sが開いていると全抵抗は2+10=12 Ω。",
+          "閉じたとき電流が3倍になるなら全抵抗は12/3=4 Ω。先頭2 Ωを除くと並列部は2 Ω。",
+          "10R/(10+R)=2を解くと8R=20、R=2.5 Ω。選択肢1。"
+        ],
+        "labels": [
+          "開：合計12 Ω",
+          "閉：合計4 Ω",
+          "並列2 Ω→R=2.5 Ω"
+        ],
+        "diagram": "switch-r",
+        "exam": "令和7年度上期 第三種電気主任技術者 理論科目（2025年8月31日）",
+        "number": 7,
+        "page": 10,
+        "paper": "https://www.shiken.or.jp/chief/upload/20250831_ch_third_q01.pdf",
+        "answers": "https://www.shiken.or.jp/chief/upload/20250831_ch_third_a01.pdf",
+        "source": "https://www.shiken.or.jp/chief/third/qa/"
+      },
+      {
         "id": "D3R7UT08",
         "kind": "official-past",
         "subject": "理論",
@@ -1256,6 +1588,68 @@
         "source": "https://www.shiken.or.jp/chief/third/qa/"
       },
       {
+        "id": "D3R7UT10",
+        "kind": "official-past",
+        "subject": "理論",
+        "prompt": "コイルとコンデンサの初期・最終電流",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "answer": 2,
+        "steps": [
+          "開いた定常状態でコイル電流は0、コンデンサに1 Vが蓄積されている。閉じた直後、コイル電流は0のまま、コンデンサが1 Aを放電する。",
+          "閉じた後、左RL枝は時定数1 sで1 Aへ上昇し、右RC枝の放電電流は時定数2 sで1 Aから減衰。iS=1−e⁻ᵗ+e⁻ᵗ⁄²。",
+          "直後は1 A、そのあと一時的に1 Aより大きくなり最後に1 Aへ戻る。選択肢3。"
+        ],
+        "labels": [
+          "初期：放電1 A",
+          "RL増加＋RC減衰",
+          "1 A→山→1 A"
+        ],
+        "diagram": "transient",
+        "exam": "令和7年度上期 第三種電気主任技術者 理論科目（2025年8月31日）",
+        "number": 10,
+        "page": 13,
+        "paper": "https://www.shiken.or.jp/chief/upload/20250831_ch_third_q01.pdf",
+        "answers": "https://www.shiken.or.jp/chief/upload/20250831_ch_third_a01.pdf",
+        "source": "https://www.shiken.or.jp/chief/third/qa/"
+      },
+      {
+        "id": "D3R7UT11",
+        "kind": "official-past",
+        "subject": "理論",
+        "prompt": "ホール効果とp形・n形半導体",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "answer": 3,
+        "steps": [
+          "電流と垂直な磁界を加えると移動中のキャリアにローレンツ力が働き、一方の側面に偏る。",
+          "図のp形では正孔が電極①に偏るので①正、②負。n形では移動キャリアが電子なので電界向きが逆。",
+          "磁束密度等が一定ならホール電圧は電流にほぼ比例。組合せは選択肢4。"
+        ],
+        "labels": [
+          "p形：正孔が偏る",
+          "n形：電界は逆向き",
+          "ホール電圧∝電流"
+        ],
+        "diagram": "hall",
+        "exam": "令和7年度上期 第三種電気主任技術者 理論科目（2025年8月31日）",
+        "number": 11,
+        "page": 14,
+        "paper": "https://www.shiken.or.jp/chief/upload/20250831_ch_third_q01.pdf",
+        "answers": "https://www.shiken.or.jp/chief/upload/20250831_ch_third_a01.pdf",
+        "source": "https://www.shiken.or.jp/chief/third/qa/"
+      },
+      {
         "id": "D3R7UT12",
         "kind": "official-past",
         "subject": "理論",
@@ -1287,6 +1681,37 @@
         "source": "https://www.shiken.or.jp/chief/third/qa/"
       },
       {
+        "id": "D3R7UT13",
+        "kind": "official-past",
+        "subject": "理論",
+        "prompt": "トランジスタ静特性から増幅率と出力抵抗",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "answer": 1,
+        "steps": [
+          "グラフでベース40 μA、VCE=6 Vを読む。コレクタ電流は約4 mA。",
+          "電流増幅率hfe=4 mA/40 μA=100。",
+          "同じベース電流でVCEを2→6 V、ICを約3.6→4.0 mAと読む。ΔV/ΔI=4/0.0004=10,000 Ω。選択肢2。"
+        ],
+        "labels": [
+          "IB 40 μA・IC 4 mA",
+          "hfe=100",
+          "出力抵抗10 kΩ"
+        ],
+        "diagram": "transistor",
+        "exam": "令和7年度上期 第三種電気主任技術者 理論科目（2025年8月31日）",
+        "number": 13,
+        "page": 16,
+        "paper": "https://www.shiken.or.jp/chief/upload/20250831_ch_third_q01.pdf",
+        "answers": "https://www.shiken.or.jp/chief/upload/20250831_ch_third_a01.pdf",
+        "source": "https://www.shiken.or.jp/chief/third/qa/"
+      },
+      {
         "id": "D3R7UT14",
         "kind": "official-past",
         "subject": "理論",
@@ -1313,6 +1738,254 @@
         "exam": "令和7年度上期 第三種電気主任技術者 理論科目（2025年8月31日）",
         "number": 14,
         "page": 17,
+        "paper": "https://www.shiken.or.jp/chief/upload/20250831_ch_third_q01.pdf",
+        "answers": "https://www.shiken.or.jp/chief/upload/20250831_ch_third_a01.pdf",
+        "source": "https://www.shiken.or.jp/chief/third/qa/"
+      },
+      {
+        "id": "D3R7UT15A",
+        "kind": "official-past",
+        "subject": "理論",
+        "prompt": "Δ電源とY負荷の線電流",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "answer": 1,
+        "steps": [
+          "電源のΔ結線で線間電圧Eab=200∠0°。Y負荷の相電圧は200/√3∠−30° V。",
+          "負荷Z=5√3+j5=10∠30° Ω。電流は電圧を複素インピーダンスで割る。",
+          "I1=(200/√3)/10∠(−30°−30°)=11.55∠−60° A。選択肢2。"
+        ],
+        "labels": [
+          "線間200 V",
+          "相電圧115.47∠−30°",
+          "11.55∠−60° A"
+        ],
+        "diagram": "delta",
+        "exam": "令和7年度上期 第三種電気主任技術者 理論科目（2025年8月31日）",
+        "number": "15(a)",
+        "page": 18,
+        "paper": "https://www.shiken.or.jp/chief/upload/20250831_ch_third_q01.pdf",
+        "answers": "https://www.shiken.or.jp/chief/upload/20250831_ch_third_a01.pdf",
+        "source": "https://www.shiken.or.jp/chief/third/qa/"
+      },
+      {
+        "id": "D3R7UT15B",
+        "kind": "official-past",
+        "subject": "理論",
+        "prompt": "Δ電源巻線の相電流",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "answer": 1,
+        "steps": [
+          "前問のY負荷線電流I1は11.55∠−60° A。",
+          "Δ電源の巻線の相電流は平衡時、線電流の1/√3。図の向きで相電流の位相は線電流より30°進む。",
+          "Iab=11.55/√3∠(−60°+30°)=6.67∠−30° A。選択肢2。"
+        ],
+        "labels": [
+          "線電流11.55∠−60°",
+          "Δ相電流は1/√3",
+          "6.67∠−30° A"
+        ],
+        "diagram": "delta",
+        "exam": "令和7年度上期 第三種電気主任技術者 理論科目（2025年8月31日）",
+        "number": "15(b)",
+        "page": 18,
+        "paper": "https://www.shiken.or.jp/chief/upload/20250831_ch_third_q01.pdf",
+        "answers": "https://www.shiken.or.jp/chief/upload/20250831_ch_third_a01.pdf",
+        "source": "https://www.shiken.or.jp/chief/third/qa/"
+      },
+      {
+        "id": "D3R7UT16A",
+        "kind": "official-past",
+        "subject": "理論",
+        "prompt": "可動コイル計の分流抵抗R1",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "answer": 0,
+        "steps": [
+          "切替Bでは最大0.1 Aのうち4 mAが5+19=24 Ωを通る。電圧は0.004×24=0.096 V。別経路0.096 AよりR1+R2=1 Ω。",
+          "切替Aでは1 Aのうちコイル枝に4 mA、R1に0.996 A。両枝の電圧は等しい。",
+          "0.004×(24+1−R1)=0.996R1。整理するとR1=0.1 Ω。選択肢1。"
+        ],
+        "labels": [
+          "B：R1+R2=1 Ω",
+          "A：枝電圧が等しい",
+          "R1=0.1 Ω"
+        ],
+        "diagram": "meter-range",
+        "exam": "令和7年度上期 第三種電気主任技術者 理論科目（2025年8月31日）",
+        "number": "16(a)",
+        "page": 19,
+        "paper": "https://www.shiken.or.jp/chief/upload/20250831_ch_third_q01.pdf",
+        "answers": "https://www.shiken.or.jp/chief/upload/20250831_ch_third_a01.pdf",
+        "source": "https://www.shiken.or.jp/chief/third/qa/"
+      },
+      {
+        "id": "D3R7UT16B",
+        "kind": "official-past",
+        "subject": "理論",
+        "prompt": "可動コイル電圧計の倍率器R3",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "answer": 3,
+        "steps": [
+          "切替Cでコイル5 ΩとR0+R1+R2=20 Ωが並列となる。",
+          "コイルが4 mAなら端子間0.02 V。他枝には0.02/20=1 mA。R3には合計5 mAが流れる。",
+          "R3=(1.2−0.02)/0.005=236 Ω。選択肢4。"
+        ],
+        "labels": [
+          "並列5 Ωと20 Ω",
+          "合計電流5 mA",
+          "R3=236 Ω"
+        ],
+        "diagram": "meter-range",
+        "exam": "令和7年度上期 第三種電気主任技術者 理論科目（2025年8月31日）",
+        "number": "16(b)",
+        "page": 19,
+        "paper": "https://www.shiken.or.jp/chief/upload/20250831_ch_third_q01.pdf",
+        "answers": "https://www.shiken.or.jp/chief/upload/20250831_ch_third_a01.pdf",
+        "source": "https://www.shiken.or.jp/chief/third/qa/"
+      },
+      {
+        "id": "D3R7UT17A",
+        "kind": "official-past",
+        "subject": "理論",
+        "prompt": "クーロンの法則の比例定数",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "answer": 2,
+        "steps": [
+          "電荷4×10⁻⁸ Cと6×10⁻⁸ Cが距離0.3 mで反発する。",
+          "F=kqAqB/r²をkについて整理する。",
+          "k=(2.4×10⁻⁴)×0.3²/[(4×10⁻⁸)(6×10⁻⁸)]=9×10⁹ N·m²/C²。選択肢3。"
+        ],
+        "labels": [
+          "電荷と距離",
+          "k=Fr²/(qAqB)",
+          "k=9×10⁹"
+        ],
+        "diagram": "coulomb",
+        "exam": "令和7年度上期 第三種電気主任技術者 理論科目（2025年8月31日）",
+        "number": "17(a)",
+        "page": 20,
+        "paper": "https://www.shiken.or.jp/chief/upload/20250831_ch_third_q01.pdf",
+        "answers": "https://www.shiken.or.jp/chief/upload/20250831_ch_third_a01.pdf",
+        "source": "https://www.shiken.or.jp/chief/third/qa/"
+      },
+      {
+        "id": "D3R7UT17B",
+        "kind": "official-past",
+        "subject": "理論",
+        "prompt": "電荷の分配と力のつり合い",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "answer": 4,
+        "steps": [
+          "同じ大きさの導体球の接触では電荷を等分する。CをAに接触後はAとCに2×10⁻⁸ Cずつ。次にBに接触後、BとCに4×10⁻⁸ Cずつとなる。",
+          "Aからの距離をxとするとBからは0.3−x。Cの左右から受ける反発力が等しいため2/x²=4/(0.3−x)²。",
+          "0.3−x=√2 x、x=0.3/(1+√2)=0.124 m。選択肢5。"
+        ],
+        "labels": [
+          "A=2、B=4、C=4（×10⁻⁸ C）",
+          "2/x²=4/(0.3−x)²",
+          "Aから0.124 m"
+        ],
+        "diagram": "coulomb",
+        "exam": "令和7年度上期 第三種電気主任技術者 理論科目（2025年8月31日）",
+        "number": "17(b)",
+        "page": 21,
+        "paper": "https://www.shiken.or.jp/chief/upload/20250831_ch_third_q01.pdf",
+        "answers": "https://www.shiken.or.jp/chief/upload/20250831_ch_third_a01.pdf",
+        "source": "https://www.shiken.or.jp/chief/third/qa/"
+      },
+      {
+        "id": "D3R7UT18A",
+        "kind": "official-past",
+        "subject": "理論",
+        "prompt": "エミッタホロワの直流動作点",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "answer": 2,
+        "steps": [
+          "ベース電流を無視すると9 Vを3 kΩと6 kΩで分圧し、ベース電圧は9×6/(3+6)=6 V。",
+          "ベース・エミッタ間0.7 Vなのでエミッタ電圧は5.3 V。",
+          "RE=5.3/0.002=2.65 kΩ、最も近い2.7 kΩ。選択肢3。"
+        ],
+        "labels": [
+          "ベース6 V",
+          "エミッタ5.3 V",
+          "RE≈2.7 kΩ"
+        ],
+        "diagram": "transistor",
+        "exam": "令和7年度上期 第三種電気主任技術者 理論科目（2025年8月31日）",
+        "number": "18(a)",
+        "page": 22,
+        "paper": "https://www.shiken.or.jp/chief/upload/20250831_ch_third_q01.pdf",
+        "answers": "https://www.shiken.or.jp/chief/upload/20250831_ch_third_a01.pdf",
+        "source": "https://www.shiken.or.jp/chief/third/qa/"
+      },
+      {
+        "id": "D3R7UT18B",
+        "kind": "official-past",
+        "subject": "理論",
+        "prompt": "エミッタホロワの入力インピーダンス",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "answer": 0,
+        "steps": [
+          "入力から見たバイアス用抵抗3 kΩと6 kΩの並列は2 kΩ。",
+          "トランジスタ側の入力抵抗はhie+(1+hfe)RE。2.5+301×2.65≒800 kΩと大きい。",
+          "2 kΩと約800 kΩの並列は約1.995 kΩ。約2.0 kΩ、選択肢1。"
+        ],
+        "labels": [
+          "3 kΩ∥6 kΩ=2 kΩ",
+          "素子側 約800 kΩ",
+          "入力 ≈2.0 kΩ"
+        ],
+        "diagram": "transistor",
+        "exam": "令和7年度上期 第三種電気主任技術者 理論科目（2025年8月31日）",
+        "number": "18(b)",
+        "page": 23,
         "paper": "https://www.shiken.or.jp/chief/upload/20250831_ch_third_q01.pdf",
         "answers": "https://www.shiken.or.jp/chief/upload/20250831_ch_third_a01.pdf",
         "source": "https://www.shiken.or.jp/chief/third/qa/"
