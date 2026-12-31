@@ -36,3 +36,7 @@ for(const q of data.items.filter(q=>q.visual?.type==="walkthrough")){const h=har
 for(const id of ["W05","W06","W07"]){const h=harness("#q="+id);assert(h.html().includes("部屋A"),id+" prompt absent");assert(h.html().includes("部屋B"),id+" prompt absent");assert(h.html().includes("data-action=\"figure\""),id+" zoom absent");assert(!h.html().includes("class=\"circuit-step\""),id+" answer revealed before grade");}
 
 assert.equal(data.items.filter(q=>q.visual?.type==="walkthrough"||q.visual?.type==="switchDivider").length,data.items.length,"All questions must include beginner walkthroughs");
+
+const randomQA=harness();randomQA.click({action:'start',mode:'random'});assert.equal(randomQA.record().session.ids.length,10);assert(randomQA.record().session.ids.every(id=>data.items.find(q=>q.id===id)?.kind==='official'));assert.equal(new Set(randomQA.record().session.ids).size,10);
+const originalQA=harness();originalQA.click({action:'start',mode:'original-random'});assert.equal(originalQA.record().session.ids.length,10);assert(originalQA.record().session.ids.every(id=>data.items.find(q=>q.id===id)?.kind!=='official'));assert(originalQA.record().session.label.includes('オリジナル理解度チェック'));
+console.log('Official random 10 and distinct original diagnostics verified.');
