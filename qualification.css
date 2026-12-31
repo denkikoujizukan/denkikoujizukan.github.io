@@ -2,3 +2,5 @@
 .qualification-steps .qualification-diagram{margin:9px 0 0}.qualification-diagram .answer-label{background:#dff4e9;color:#136532;border-color:#65aa85}.qualification-diagram svg{max-height:155px}
 
 @media(max-width:650px){.qualification-diagnostic-title{display:block}.qualification-diagnostic-title p{margin-top:4px}.qualification-diagnostic-title h2{line-height:1.45;word-break:normal}}
+
+@media(max-width:650px){.hub-nav{gap:3px;min-width:0}.hub-nav .nav{white-space:nowrap;font-size:12px;padding:9px 5px}.hub-nav .nav.active{border-radius:8px}}
