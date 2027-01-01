@@ -1823,7 +1823,7 @@
     "title": "第三種電気主任技術者",
     "short": "電験三種",
     "category": "電気保安",
-    "description": "理論・電力・機械・法規の4分野。理論・電力・機械の公式過去問と、4分野のオリジナル問題で計算と設備の考え方を学ぶ。",
+    "description": "理論・電力・機械・法規の4科目。令和7年度上期の4科目の公式過去問と、4科目のオリジナル問題で計算や設備の考え方を学ぶ。",
     "choices": 5,
     "source": "https://www.shiken.or.jp/chief/third/overview/",
     "archive": "https://www.shiken.or.jp/chief/third/qa/",
@@ -4213,6 +4213,524 @@
         "paper": "https://www.shiken.or.jp/chief/upload/20250831_ch_third_q03.pdf",
         "answers": "https://www.shiken.or.jp/chief/upload/20250831_ch_third_a01.pdf",
         "source": "https://www.shiken.or.jp/chief/third/qa/"
+      },
+      {
+        "id": "D3R7UL1",
+        "kind": "official-past",
+        "subject": "法規",
+        "prompt": "電力需給悪化時の指示と命令",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "answer": 4,
+        "steps": [
+          "電力広域的運営推進機関（OCCTO）は地域を越えて需給の調整を行う。",
+          "需給悪化時、業務規程に基づいて会員へ電力融通などを指示できる。",
+          "災害など特に必要な場合の経済産業大臣による命令の対象は電気事業者。選択肢5。"
+        ],
+        "labels": [
+          "需給の不足",
+          "機関から会員へ指示",
+          "大臣から事業者へ命令"
+        ],
+        "diagram": "law-occto",
+        "exam": "令和7年度上期 第三種電気主任技術者 法規科目（2025年8月31日）",
+        "number": "1",
+        "page": 4,
+        "paper": "https://www.shiken.or.jp/chief/upload/20250831_ch_third_q04.pdf",
+        "answers": "https://www.shiken.or.jp/chief/upload/20250831_ch_third_a01.pdf",
+        "source": "https://www.shiken.or.jp/chief/third/qa/",
+        "lawAsOf": "2025年4月1日",
+        "commonPage": 5,
+        "commonLabel": "問1の選択肢"
+      },
+      {
+        "id": "D3R7UL2",
+        "kind": "official-past",
+        "subject": "法規",
+        "prompt": "電気事故の報告対象",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "answer": 3,
+        "steps": [
+          "事故報告は人身被害・火災・他者への供給支障や物損など、規定された事故を対象とする。",
+          "設問の火災、波及による供給支障、入院を要する負傷、構外の建物損傷は対象に該当する。",
+          "設問の真空遮断器の損傷・操作不能だけでは他の報告対象事故に該当しない。選択肢4。"
+        ],
+        "labels": [
+          "被害の範囲を確認",
+          "人身・火災・外部被害",
+          "内部機器損傷のみ"
+        ],
+        "diagram": "law-accident",
+        "exam": "令和7年度上期 第三種電気主任技術者 法規科目（2025年8月31日）",
+        "number": "2",
+        "page": 6,
+        "paper": "https://www.shiken.or.jp/chief/upload/20250831_ch_third_q04.pdf",
+        "answers": "https://www.shiken.or.jp/chief/upload/20250831_ch_third_a01.pdf",
+        "source": "https://www.shiken.or.jp/chief/third/qa/",
+        "lawAsOf": "2025年4月1日"
+      },
+      {
+        "id": "D3R7UL3",
+        "kind": "official-past",
+        "subject": "法規",
+        "prompt": "供給用低圧電線路の絶縁性能",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "answer": 0,
+        "steps": [
+          "絶縁とは電線を流れるはずの電流が大地や別の芯線へ漏れないようにすること。",
+          "この設問は供給用低圧電線路の規定。使用電圧に対する漏えい電流を判定する。",
+          "限度は最大供給電流の1/2000。屋内配線の別の絶縁規定と区別する。選択肢1。"
+        ],
+        "labels": [
+          "導体と大地・他の芯線",
+          "漏えい電流を判定",
+          "最大供給電流 ÷ 2000"
+        ],
+        "diagram": "law-leak",
+        "exam": "令和7年度上期 第三種電気主任技術者 法規科目（2025年8月31日）",
+        "number": "3",
+        "page": 7,
+        "paper": "https://www.shiken.or.jp/chief/upload/20250831_ch_third_q04.pdf",
+        "answers": "https://www.shiken.or.jp/chief/upload/20250831_ch_third_a01.pdf",
+        "source": "https://www.shiken.or.jp/chief/third/qa/",
+        "lawAsOf": "2025年4月1日"
+      },
+      {
+        "id": "D3R7UL4",
+        "kind": "official-past",
+        "subject": "法規",
+        "prompt": "アークを生じる器具と可燃物",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "answer": 2,
+        "steps": [
+          "開閉器の動作時にアーク（空気中の放電）が生じる場合、周囲の可燃物の発火を防ぐ必要がある。",
+          "耐火性材料でアーク部を隔離する方法、または規定の離隔距離を確保する方法がある。",
+          "距離は高圧1m、特別高圧2m。35kV以下でアークの方向・長さを安全に制限した場合は1mの例外。選択肢3。"
+        ],
+        "labels": [
+          "熱い放電と木材",
+          "耐火性材料で隔離",
+          "高圧1m・特高2m"
+        ],
+        "diagram": "law-arc",
+        "exam": "令和7年度上期 第三種電気主任技術者 法規科目（2025年8月31日）",
+        "number": "4",
+        "page": 8,
+        "paper": "https://www.shiken.or.jp/chief/upload/20250831_ch_third_q04.pdf",
+        "answers": "https://www.shiken.or.jp/chief/upload/20250831_ch_third_a01.pdf",
+        "source": "https://www.shiken.or.jp/chief/third/qa/",
+        "lawAsOf": "2025年4月1日"
+      },
+      {
+        "id": "D3R7UL5",
+        "kind": "official-past",
+        "subject": "法規",
+        "prompt": "風車を支える構造と立入防止",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "answer": 3,
+        "steps": [
+          "風車の支柱には風だけでなく自重、積載荷重、積雪の荷重がかかる。",
+          "地震などによる振動や衝撃にも耐える構造が必要。",
+          "設問の小規模発電設備では取扱者以外が容易に登れない措置も必要。選択肢4。"
+        ],
+        "labels": [
+          "積雪も荷重になる",
+          "衝撃・振動にも耐える",
+          "登れないようにする"
+        ],
+        "diagram": "law-wind",
+        "exam": "令和7年度上期 第三種電気主任技術者 法規科目（2025年8月31日）",
+        "number": "5",
+        "page": 9,
+        "paper": "https://www.shiken.or.jp/chief/upload/20250831_ch_third_q04.pdf",
+        "answers": "https://www.shiken.or.jp/chief/upload/20250831_ch_third_a01.pdf",
+        "source": "https://www.shiken.or.jp/chief/third/qa/",
+        "lawAsOf": "2025年4月1日"
+      },
+      {
+        "id": "D3R7UL6",
+        "kind": "official-past",
+        "subject": "法規",
+        "prompt": "低圧架空引込線の硬銅線の太さ",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "answer": 1,
+        "steps": [
+          "電柱から需要家に渡る架空引込線は引張り力を受ける。規定では強さと太さを区別する。",
+          "設問の硬銅線は原則直径2.6mm以上。",
+          "径間15m以下の条件では直径2.0mm以上の例外がある。選択肢2。"
+        ],
+        "labels": [
+          "架空引込と径間",
+          "原則 直径2.6mm",
+          "15m以下の例外2.0mm"
+        ],
+        "diagram": "law-span",
+        "exam": "令和7年度上期 第三種電気主任技術者 法規科目（2025年8月31日）",
+        "number": "6",
+        "page": 10,
+        "paper": "https://www.shiken.or.jp/chief/upload/20250831_ch_third_q04.pdf",
+        "answers": "https://www.shiken.or.jp/chief/upload/20250831_ch_third_a01.pdf",
+        "source": "https://www.shiken.or.jp/chief/third/qa/",
+        "lawAsOf": "2025年4月1日"
+      },
+      {
+        "id": "D3R7UL7",
+        "kind": "official-past",
+        "subject": "法規",
+        "prompt": "分散型電源の系統連系保護",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "answer": 4,
+        "steps": [
+          "系統に接続された発電機は事故時、系統から切り離す（解列）ことで異常な給電を防ぐ。",
+          "保護リレーが発電機故障、短絡・地絡、単独運転などを検知して解列する。",
+          "再閉路時には既に解列されている必要があり、連絡用遮断器などが解列用となる。選択肢5。"
+        ],
+        "labels": [
+          "系統と分散電源",
+          "単独運転でも解列",
+          "再閉路時は解列済み"
+        ],
+        "diagram": "law-island",
+        "exam": "令和7年度上期 第三種電気主任技術者 法規科目（2025年8月31日）",
+        "number": "7",
+        "page": 11,
+        "paper": "https://www.shiken.or.jp/chief/upload/20250831_ch_third_q04.pdf",
+        "answers": "https://www.shiken.or.jp/chief/upload/20250831_ch_third_a01.pdf",
+        "source": "https://www.shiken.or.jp/chief/third/qa/",
+        "lawAsOf": "2025年4月1日"
+      },
+      {
+        "id": "D3R7UL8",
+        "kind": "official-past",
+        "subject": "法規",
+        "prompt": "低圧配線と高圧屋内配線の区別",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "answer": 3,
+        "steps": [
+          "低圧ケーブルが弱電流電線や水管などに近づく設問では、原則として接触させない。",
+          "高圧屋内のがいし引きは乾燥して露出した場所に限定される。",
+          "高圧屋内のもう一つの方式はケーブル工事。接触なし・展開・ケーブルの組合せ。選択肢4。"
+        ],
+        "labels": [
+          "弱電線・水管と非接触",
+          "がいしは乾燥した展開場所",
+          "またはケーブル工事"
+        ],
+        "diagram": "law-routing",
+        "exam": "令和7年度上期 第三種電気主任技術者 法規科目（2025年8月31日）",
+        "number": "8",
+        "page": 12,
+        "paper": "https://www.shiken.or.jp/chief/upload/20250831_ch_third_q04.pdf",
+        "answers": "https://www.shiken.or.jp/chief/upload/20250831_ch_third_a01.pdf",
+        "source": "https://www.shiken.or.jp/chief/third/qa/",
+        "lawAsOf": "2025年4月1日"
+      },
+      {
+        "id": "D3R7UL9",
+        "kind": "official-past",
+        "subject": "法規",
+        "prompt": "金属ダクトの占積率と接地",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "answer": 0,
+        "steps": [
+          "ダクトの内部面積に対する絶縁電線の断面積は原則20%以下。該当する制御・信号回路などのみの場合は50%以下。",
+          "ダクト同士は機械的に頑丈なだけでなく、電気的な連続性も保つ。",
+          "使用電圧300V以下はD種、超過ではC種が原則。規定された接触防護措置がある場合はD種の例外。選択肢1。"
+        ],
+        "labels": [
+          "面積20%・例外50%",
+          "金属同士の電気的接続",
+          "使用電圧で接地区分"
+        ],
+        "diagram": "law-duct",
+        "exam": "令和7年度上期 第三種電気主任技術者 法規科目（2025年8月31日）",
+        "number": "9",
+        "page": 13,
+        "paper": "https://www.shiken.or.jp/chief/upload/20250831_ch_third_q04.pdf",
+        "answers": "https://www.shiken.or.jp/chief/upload/20250831_ch_third_a01.pdf",
+        "source": "https://www.shiken.or.jp/chief/third/qa/",
+        "lawAsOf": "2025年4月1日"
+      },
+      {
+        "id": "D3R7UL10",
+        "kind": "official-past",
+        "subject": "法規",
+        "prompt": "SOGのSO動作と波及事故防止",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "answer": 4,
+        "steps": [
+          "PASは負荷電流を開閉できるが大きな短絡電流を遮断できない。",
+          "負荷側の短絡では開放指令を保持し、上位遮断器が動作して無電圧になったことを検出して開放する。",
+          "事故のある需要家を切り離すため、系統再閉路時に他の需要家まで停電が続く波及事故を防ぐ。選択肢5。"
+        ],
+        "labels": [
+          "事故電流は上位で遮断",
+          "無電圧時に開放する原理",
+          "事故区間を切り離す"
+        ],
+        "diagram": "law-so",
+        "exam": "令和7年度上期 第三種電気主任技術者 法規科目（2025年8月31日）",
+        "number": "10",
+        "page": 14,
+        "paper": "https://www.shiken.or.jp/chief/upload/20250831_ch_third_q04.pdf",
+        "answers": "https://www.shiken.or.jp/chief/upload/20250831_ch_third_a01.pdf",
+        "source": "https://www.shiken.or.jp/chief/third/qa/",
+        "lawAsOf": "2025年4月1日"
+      },
+      {
+        "id": "D3R7UL11a",
+        "kind": "official-past",
+        "subject": "法規",
+        "prompt": "流込式水力発電の年間発電電力量",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "answer": 2,
+        "steps": [
+          "流況曲線Q=-0.05d+25.5より355日の流量は7.75。最大使用水量はその2倍15.5m³/s。",
+          "200日までは15.5で頭打ち。365日の7.25までの台形を足すと 15.5×200＋165×(15.5＋7.25)/2＝4976.875（m³/s）日。",
+          "出力kW＝9.8×90×0.8×Q。日を24時間に直して 4976.875×9.8×90×0.8×24÷10⁶＝84.3GWh。選択肢3。"
+        ],
+        "labels": [
+          "使用できる上限15.5",
+          "長方形と台形の面積",
+          "年間84.3 GWh"
+        ],
+        "diagram": "law-hydro-area",
+        "exam": "令和7年度上期 第三種電気主任技術者 法規科目（2025年8月31日）",
+        "number": "11(a)",
+        "page": 15,
+        "paper": "https://www.shiken.or.jp/chief/upload/20250831_ch_third_q04.pdf",
+        "answers": "https://www.shiken.or.jp/chief/upload/20250831_ch_third_a01.pdf",
+        "source": "https://www.shiken.or.jp/chief/third/qa/",
+        "lawAsOf": "2025年4月1日"
+      },
+      {
+        "id": "D3R7UL11b",
+        "kind": "official-past",
+        "subject": "法規",
+        "prompt": "水力発電所の設備利用率",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "answer": 4,
+        "steps": [
+          "設備利用率は実際に発電できる年間電力量を、最大出力で一年中運転した場合の電力量で割ったもの。",
+          "最大出力は9.8×90×0.8×15.5＝10936.8kW。8760時間なら95.806GWh。",
+          "(a)の84.3÷95.806×100＝88.0%。選択肢5。"
+        ],
+        "labels": [
+          "最大出力 約10.94MW",
+          "1年間の上限95.8GWh",
+          "84.3 ÷ 95.8＝88%"
+        ],
+        "diagram": "law-hydro-rate",
+        "exam": "令和7年度上期 第三種電気主任技術者 法規科目（2025年8月31日）",
+        "number": "11(b)",
+        "page": 15,
+        "paper": "https://www.shiken.or.jp/chief/upload/20250831_ch_third_q04.pdf",
+        "answers": "https://www.shiken.or.jp/chief/upload/20250831_ch_third_a01.pdf",
+        "source": "https://www.shiken.or.jp/chief/third/qa/",
+        "lawAsOf": "2025年4月1日"
+      },
+      {
+        "id": "D3R7UL12a",
+        "kind": "official-past",
+        "subject": "法規",
+        "prompt": "三相負荷から発生する第5調波",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "answer": 1,
+        "steps": [
+          "三相の皮相電力Sは√3VI。容量500kVA、線間電圧6600Vなので電流を求めるには√3Vで割る。",
+          "定格電流500000÷(√3×6600)＝約43.74A。",
+          "第5調波電流は定格の15%なので43.74×0.15＝6.56A。選択肢2。"
+        ],
+        "labels": [
+          "三相の皮相電力",
+          "定格電流43.74A",
+          "15%の6.56A"
+        ],
+        "diagram": "law-harmonic-current",
+        "exam": "令和7年度上期 第三種電気主任技術者 法規科目（2025年8月31日）",
+        "number": "12(a)",
+        "page": 17,
+        "paper": "https://www.shiken.or.jp/chief/upload/20250831_ch_third_q04.pdf",
+        "answers": "https://www.shiken.or.jp/chief/upload/20250831_ch_third_a01.pdf",
+        "source": "https://www.shiken.or.jp/chief/third/qa/",
+        "lawAsOf": "2025年4月1日",
+        "commonPage": 16,
+        "commonLabel": "問12の条件と共通図"
+      },
+      {
+        "id": "D3R7UL12b",
+        "kind": "official-past",
+        "subject": "法規",
+        "prompt": "第5調波の分流と配電系統への流出",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "answer": 1,
+        "steps": [
+          "同じ10MVA基準でn=5を代入。系統側はj6×5＝j30%。コンデンサ設備側はj50×(6×5−100/5)＝j500%。",
+          "2つの並列経路に6.56Aが分かれる。インピーダンスが小さい経路ほど流れる割合は大きく、系統側の割合は500/(500+30)。",
+          "6.56×500÷530＝6.19A。選択肢2。"
+        ],
+        "labels": [
+          "2つの経路に分流",
+          "系統30%・設備500%",
+          "系統へ約6.19A"
+        ],
+        "diagram": "law-harmonic-split",
+        "exam": "令和7年度上期 第三種電気主任技術者 法規科目（2025年8月31日）",
+        "number": "12(b)",
+        "page": 17,
+        "paper": "https://www.shiken.or.jp/chief/upload/20250831_ch_third_q04.pdf",
+        "answers": "https://www.shiken.or.jp/chief/upload/20250831_ch_third_a01.pdf",
+        "source": "https://www.shiken.or.jp/chief/third/qa/",
+        "lawAsOf": "2025年4月1日",
+        "commonPage": 16,
+        "commonLabel": "問12の条件と共通図"
+      },
+      {
+        "id": "D3R7UL13a",
+        "kind": "official-past",
+        "subject": "法規",
+        "prompt": "太陽光の余剰売電量（面積）",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "answer": 1,
+        "steps": [
+          "発電が消費を上回る時間帯だけ系統へ送電する。差が正になるのは7〜15時。",
+          "差の面積を7〜10時の三角形450、10〜12時の台形400、12〜15時の三角形450kWhに分ける。",
+          "450＋400＋450＝1300kWh。選択肢2。"
+        ],
+        "labels": [
+          "発電と消費を比較",
+          "余剰の3つの面積",
+          "合計1300 kWh"
+        ],
+        "diagram": "law-solar-area",
+        "exam": "令和7年度上期 第三種電気主任技術者 法規科目（2025年8月31日）",
+        "number": "13(a)",
+        "page": 18,
+        "paper": "https://www.shiken.or.jp/chief/upload/20250831_ch_third_q04.pdf",
+        "answers": "https://www.shiken.or.jp/chief/upload/20250831_ch_third_a01.pdf",
+        "source": "https://www.shiken.or.jp/chief/third/qa/",
+        "lawAsOf": "2025年4月1日"
+      },
+      {
+        "id": "D3R7UL13b",
+        "kind": "official-past",
+        "subject": "法規",
+        "prompt": "発電量・自家消費量と自給率",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "answer": 2,
+        "steps": [
+          "一日の発電量は三角形の面積0.5×12×600＝3600kWh。",
+          "発電3600から売電1300を引くと、自家消費2300kWh。総消費は100×10＋300×7＋400×4＋100×3＝5000kWh。",
+          "自給率は総消費に占める自家消費の割合。2300÷5000×100＝46%。選択肢3。"
+        ],
+        "labels": [
+          "発電3600 kWh",
+          "自家消費2300 kWh",
+          "消費5000の46%"
+        ],
+        "diagram": "law-solar-rate",
+        "exam": "令和7年度上期 第三種電気主任技術者 法規科目（2025年8月31日）",
+        "number": "13(b)",
+        "page": 18,
+        "paper": "https://www.shiken.or.jp/chief/upload/20250831_ch_third_q04.pdf",
+        "answers": "https://www.shiken.or.jp/chief/upload/20250831_ch_third_a01.pdf",
+        "source": "https://www.shiken.or.jp/chief/third/qa/",
+        "lawAsOf": "2025年4月1日"
       }
     ],
     "officialPapers": {
@@ -4227,6 +4745,10 @@
       "https://www.shiken.or.jp/chief/upload/20250831_ch_third_q03.pdf": {
         "label": "機械",
         "note": "小問を個別出題。問17・18は両方練習できます。本番ではどちらか一方を選択。"
+      },
+      "https://www.shiken.or.jp/chief/upload/20250831_ch_third_q04.pdf": {
+        "label": "法規",
+        "note": "全13問・16解答（問11〜13は(a)(b)）。2025年4月1日時点の出題基準。正答数ベースで、本試験の配点・合否とは異なります。"
       }
     }
   },
