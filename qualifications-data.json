@@ -1823,7 +1823,7 @@
     "title": "第三種電気主任技術者",
     "short": "電験三種",
     "category": "電気保安",
-    "description": "理論・電力・機械・法規の4分野。理論・電力の公式過去問と、4分野のオリジナル問題で計算と設備の考え方を学ぶ。",
+    "description": "理論・電力・機械・法規の4分野。理論・電力・機械の公式過去問と、4分野のオリジナル問題で計算と設備の考え方を学ぶ。",
     "choices": 5,
     "source": "https://www.shiken.or.jp/chief/third/overview/",
     "archive": "https://www.shiken.or.jp/chief/third/qa/",
@@ -3531,6 +3531,688 @@
         "paper": "https://www.shiken.or.jp/chief/upload/20250831_ch_third_q02.pdf",
         "answers": "https://www.shiken.or.jp/chief/upload/20250831_ch_third_a01.pdf",
         "source": "https://www.shiken.or.jp/chief/third/qa/"
+      },
+      {
+        "id": "D3R7UM01",
+        "kind": "official-past",
+        "subject": "機械",
+        "prompt": "直流電動機のトルクと電流",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "answer": 4,
+        "steps": [
+          "直巻機では電機子電流 I と界磁電流が同じ経路を流れる。",
+          "磁気飽和前は磁束 Φ∝I。トルクは T∝ΦI なので両方が増える。",
+          "したがって T∝I²。電流に比例するとする選択肢5は誤り。"
+        ],
+        "labels": [
+          "Φ∝I",
+          "T∝ΦI",
+          "T∝I²"
+        ],
+        "diagram": "machine-dc-torque",
+        "exam": "令和7年度上期 第三種電気主任技術者 機械科目（2025年8月31日）",
+        "number": 1,
+        "page": 4,
+        "paper": "https://www.shiken.or.jp/chief/upload/20250831_ch_third_q03.pdf",
+        "answers": "https://www.shiken.or.jp/chief/upload/20250831_ch_third_a01.pdf",
+        "source": "https://www.shiken.or.jp/chief/third/qa/"
+      },
+      {
+        "id": "D3R7UM02",
+        "kind": "official-past",
+        "subject": "機械",
+        "prompt": "永久磁石直流電動機の効率",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "answer": 1,
+        "steps": [
+          "静止時は逆起電力が0。巻線抵抗 R=12/4=3Ω。",
+          "運転時は入力12×1=12W、銅損 I²R=1²×3=3W。",
+          "出力9W、効率9/12=75%。選択肢2。"
+        ],
+        "labels": [
+          "R=3Ω",
+          "入力12W・損失3W",
+          "75%"
+        ],
+        "diagram": "machine-dc-eff",
+        "exam": "令和7年度上期 第三種電気主任技術者 機械科目（2025年8月31日）",
+        "number": 2,
+        "page": 5,
+        "paper": "https://www.shiken.or.jp/chief/upload/20250831_ch_third_q03.pdf",
+        "answers": "https://www.shiken.or.jp/chief/upload/20250831_ch_third_a01.pdf",
+        "source": "https://www.shiken.or.jp/chief/third/qa/"
+      },
+      {
+        "id": "D3R7UM03",
+        "kind": "official-past",
+        "subject": "機械",
+        "prompt": "かご形誘導機の回転子",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "answer": 3,
+        "steps": [
+          "導体棒と端環でできたかご形回転子は構造が簡単。",
+          "同期速度を超えれば滑りは負となり発電動作する。",
+          "大容量機は銅などの導体棒を用いる構造が一般的で、アルミダイカストが広く用いられるという選択肢4は不適切。"
+        ],
+        "labels": [
+          "導体棒と端環",
+          "発電時は s<0",
+          "大容量機の導体"
+        ],
+        "diagram": "machine-squirrel",
+        "exam": "令和7年度上期 第三種電気主任技術者 機械科目（2025年8月31日）",
+        "number": 3,
+        "page": 6,
+        "paper": "https://www.shiken.or.jp/chief/upload/20250831_ch_third_q03.pdf",
+        "answers": "https://www.shiken.or.jp/chief/upload/20250831_ch_third_a01.pdf",
+        "source": "https://www.shiken.or.jp/chief/third/qa/"
+      },
+      {
+        "id": "D3R7UM04",
+        "kind": "official-past",
+        "subject": "機械",
+        "prompt": "電圧と周波数を同じ割合で下げた誘導電動機",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "answer": 2,
+        "steps": [
+          "誘導機の磁束の目安は V/f。電圧も周波数も0.95倍なら比は変わらない。",
+          "近似条件では一定磁束でトルクは二次電流に比例する。",
+          "負荷トルクが同じなので電流はほぼ80A。選択肢3。"
+        ],
+        "labels": [
+          "Vとfが0.95倍",
+          "V/f一定",
+          "80A"
+        ],
+        "diagram": "machine-vf",
+        "exam": "令和7年度上期 第三種電気主任技術者 機械科目（2025年8月31日）",
+        "number": 4,
+        "page": 7,
+        "paper": "https://www.shiken.or.jp/chief/upload/20250831_ch_third_q03.pdf",
+        "answers": "https://www.shiken.or.jp/chief/upload/20250831_ch_third_a01.pdf",
+        "source": "https://www.shiken.or.jp/chief/third/qa/"
+      },
+      {
+        "id": "D3R7UM05",
+        "kind": "official-past",
+        "subject": "機械",
+        "prompt": "同期発電機の並列条件",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "answer": 2,
+        "steps": [
+          "二つの交流には電圧の大きさ・周期・位相がある。",
+          "並列条件は同じ電圧・同じ周波数・同じ位相（相順も整合）。",
+          "試験の空欄は周波数、位相、同期検定器。選択肢3。実操作の手順ではなく条件の理解。"
+        ],
+        "labels": [
+          "電圧の大きさ",
+          "周波数",
+          "位相の一致"
+        ],
+        "diagram": "machine-sync",
+        "exam": "令和7年度上期 第三種電気主任技術者 機械科目（2025年8月31日）",
+        "number": 5,
+        "page": 8,
+        "paper": "https://www.shiken.or.jp/chief/upload/20250831_ch_third_q03.pdf",
+        "answers": "https://www.shiken.or.jp/chief/upload/20250831_ch_third_a01.pdf",
+        "source": "https://www.shiken.or.jp/chief/third/qa/"
+      },
+      {
+        "id": "D3R7UM06",
+        "kind": "official-past",
+        "subject": "機械",
+        "prompt": "同期発電機の持続短絡電流",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "answer": 1,
+        "steps": [
+          "定格線電流=7500kVA/(√3×3.3kV)≒1312A。",
+          "持続短絡電流は界磁電流に比例する近似。定格電圧に対応する界磁電流240Aは基準200Aの1.2倍。",
+          "1312×1.2≒1575A。最も近い1600A、選択肢2。"
+        ],
+        "labels": [
+          "定格1312A",
+          "240/200=1.2",
+          "約1600A"
+        ],
+        "diagram": "machine-short-current",
+        "exam": "令和7年度上期 第三種電気主任技術者 機械科目（2025年8月31日）",
+        "number": 6,
+        "page": 9,
+        "paper": "https://www.shiken.or.jp/chief/upload/20250831_ch_third_q03.pdf",
+        "answers": "https://www.shiken.or.jp/chief/upload/20250831_ch_third_a01.pdf",
+        "source": "https://www.shiken.or.jp/chief/third/qa/"
+      },
+      {
+        "id": "D3R7UM07",
+        "kind": "official-past",
+        "subject": "機械",
+        "prompt": "スイッチトリラクタンスモータ",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "answer": 2,
+        "steps": [
+          "固定子は各磁極に集中巻線を持ち、回転子は鉄心の突極形。",
+          "磁気抵抗が小さくなる向きに回転子が引き付けられる。",
+          "単純で強い回転子は高速回転向き。希土類磁石は不要。選択肢3。"
+        ],
+        "labels": [
+          "集中巻線",
+          "突極が磁極へ",
+          "高速回転・磁石不要"
+        ],
+        "diagram": "machine-srm",
+        "exam": "令和7年度上期 第三種電気主任技術者 機械科目（2025年8月31日）",
+        "number": 7,
+        "page": 10,
+        "paper": "https://www.shiken.or.jp/chief/upload/20250831_ch_third_q03.pdf",
+        "answers": "https://www.shiken.or.jp/chief/upload/20250831_ch_third_a01.pdf",
+        "source": "https://www.shiken.or.jp/chief/third/qa/"
+      },
+      {
+        "id": "D3R7UM08",
+        "kind": "official-past",
+        "subject": "機械",
+        "prompt": "太陽光パワーコンディショナの系統保護",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "answer": 2,
+        "steps": [
+          "太陽電池の直流を交流に変える逆変換装置を用いる。",
+          "系統事故後の単独運転を避けるため、位相や周波数の急変を検知する。",
+          "瞬時電圧低下では不要な切離しを防ぐ機能もある。選択肢3。"
+        ],
+        "labels": [
+          "直流→交流",
+          "単独運転を検出",
+          "瞬時電圧低下への対策"
+        ],
+        "diagram": "machine-pv",
+        "exam": "令和7年度上期 第三種電気主任技術者 機械科目（2025年8月31日）",
+        "number": 8,
+        "page": 11,
+        "paper": "https://www.shiken.or.jp/chief/upload/20250831_ch_third_q03.pdf",
+        "answers": "https://www.shiken.or.jp/chief/upload/20250831_ch_third_a01.pdf",
+        "source": "https://www.shiken.or.jp/chief/third/qa/"
+      },
+      {
+        "id": "D3R7UM09",
+        "kind": "official-past",
+        "subject": "機械",
+        "prompt": "変圧器の力率と全負荷効率",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "answer": 2,
+        "steps": [
+          "力率1の出力を100と仮定すると入力100/0.98≒102.0408、損失は約2.0408。",
+          "全負荷電流が同じなので損失は同じ。力率0.8の有効出力は80。",
+          "80/(80+2.0408)≒97.51%。選択肢3。"
+        ],
+        "labels": [
+          "出力100・損失2.04",
+          "出力80・損失2.04",
+          "約97.5%"
+        ],
+        "diagram": "machine-trans-eff",
+        "exam": "令和7年度上期 第三種電気主任技術者 機械科目（2025年8月31日）",
+        "number": 9,
+        "page": 12,
+        "paper": "https://www.shiken.or.jp/chief/upload/20250831_ch_third_q03.pdf",
+        "answers": "https://www.shiken.or.jp/chief/upload/20250831_ch_third_a01.pdf",
+        "source": "https://www.shiken.or.jp/chief/third/qa/"
+      },
+      {
+        "id": "D3R7UM10",
+        "kind": "official-past",
+        "subject": "機械",
+        "prompt": "降圧チョッパの平均負荷電流",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "answer": 1,
+        "steps": [
+          "定常時、リアクトルの周期平均電圧は0。理想降圧チョッパの平均出力電圧は dE。",
+          "0.6×400=240V。電流リップルはあっても平均は平均負荷電圧を抵抗で割る。",
+          "240/10=24A。選択肢2。"
+        ],
+        "labels": [
+          "通流率0.6",
+          "平均電圧240V",
+          "平均24A"
+        ],
+        "diagram": "machine-pwm",
+        "exam": "令和7年度上期 第三種電気主任技術者 機械科目（2025年8月31日）",
+        "number": 10,
+        "page": 13,
+        "paper": "https://www.shiken.or.jp/chief/upload/20250831_ch_third_q03.pdf",
+        "answers": "https://www.shiken.or.jp/chief/upload/20250831_ch_third_a01.pdf",
+        "source": "https://www.shiken.or.jp/chief/third/qa/"
+      },
+      {
+        "id": "D3R7UM11",
+        "kind": "official-past",
+        "subject": "機械",
+        "prompt": "巻上機の一定速度と動力",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "answer": 1,
+        "steps": [
+          "機械効率0.9なので物体に届く動力は4000×0.9=3600W。",
+          "一定速度では必要な力は重力 mg=900×9.8=8820N。P=Fv。",
+          "v=3600/8820≒0.408m/s。選択肢2、約0.41m/s。"
+        ],
+        "labels": [
+          "有効動力3600W",
+          "重力8820N",
+          "速度0.41m/s"
+        ],
+        "diagram": "machine-lift",
+        "exam": "令和7年度上期 第三種電気主任技術者 機械科目（2025年8月31日）",
+        "number": 11,
+        "page": 14,
+        "paper": "https://www.shiken.or.jp/chief/upload/20250831_ch_third_q03.pdf",
+        "answers": "https://www.shiken.or.jp/chief/upload/20250831_ch_third_a01.pdf",
+        "source": "https://www.shiken.or.jp/chief/third/qa/"
+      },
+      {
+        "id": "D3R7UM12",
+        "kind": "official-past",
+        "subject": "機械",
+        "prompt": "四隅のランプと中心点の水平面照度",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "answer": 3,
+        "steps": [
+          "均等光源の光度 I=5000/(4π)≒398cd。中心から柱までの水平距離は√(3²+4²)=5m。",
+          "高さも5mなので斜距離 r=√50m、光線と面の法線の角θ=45°。",
+          "4灯の寄与を加える。E=4I cosθ/r²≒22.5lx。選択肢4。"
+        ],
+        "labels": [
+          "I≈398cd",
+          "距離√50・45°",
+          "4灯で22.5lx"
+        ],
+        "diagram": "machine-illum",
+        "exam": "令和7年度上期 第三種電気主任技術者 機械科目（2025年8月31日）",
+        "number": 12,
+        "page": 15,
+        "paper": "https://www.shiken.or.jp/chief/upload/20250831_ch_third_q03.pdf",
+        "answers": "https://www.shiken.or.jp/chief/upload/20250831_ch_third_a01.pdf",
+        "source": "https://www.shiken.or.jp/chief/third/qa/"
+      },
+      {
+        "id": "D3R7UM13",
+        "kind": "official-past",
+        "subject": "機械",
+        "prompt": "フィードバック制御の過渡特性",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "answer": 2,
+        "steps": [
+          "制御性能は落ち着いた後の定常特性と変化途中の過渡特性に分ける。",
+          "目標値を段階的に変えるステップ応答の時間変化を見る。",
+          "遅れ、立上り、行過ぎ量が過渡特性の評価量。選択肢3。"
+        ],
+        "labels": [
+          "定常値と変化途中",
+          "ステップ応答",
+          "行過ぎ量"
+        ],
+        "diagram": "machine-step-response",
+        "exam": "令和7年度上期 第三種電気主任技術者 機械科目（2025年8月31日）",
+        "number": 13,
+        "page": 16,
+        "paper": "https://www.shiken.or.jp/chief/upload/20250831_ch_third_q03.pdf",
+        "answers": "https://www.shiken.or.jp/chief/upload/20250831_ch_third_a01.pdf",
+        "source": "https://www.shiken.or.jp/chief/third/qa/"
+      },
+      {
+        "id": "D3R7UM14",
+        "kind": "official-past",
+        "subject": "機械",
+        "prompt": "論理回路の選択信号と出力",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "answer": 2,
+        "steps": [
+          "公式図の上側ANDは A×C、下側ANDは B×NOT C。",
+          "ORで合わせるので X=(A AND C) OR (B AND NOT C)。",
+          "C=1ならA、C=0ならBと同じ波形。区間ごとに照合すると選択肢3。"
+        ],
+        "labels": [
+          "Cで選ぶ",
+          "C=0 → B",
+          "C=1 → A"
+        ],
+        "diagram": "machine-mux",
+        "exam": "令和7年度上期 第三種電気主任技術者 機械科目（2025年8月31日）",
+        "number": 14,
+        "page": 17,
+        "paper": "https://www.shiken.or.jp/chief/upload/20250831_ch_third_q03.pdf",
+        "answers": "https://www.shiken.or.jp/chief/upload/20250831_ch_third_a01.pdf",
+        "source": "https://www.shiken.or.jp/chief/third/qa/"
+      },
+      {
+        "id": "D3R7UM15a",
+        "kind": "official-past",
+        "subject": "機械",
+        "prompt": "誘導機トルクの近似式",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "answer": 3,
+        "steps": [
+          "設問の近似では二次側抵抗 r₂/s が支配的。電流 I₂≈Vs/r₂。",
+          "同期角速度一定ならトルクは I₂²(r₂/s) に比例する。",
+          "代入すると T∝V²s。選択肢4。"
+        ],
+        "labels": [
+          "I₂≈Vs/r₂",
+          "T∝I₂²r₂/s",
+          "T∝V²s"
+        ],
+        "diagram": "machine-slip",
+        "exam": "令和7年度上期 第三種電気主任技術者 機械科目（2025年8月31日）",
+        "number": "15(a)",
+        "page": 18,
+        "paper": "https://www.shiken.or.jp/chief/upload/20250831_ch_third_q03.pdf",
+        "answers": "https://www.shiken.or.jp/chief/upload/20250831_ch_third_a01.pdf",
+        "source": "https://www.shiken.or.jp/chief/third/qa/"
+      },
+      {
+        "id": "D3R7UM15b",
+        "kind": "official-past",
+        "subject": "機械",
+        "prompt": "電圧低下時の誘導機回転速度",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "answer": 1,
+        "steps": [
+          "元の滑り s=(1200−1140)/1200=0.05。",
+          "負荷トルク一定で V²s が一定なら新しい滑り=0.05×(220/200)²=0.0605。",
+          "1200×(1−0.0605)=1127.4min⁻¹。選択肢2。"
+        ],
+        "labels": [
+          "元の滑り5%",
+          "新滑り6.05%",
+          "約1127 min⁻¹"
+        ],
+        "diagram": "machine-slip-speed",
+        "exam": "令和7年度上期 第三種電気主任技術者 機械科目（2025年8月31日）",
+        "number": "15(b)",
+        "page": 18,
+        "paper": "https://www.shiken.or.jp/chief/upload/20250831_ch_third_q03.pdf",
+        "answers": "https://www.shiken.or.jp/chief/upload/20250831_ch_third_a01.pdf",
+        "source": "https://www.shiken.or.jp/chief/third/qa/"
+      },
+      {
+        "id": "D3R7UM16a",
+        "kind": "official-past",
+        "subject": "機械",
+        "prompt": "チョッパのオン時間を読む",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "answer": 1,
+        "steps": [
+          "周期は1/500=2ms。",
+          "平均150V=200V×通流率 より通流率0.75。",
+          "2ms×0.75=1.50ms。選択肢2。"
+        ],
+        "labels": [
+          "周期2ms",
+          "通流率0.75",
+          "オン1.50ms"
+        ],
+        "diagram": "machine-pwm-time",
+        "exam": "令和7年度上期 第三種電気主任技術者 機械科目（2025年8月31日）",
+        "number": "16(a)",
+        "page": 19,
+        "paper": "https://www.shiken.or.jp/chief/upload/20250831_ch_third_q03.pdf",
+        "answers": "https://www.shiken.or.jp/chief/upload/20250831_ch_third_a01.pdf",
+        "source": "https://www.shiken.or.jp/chief/third/qa/"
+      },
+      {
+        "id": "D3R7UM16b",
+        "kind": "official-past",
+        "subject": "機械",
+        "prompt": "回生時のチョッパ平均電圧",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "answer": 3,
+        "steps": [
+          "周期2msのうちQ2が0.4msオンなので通流率0.2。",
+          "設問の定常近似でオン区間はV₁=0、オフ区間は200V。平均は200×0.8。",
+          "リアクトル平均電圧0より電機子平均電圧160V。選択肢4。"
+        ],
+        "labels": [
+          "周期2ms",
+          "オフ割合0.8",
+          "160V"
+        ],
+        "diagram": "machine-regen",
+        "exam": "令和7年度上期 第三種電気主任技術者 機械科目（2025年8月31日）",
+        "number": "16(b)",
+        "page": 19,
+        "paper": "https://www.shiken.or.jp/chief/upload/20250831_ch_third_q03.pdf",
+        "answers": "https://www.shiken.or.jp/chief/upload/20250831_ch_third_a01.pdf",
+        "source": "https://www.shiken.or.jp/chief/third/qa/"
+      },
+      {
+        "id": "D3R7UM17a",
+        "kind": "official-past",
+        "subject": "機械",
+        "prompt": "氷の融解に必要な消費電力",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "answer": 1,
+        "steps": [
+          "温度を上げず氷を水にする潜熱は5×334=1670kJ。",
+          "効率0.7なら電気入力エネルギー=1670/0.7≒2386kJ。",
+          "1800秒で割ると1.326kW。選択肢2の1.4kWが最も近い。"
+        ],
+        "labels": [
+          "融解熱1670kJ",
+          "入力2386kJ",
+          "約1.33kW"
+        ],
+        "diagram": "machine-heat",
+        "exam": "令和7年度上期 第三種電気主任技術者 機械科目（2025年8月31日）",
+        "number": "17(a)",
+        "page": 20,
+        "paper": "https://www.shiken.or.jp/chief/upload/20250831_ch_third_q03.pdf",
+        "answers": "https://www.shiken.or.jp/chief/upload/20250831_ch_third_a01.pdf",
+        "source": "https://www.shiken.or.jp/chief/third/qa/"
+      },
+      {
+        "id": "D3R7UM17b",
+        "kind": "official-past",
+        "subject": "機械",
+        "prompt": "水の温度上昇に必要な時間",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "answer": 1,
+        "steps": [
+          "水の温度上昇に必要な熱は5×4.2×50=1050kJ。",
+          "有効加熱電力は1.7×0.7=1.19kJ/s。",
+          "1050/1.19≒882秒=14.7分。選択肢2。"
+        ],
+        "labels": [
+          "必要熱1050kJ",
+          "有効1.19kW",
+          "約15分"
+        ],
+        "diagram": "machine-heat-time",
+        "exam": "令和7年度上期 第三種電気主任技術者 機械科目（2025年8月31日）",
+        "number": "17(b)",
+        "page": 21,
+        "paper": "https://www.shiken.or.jp/chief/upload/20250831_ch_third_q03.pdf",
+        "answers": "https://www.shiken.or.jp/chief/upload/20250831_ch_third_a01.pdf",
+        "source": "https://www.shiken.or.jp/chief/third/qa/"
+      },
+      {
+        "id": "D3R7UM18a",
+        "kind": "official-past",
+        "subject": "機械",
+        "prompt": "一巡伝達関数",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "answer": 1,
+        "steps": [
+          "制御対象の内部にも単位負帰還がある。積分要素 H=1/(jωT) を内部ループでまとめる。",
+          "内部の伝達関数 H/(1+H)=1/(1+jωT)。外側の一巡は制御器 K を掛ける。",
+          "K=2、T=0.5より 2/(1+j0.5ω)。外側閉ループの式とは別。選択肢2。"
+        ],
+        "labels": [
+          "内部の負帰還を整理",
+          "対象1/(1+jωT)",
+          "外側一巡 K×対象"
+        ],
+        "diagram": "machine-loop",
+        "exam": "令和7年度上期 第三種電気主任技術者 機械科目（2025年8月31日）",
+        "number": "18(a)",
+        "page": 22,
+        "paper": "https://www.shiken.or.jp/chief/upload/20250831_ch_third_q03.pdf",
+        "answers": "https://www.shiken.or.jp/chief/upload/20250831_ch_third_a01.pdf",
+        "source": "https://www.shiken.or.jp/chief/third/qa/"
+      },
+      {
+        "id": "D3R7UM18b",
+        "kind": "official-past",
+        "subject": "機械",
+        "prompt": "一巡伝達関数のベクトル軌跡",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "answer": 2,
+        "steps": [
+          "G(jω)=2/(1+j0.5ω)。ω=0では実軸2から始まる。",
+          "ω=2では G=2/(1+j)=1−j。位相−45°。",
+          "ω→∞で0へ近づく下半円（中心1、半径1）。選択肢3。"
+        ],
+        "labels": [
+          "ω=0：2",
+          "ω=2：1−j",
+          "ω→∞：0"
+        ],
+        "diagram": "machine-nyquist",
+        "exam": "令和7年度上期 第三種電気主任技術者 機械科目（2025年8月31日）",
+        "number": "18(b)",
+        "page": 23,
+        "paper": "https://www.shiken.or.jp/chief/upload/20250831_ch_third_q03.pdf",
+        "answers": "https://www.shiken.or.jp/chief/upload/20250831_ch_third_a01.pdf",
+        "source": "https://www.shiken.or.jp/chief/third/qa/"
       }
     ],
     "officialPapers": {
@@ -3541,6 +4223,10 @@
       "https://www.shiken.or.jp/chief/upload/20250831_ch_third_q02.pdf": {
         "label": "電力",
         "note": "全17大問・20解答（問15〜17の(a)(b)を個別に出題）。"
+      },
+      "https://www.shiken.or.jp/chief/upload/20250831_ch_third_q03.pdf": {
+        "label": "機械",
+        "note": "小問を個別出題。問17・18は両方練習できます。本番ではどちらか一方を選択。"
       }
     }
   },

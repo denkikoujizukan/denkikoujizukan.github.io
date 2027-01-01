@@ -8,19 +8,20 @@ const known={denko1:{1:4,2:4,3:3,4:3,5:1,6:1,7:3,8:2,9:2,10:2,11:2,12:2,13:4,14:
 const paperKeys={
  'https://www.shiken.or.jp/construction/upload/20251005_co_first_q01.pdf':known.denko1,
  'https://www.shiken.or.jp/chief/upload/20250831_ch_third_q01.pdf':known.denken3Theory,
- 'https://www.shiken.or.jp/chief/upload/20250831_ch_third_q02.pdf':known.denken3Power
+ 'https://www.shiken.or.jp/chief/upload/20250831_ch_third_q02.pdf':known.denken3Power,
+ 'https://www.shiken.or.jp/chief/upload/20250831_ch_third_q03.pdf':{1:5,2:2,3:4,4:3,5:3,6:2,7:3,8:3,9:3,10:2,11:2,12:4,13:3,14:3,'15(a)':4,'15(b)':2,'16(a)':2,'16(b)':4,'17(a)':2,'17(b)':2,'18(a)':2,'18(b)':3}
 };
 let pastTotal=0;const papersSeen=new Map(),paperNumberSeen=new Set();
 for(const q of bank){for(const x of q.officialQuestions||[]){const ref=paperKeys[x.paper];assert(ref,x.paper);assert(x.kind==='official-past');assert(!seen.has(x.id));seen.add(x.id);assert(!paperNumberSeen.has(x.paper+'#'+x.number));paperNumberSeen.add(x.paper+'#'+x.number);assert.equal(x.answer+1,ref[x.number],x.id);assert.equal(x.options.length,q.choices);assert(x.paper.startsWith('https://www.shiken.or.jp/'));assert(x.answers.startsWith('https://www.shiken.or.jp/'));assert(x.paper.endsWith('.pdf'));assert(x.answers.endsWith('.pdf'));assert(x.exam.includes('令和7年度'));assert(!x.exam.includes('例題'));assert(Number.isInteger(x.page)&&x.page>0);if(q.slug==='denko1'&&x.number>=41){assert.equal(x.commonPage,13);assert.equal(x.page,x.number<=44?14:15)}assert.equal(x.steps.length,3);assert.equal(x.labels.length,3);assert(q.subjects.includes(x.subject));if(q.slug==='denken3'){const meta=q.officialPapers[x.paper];assert(meta&&meta.label===x.subject);assert(x.exam.includes(x.subject+'科目'));if(meta.label==='電力'){const n=Number.parseInt(x.number);assert.equal(x.page,n<15?n+3:n+4);if(n===15){assert.equal(x.commonPage,18);assert.equal(x.commonLabel,'共通流況曲線')}}}papersSeen.set(x.paper,(papersSeen.get(x.paper)||0)+1);pastTotal++}}
 for(const [p,answers] of Object.entries(paperKeys))assert.equal(papersSeen.get(p),Object.keys(answers).length,p);
-assert.equal(pastTotal,92);console.log('Verified 92 actual written-exam references against official answer tables keyed by paper + question number.');
+assert.equal(pastTotal,114);console.log('Verified 114 actual written-exam references against official answer tables keyed by paper + question number.');
 
 {
 /* Exercise qualification-app.js through its actual click listener. Scope official practice by paper, and retain old IDs and sessions. */
 const appSource=fs.readFileSync('qualification-app.js','utf8');
 const thinking=bank.find(s=>s.slug==='denken3');
 const byPaper=[...new Set(thinking.officialQuestions.map(x=>x.paper))].map(p=>thinking.officialQuestions.filter(x=>x.paper===p));
-assert.equal(byPaper.length,2);assert.deepEqual(byPaper.map(xs=>xs.length),[22,20]);
+assert.equal(byPaper.length,3);assert.deepEqual(byPaper.map(xs=>xs.length),[22,20,22]);
 const saveKey='denki-qualification-v1:denken3';
 const oldId=byPaper[0][0].id;
 const savedFixture={history:{[oldId]:{last:true,count:2}},bookmarks:[oldId],session:{ids:[oldId],index:0,answers:{},label:'公式過去問・理論'}};
@@ -30,7 +31,7 @@ const sandbox={qualificationBank:bank,document:{getElementById:id=>id==='qualifi
 vm.createContext(sandbox);vm.runInContext(appSource,sandbox);
 const select=(action,dataset={})=>listener({target:{closest:()=>({disabled:false,dataset:{action,...dataset}})}});
 const get=()=>JSON.parse(store.get(saveKey));
-assert(root.innerHTML.includes('公式過去問・理論科目')&&root.innerHTML.includes('公式過去問・電力科目'));
+assert(root.innerHTML.includes('公式過去問・理論科目')&&root.innerHTML.includes('公式過去問・電力科目')&&root.innerHTML.includes('公式過去問・機械科目'));
 assert(root.innerHTML.includes('つづきから'));select('resume');assert(root.innerHTML.includes('問1'));assert(root.innerHTML.includes(byPaper[0][0].paper));
 select('home');
 for(const [i,qs] of byPaper.entries()){
