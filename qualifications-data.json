@@ -1823,7 +1823,7 @@
     "title": "第三種電気主任技術者",
     "short": "電験三種",
     "category": "電気保安",
-    "description": "理論・電力・機械・法規の4分野。五肢択一のオリジナル問題で計算と設備の考え方を学ぶ。",
+    "description": "理論・電力・機械・法規の4分野。理論・電力の公式過去問と、4分野のオリジナル問題で計算と設備の考え方を学ぶ。",
     "choices": 5,
     "source": "https://www.shiken.or.jp/chief/third/overview/",
     "archive": "https://www.shiken.or.jp/chief/third/qa/",
@@ -2907,8 +2907,642 @@
         "paper": "https://www.shiken.or.jp/chief/upload/20250831_ch_third_q01.pdf",
         "answers": "https://www.shiken.or.jp/chief/upload/20250831_ch_third_a01.pdf",
         "source": "https://www.shiken.or.jp/chief/third/qa/"
+      },
+      {
+        "id": "D3R7UP01",
+        "kind": "official-past",
+        "subject": "電力",
+        "prompt": "理論水力の単位",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "answer": 1,
+        "steps": [
+          "水が落ちるときの位置エネルギーは質量×重力加速度×高さ。1秒当たりの水の質量がρQなので、動力P=ρgQH。",
+          "単位を掛けてm³を約分すると kg·m²/s³。kg·m/s²=N、N·m=J、J/s=W。",
+          "ρ=1,000、g=9.8のとき P=9,800QH W=9.8QH kW。選択肢2。"
+        ],
+        "labels": [
+          "水の位置エネルギー",
+          "N → J → W",
+          "P＝9.8QH kW"
+        ],
+        "diagram": "hydro-unit",
+        "exam": "令和7年度上期 第三種電気主任技術者 電力科目（2025年8月31日）",
+        "number": 1,
+        "page": 4,
+        "paper": "https://www.shiken.or.jp/chief/upload/20250831_ch_third_q02.pdf",
+        "answers": "https://www.shiken.or.jp/chief/upload/20250831_ch_third_a01.pdf",
+        "source": "https://www.shiken.or.jp/chief/third/qa/"
+      },
+      {
+        "id": "D3R7UP02",
+        "kind": "official-past",
+        "subject": "電力",
+        "prompt": "蒸気タービンの質量流量",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "answer": 4,
+        "steps": [
+          "エンタルピーは蒸気1kgが持つ熱力学的なエネルギーの指標。入口と出口の差は有効に使えるエネルギーの量を表す。",
+          "与えられた差は32,500−30,800＝1,700 kJ/kg。出力P=効率η×質量流量×差なので、質量流量=175,000÷(0.92×1,700)≒111.9 kg/s。",
+          "1kg/s=3.6t/hだから111.9×3.6≒403t/h。選択肢5。"
+        ],
+        "labels": [
+          "蒸気入口と出口",
+          "差1,700 kJ/kg",
+          "約403 t/h"
+        ],
+        "diagram": "turbine-flow",
+        "exam": "令和7年度上期 第三種電気主任技術者 電力科目（2025年8月31日）",
+        "number": 2,
+        "page": 5,
+        "paper": "https://www.shiken.or.jp/chief/upload/20250831_ch_third_q02.pdf",
+        "answers": "https://www.shiken.or.jp/chief/upload/20250831_ch_third_a01.pdf",
+        "source": "https://www.shiken.or.jp/chief/third/qa/"
+      },
+      {
+        "id": "D3R7UP03",
+        "kind": "official-past",
+        "subject": "電力",
+        "prompt": "汽力発電の流れの区別",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "answer": 4,
+        "steps": [
+          "汽力発電では水・蒸気の循環と、燃焼ガスが持つ熱を回収する経路は別になっている。",
+          "燃焼ガスは火炉から後段へ流れ、過熱器・節炭器・空気予熱器などで熱を回収し、その後で集じんする。",
+          "空気予熱器より先に電気集じん装置があるとする選択肢5は一般的な順序と逆。"
+        ],
+        "labels": [
+          "水・蒸気の循環",
+          "ガスの熱を回収",
+          "集じんは熱回収の後"
+        ],
+        "diagram": "boiler-flow",
+        "exam": "令和7年度上期 第三種電気主任技術者 電力科目（2025年8月31日）",
+        "number": 3,
+        "page": 6,
+        "paper": "https://www.shiken.or.jp/chief/upload/20250831_ch_third_q02.pdf",
+        "answers": "https://www.shiken.or.jp/chief/upload/20250831_ch_third_a01.pdf",
+        "source": "https://www.shiken.or.jp/chief/third/qa/"
+      },
+      {
+        "id": "D3R7UP04",
+        "kind": "official-past",
+        "subject": "電力",
+        "prompt": "原子力発電の燃料サイクル用語",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "answer": 0,
+        "steps": [
+          "原子力発電では発電炉に合わせた燃料が用いられ、使用済み燃料の再利用が検討される。",
+          "再処理、MOX燃料、高速増殖炉は、燃料の再利用に関連する用語。原子炉の種類によって燃料利用の考え方が異なる。",
+          "設問の用語の組合せは選択肢1。発電の燃料サイクルの概念として覚える。"
+        ],
+        "labels": [
+          "発電用の燃料",
+          "使用済み燃料の再利用",
+          "燃料と炉の用語"
+        ],
+        "diagram": "fuel-cycle",
+        "exam": "令和7年度上期 第三種電気主任技術者 電力科目（2025年8月31日）",
+        "number": 4,
+        "page": 7,
+        "paper": "https://www.shiken.or.jp/chief/upload/20250831_ch_third_q02.pdf",
+        "answers": "https://www.shiken.or.jp/chief/upload/20250831_ch_third_a01.pdf",
+        "source": "https://www.shiken.or.jp/chief/third/qa/"
+      },
+      {
+        "id": "D3R7UP05",
+        "kind": "official-past",
+        "subject": "電力",
+        "prompt": "バイオマスの燃料と炭素循環",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "answer": 4,
+        "steps": [
+          "バイオマスは植物や動物などに由来する有機物。木くずを固めた燃料や発酵で得た燃料などを利用できる。",
+          "植物の生育で吸収するCO₂と燃焼時の排出が等しい場合、炭素循環の観点で相殺される。実際の環境負荷は加工や輸送等にも左右される。",
+          "燃料資源が地域に分散するので小規模分散型が多い。選択肢5。"
+        ],
+        "labels": [
+          "有機物由来の燃料",
+          "CO₂の吸収と排出",
+          "小規模・分散型"
+        ],
+        "diagram": "biomass-cycle",
+        "exam": "令和7年度上期 第三種電気主任技術者 電力科目（2025年8月31日）",
+        "number": 5,
+        "page": 8,
+        "paper": "https://www.shiken.or.jp/chief/upload/20250831_ch_third_q02.pdf",
+        "answers": "https://www.shiken.or.jp/chief/upload/20250831_ch_third_a01.pdf",
+        "source": "https://www.shiken.or.jp/chief/third/qa/"
+      },
+      {
+        "id": "D3R7UP06",
+        "kind": "official-past",
+        "subject": "電力",
+        "prompt": "ガス絶縁開閉装置の特徴",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "answer": 2,
+        "steps": [
+          "ガス絶縁開閉装置（GIS）は絶縁性の高いガスを用いて充電部をコンパクトな金属容器に収める。",
+          "従来のSF₆を用いるGISでは、絶縁性能の確保のため大気圧より高い圧力でガスを封入する。",
+          "大気圧以下とする選択肢3が誤り。ガスの回収は温暖化防止にも重要。"
+        ],
+        "labels": [
+          "金属容器内に充電部",
+          "高い絶縁性能",
+          "大気圧より高い圧力"
+        ],
+        "diagram": "gis-gas",
+        "exam": "令和7年度上期 第三種電気主任技術者 電力科目（2025年8月31日）",
+        "number": 6,
+        "page": 9,
+        "paper": "https://www.shiken.or.jp/chief/upload/20250831_ch_third_q02.pdf",
+        "answers": "https://www.shiken.or.jp/chief/upload/20250831_ch_third_a01.pdf",
+        "source": "https://www.shiken.or.jp/chief/third/qa/"
+      },
+      {
+        "id": "D3R7UP07",
+        "kind": "official-past",
+        "subject": "電力",
+        "prompt": "分散電源と逆潮流の電圧上昇",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "answer": 2,
+        "steps": [
+          "従来は変電所から需要家へ電力が流れる。太陽光などの発電が需要を超えると、逆向きに電力が流れて配電線の電圧が上がる場合がある。",
+          "系統から見て遅れ力率にすると無効電力を吸収し、電圧上昇を抑える作用がある。進み力率は逆に上昇を助長する方向。",
+          "この設問では系統側から見て進み力率とする選択肢3が誤り。"
+        ],
+        "labels": [
+          "発電から系統へ逆潮流",
+          "電圧上昇への対策",
+          "系統側から見て遅れ"
+        ],
+        "diagram": "reverse-flow",
+        "exam": "令和7年度上期 第三種電気主任技術者 電力科目（2025年8月31日）",
+        "number": 7,
+        "page": 10,
+        "paper": "https://www.shiken.or.jp/chief/upload/20250831_ch_third_q02.pdf",
+        "answers": "https://www.shiken.or.jp/chief/upload/20250831_ch_third_a01.pdf",
+        "source": "https://www.shiken.or.jp/chief/third/qa/"
+      },
+      {
+        "id": "D3R7UP08",
+        "kind": "official-past",
+        "subject": "電力",
+        "prompt": "がいしの絶縁と雷対策",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "answer": 1,
+        "steps": [
+          "がいしは鉄塔などの支持物と電線を電気的に分離する機器。",
+          "雷などの異常電圧では、内部が破壊されると絶縁性能を失う。内部の貫通破壊より表面などを通るフラッシオーバを起こしやすい設計が一般的。",
+          "雷でがいし内部の絶縁破壊が起きるよう設計するという選択肢2は誤り。"
+        ],
+        "labels": [
+          "電線と鉄塔を絶縁",
+          "表面の放電",
+          "内部破壊を避ける"
+        ],
+        "diagram": "insulator-flash",
+        "exam": "令和7年度上期 第三種電気主任技術者 電力科目（2025年8月31日）",
+        "number": 8,
+        "page": 11,
+        "paper": "https://www.shiken.or.jp/chief/upload/20250831_ch_third_q02.pdf",
+        "answers": "https://www.shiken.or.jp/chief/upload/20250831_ch_third_a01.pdf",
+        "source": "https://www.shiken.or.jp/chief/third/qa/"
+      },
+      {
+        "id": "D3R7UP09",
+        "kind": "official-past",
+        "subject": "電力",
+        "prompt": "静電誘導と電磁誘導",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "answer": 2,
+        "steps": [
+          "送電線の電圧による電界が近くの通信線に影響する現象が静電誘導。電流がつくる磁界の変化による誘導は相互インダクタンスを介した電磁誘導。",
+          "平衡した三相の誘導電圧は、ねん架によって各相の影響が均等ならベクトル和が0になる。",
+          "1線地絡などで不平衡が生じると打ち消しが崩れる。選択肢3。"
+        ],
+        "labels": [
+          "電界と磁界を区別",
+          "三相ベクトル和＝0",
+          "不平衡で誘導が残る"
+        ],
+        "diagram": "induction-pairs",
+        "exam": "令和7年度上期 第三種電気主任技術者 電力科目（2025年8月31日）",
+        "number": 9,
+        "page": 12,
+        "paper": "https://www.shiken.or.jp/chief/upload/20250831_ch_third_q02.pdf",
+        "answers": "https://www.shiken.or.jp/chief/upload/20250831_ch_third_a01.pdf",
+        "source": "https://www.shiken.or.jp/chief/third/qa/"
+      },
+      {
+        "id": "D3R7UP10",
+        "kind": "official-past",
+        "subject": "電力",
+        "prompt": "電力ケーブルの絶縁材",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "answer": 1,
+        "steps": [
+          "OFケーブルは油浸紙、CVケーブルは架橋ポリエチレン（XLPE）を絶縁に用いる。",
+          "架橋は高分子の鎖を網目状につなぐこと。加熱で自由に流動・変形しにくくなるため耐熱性が高まる。",
+          "熱可塑性（熱で柔らかくなり成形できる性質）を向上させるという選択肢2は逆。"
+        ],
+        "labels": [
+          "高分子の鎖",
+          "架橋で網目になる",
+          "耐熱性が高まる"
+        ],
+        "diagram": "xlpe-mesh",
+        "exam": "令和7年度上期 第三種電気主任技術者 電力科目（2025年8月31日）",
+        "number": 10,
+        "page": 13,
+        "paper": "https://www.shiken.or.jp/chief/upload/20250831_ch_third_q02.pdf",
+        "answers": "https://www.shiken.or.jp/chief/upload/20250831_ch_third_a01.pdf",
+        "source": "https://www.shiken.or.jp/chief/third/qa/"
+      },
+      {
+        "id": "D3R7UP11",
+        "kind": "official-past",
+        "subject": "電力",
+        "prompt": "単相三線式のバランサ",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "answer": 2,
+        "steps": [
+          "単相三線式は2本の外線間で200V、中性線との間で100Vを取り出す。負荷の偏りがあると電圧の不平衡が起きる。",
+          "バランサは不平衡を抑える装置。電圧差が生じる負荷側に近いほど効果的。",
+          "電源近くの方が効果が大きいと述べる選択肢3が誤り。"
+        ],
+        "labels": [
+          "100Vと200Vを使える",
+          "負荷の偏りで電圧差",
+          "負荷側で不平衡を抑える"
+        ],
+        "diagram": "balancer-location",
+        "exam": "令和7年度上期 第三種電気主任技術者 電力科目（2025年8月31日）",
+        "number": 11,
+        "page": 14,
+        "paper": "https://www.shiken.or.jp/chief/upload/20250831_ch_third_q02.pdf",
+        "answers": "https://www.shiken.or.jp/chief/upload/20250831_ch_third_a01.pdf",
+        "source": "https://www.shiken.or.jp/chief/third/qa/"
+      },
+      {
+        "id": "D3R7UP12",
+        "kind": "official-past",
+        "subject": "電力",
+        "prompt": "架空線のたるみと実長",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "answer": 3,
+        "steps": [
+          "水平張力Tと単位長さ重量wが同じなら、同じ高さの支持点のたるみdは d=wS²/(8T)。距離Sの二乗に比例する。",
+          "たるみは3×(240/200)²＝4.32m。放物線近似の実長は L≒S+8d²/(3S)。",
+          "L≒240＋8×4.32²/(3×240)=240.20736m。選択肢4。"
+        ],
+        "labels": [
+          "たるみは距離の二乗",
+          "新しいたるみ4.32m",
+          "実長 約240.21m"
+        ],
+        "diagram": "sag-length",
+        "exam": "令和7年度上期 第三種電気主任技術者 電力科目（2025年8月31日）",
+        "number": 12,
+        "page": 15,
+        "paper": "https://www.shiken.or.jp/chief/upload/20250831_ch_third_q02.pdf",
+        "answers": "https://www.shiken.or.jp/chief/upload/20250831_ch_third_a01.pdf",
+        "source": "https://www.shiken.or.jp/chief/third/qa/"
+      },
+      {
+        "id": "D3R7UP13",
+        "kind": "official-past",
+        "subject": "電力",
+        "prompt": "送電損失一定と力率",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "answer": 1,
+        "steps": [
+          "三相の線路損失は3I²R。線路抵抗が同じなら、損失が変わらない条件では電流Iも同じ。",
+          "有効電力は P=√3VIcosφ。電圧Vと電流Iが同じならPは力率cosφに比例。",
+          "W₂/W₁=0.91/0.70＝1.3。選択肢2。"
+        ],
+        "labels": [
+          "損失 3I²R は一定",
+          "電流・電圧も一定",
+          "P₂/P₁＝1.3"
+        ],
+        "diagram": "loss-pf",
+        "exam": "令和7年度上期 第三種電気主任技術者 電力科目（2025年8月31日）",
+        "number": 13,
+        "page": 16,
+        "paper": "https://www.shiken.or.jp/chief/upload/20250831_ch_third_q02.pdf",
+        "answers": "https://www.shiken.or.jp/chief/upload/20250831_ch_third_a01.pdf",
+        "source": "https://www.shiken.or.jp/chief/third/qa/"
+      },
+      {
+        "id": "D3R7UP14",
+        "kind": "official-past",
+        "subject": "電力",
+        "prompt": "SF₆の物理的な性質",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "answer": 1,
+        "steps": [
+          "SF₆は空気より重く、安定で不燃性の絶縁ガス。純粋なSF₆は無臭。",
+          "消弧・絶縁性能に優れ電気設備に使用されるが、温室効果が大きいため漏出を抑え回収する必要がある。",
+          "特有の臭いがあるとする選択肢2は誤り。"
+        ],
+        "labels": [
+          "SF₆の基本性質",
+          "絶縁性と温室効果",
+          "純粋なSF₆は無臭"
+        ],
+        "diagram": "sf6-gas",
+        "exam": "令和7年度上期 第三種電気主任技術者 電力科目（2025年8月31日）",
+        "number": 14,
+        "page": 17,
+        "paper": "https://www.shiken.or.jp/chief/upload/20250831_ch_third_q02.pdf",
+        "answers": "https://www.shiken.or.jp/chief/upload/20250831_ch_third_a01.pdf",
+        "source": "https://www.shiken.or.jp/chief/third/qa/"
+      },
+      {
+        "id": "D3R7UP15a",
+        "kind": "official-past",
+        "subject": "電力",
+        "prompt": "調整池式水力の1日水収支",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "answer": 4,
+        "steps": [
+          "渇水時の流入量8m³/sが24時間続き、運転6時間に1日分の水を使う。流入と使用の総量を等しくする。",
+          "運転時流量=8×24÷6=32m³/s。停止18時間の間に溜める量は流入量×時間（秒）。",
+          "8×18×3600=518,400m³。32m³/sと518,400m³の選択肢5。"
+        ],
+        "labels": [
+          "24時間流入する",
+          "6時間だけ発電",
+          "518,400m³貯水"
+        ],
+        "diagram": "pond-day",
+        "exam": "令和7年度上期 第三種電気主任技術者 電力科目（2025年8月31日）",
+        "number": "15(a)",
+        "page": 19,
+        "commonPage": 18,
+        "commonLabel": "共通流況曲線",
+        "paper": "https://www.shiken.or.jp/chief/upload/20250831_ch_third_q02.pdf",
+        "answers": "https://www.shiken.or.jp/chief/upload/20250831_ch_third_a01.pdf",
+        "source": "https://www.shiken.or.jp/chief/third/qa/"
+      },
+      {
+        "id": "D3R7UP15b",
+        "kind": "official-past",
+        "subject": "電力",
+        "prompt": "運転8時間に必要な調整池容量",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "answer": 4,
+        "steps": [
+          "公式PDFの共通流況曲線で200日目の流量は14m³/s。設問は小問(a)で求めた最大使用流量32m³/sで8時間発電する条件。",
+          "発電中も河川から14m³/s流入するため、調整池から補うのは差の18m³/s。",
+          "18×8×3600=518,400m³。必要容量を満たす最小の選択肢は約520,000m³（5）。"
+        ],
+        "labels": [
+          "流入14、使用32",
+          "不足分18m³/s",
+          "約520,000m³"
+        ],
+        "diagram": "pond-deficit",
+        "exam": "令和7年度上期 第三種電気主任技術者 電力科目（2025年8月31日）",
+        "number": "15(b)",
+        "page": 19,
+        "commonPage": 18,
+        "commonLabel": "共通流況曲線",
+        "paper": "https://www.shiken.or.jp/chief/upload/20250831_ch_third_q02.pdf",
+        "answers": "https://www.shiken.or.jp/chief/upload/20250831_ch_third_a01.pdf",
+        "source": "https://www.shiken.or.jp/chief/third/qa/"
+      },
+      {
+        "id": "D3R7UP16a",
+        "kind": "official-past",
+        "subject": "電力",
+        "prompt": "三相短絡の等価インピーダンス",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "answer": 2,
+        "steps": [
+          "二次側に換算した変圧器インピーダンスは一次側の(22/66)²=1/9倍。Zt=0.00556+j0.7778Ω。",
+          "500m=0.5kmなので線路は Zl=0.1+j0.225Ω。合成は0.10556+j1.0028Ω、絶対値約1.008Ω。",
+          "相電圧22/√3 kVを|Z|で割り、約12.60kA。選択肢3。"
+        ],
+        "labels": [
+          "一次側を二次側へ換算",
+          "直列のZを加算",
+          "I＝12.6kA"
+        ],
+        "diagram": "fault-z",
+        "exam": "令和7年度上期 第三種電気主任技術者 電力科目（2025年8月31日）",
+        "number": "16(a)",
+        "page": 20,
+        "paper": "https://www.shiken.or.jp/chief/upload/20250831_ch_third_q02.pdf",
+        "answers": "https://www.shiken.or.jp/chief/upload/20250831_ch_third_a01.pdf",
+        "source": "https://www.shiken.or.jp/chief/third/qa/"
+      },
+      {
+        "id": "D3R7UP16b",
+        "kind": "official-past",
+        "subject": "電力",
+        "prompt": "三相短絡中の母線電圧",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "answer": 2,
+        "steps": [
+          "故障点は短絡により相間電圧がほぼ0とみなせる。母線から故障点までの線路に電圧降下が生じる。",
+          "線路インピーダンス|Zl|=√(0.1²+0.225²)≒0.2462Ω。小問(a)で求めた短絡電流12.6kAを使用。",
+          "母線の相電圧 I|Zl|、線間電圧 √3×12.6×0.2462≒5.37kV。選択肢3。"
+        ],
+        "labels": [
+          "故障点の電圧を0とみる",
+          "線路の電圧降下",
+          "線間電圧 約5.37kV"
+        ],
+        "diagram": "fault-v",
+        "exam": "令和7年度上期 第三種電気主任技術者 電力科目（2025年8月31日）",
+        "number": "16(b)",
+        "page": 20,
+        "paper": "https://www.shiken.or.jp/chief/upload/20250831_ch_third_q02.pdf",
+        "answers": "https://www.shiken.or.jp/chief/upload/20250831_ch_third_a01.pdf",
+        "source": "https://www.shiken.or.jp/chief/third/qa/"
+      },
+      {
+        "id": "D3R7UP17a",
+        "kind": "official-past",
+        "subject": "電力",
+        "prompt": "二つの負荷の無効電力の合計",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "answer": 3,
+        "steps": [
+          "負荷の力率cosφから tanφ=√(1−cos²φ)/cosφ。遅れ負荷の無効電力は Q=P tanφ。",
+          "500kW・0.9の負荷は約242kvar、200kW・0.8は150kvar。どちらも遅れなので足し合わせる。",
+          "合計約392kvar。選択肢4。"
+        ],
+        "labels": [
+          "無効電力 Q＝P tanφ",
+          "242＋150 kvar",
+          "合計392 kvar"
+        ],
+        "diagram": "var-add",
+        "exam": "令和7年度上期 第三種電気主任技術者 電力科目（2025年8月31日）",
+        "number": "17(a)",
+        "page": 21,
+        "paper": "https://www.shiken.or.jp/chief/upload/20250831_ch_third_q02.pdf",
+        "answers": "https://www.shiken.or.jp/chief/upload/20250831_ch_third_a01.pdf",
+        "source": "https://www.shiken.or.jp/chief/third/qa/"
+      },
+      {
+        "id": "D3R7UP17b",
+        "kind": "official-past",
+        "subject": "電力",
+        "prompt": "変圧器の容量内に収める無効電力",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "answer": 3,
+        "steps": [
+          "有効電力は500＋200＝700kW。不足する容量を検討するには皮相電力S²=P²+Q²を使う。",
+          "容量750kVAの範囲に収まる最大無効電力は √(750²−700²)≒269.3kvar。",
+          "設問上の必要コンデンサ容量は392−269.3≒122.7kvar。選択肢4の123kvar。"
+        ],
+        "labels": [
+          "有効電力700kW",
+          "容量内のQは269kvar",
+          "差 約123kvar"
+        ],
+        "diagram": "var-cap",
+        "exam": "令和7年度上期 第三種電気主任技術者 電力科目（2025年8月31日）",
+        "number": "17(b)",
+        "page": 21,
+        "paper": "https://www.shiken.or.jp/chief/upload/20250831_ch_third_q02.pdf",
+        "answers": "https://www.shiken.or.jp/chief/upload/20250831_ch_third_a01.pdf",
+        "source": "https://www.shiken.or.jp/chief/third/qa/"
       }
-    ]
+    ],
+    "officialPapers": {
+      "https://www.shiken.or.jp/chief/upload/20250831_ch_third_q01.pdf": {
+        "label": "理論",
+        "note": "小問を個別出題。問17・18は両方練習できます。本番ではどちらか一方を選択。"
+      },
+      "https://www.shiken.or.jp/chief/upload/20250831_ch_third_q02.pdf": {
+        "label": "電力",
+        "note": "全17大問・20解答（問15〜17の(a)(b)を個別に出題）。"
+      }
+    }
   },
   {
     "slug": "kyusui",
