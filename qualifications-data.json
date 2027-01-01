@@ -897,6 +897,614 @@
         "paper": "https://www.shiken.or.jp/construction/upload/20251005_co_first_q01.pdf",
         "answers": "https://www.shiken.or.jp/construction/upload/20251005_co_first_a01.pdf",
         "source": "https://www.shiken.or.jp/construction/first/qa/"
+      },
+      {
+        "id": "D1R7L21",
+        "kind": "official-past",
+        "subject": "受電・配電",
+        "prompt": "受電容量と主保護装置",
+        "options": [
+          "イ",
+          "ロ",
+          "ハ",
+          "ニ"
+        ],
+        "answer": 1,
+        "steps": [
+          "受電設備では、事故時に電路を切り離す主保護装置が必要になる。",
+          "この試験ではPF・S形の受電設備容量は300kVA以下。CB形とは適用条件が異なる。",
+          "400kVAにPF・S形を用いる記述が不適切。ロ。"
+        ],
+        "labels": [
+          "2種類の主保護",
+          "PF・Sは300kVA以下",
+          "400kVAは範囲外"
+        ],
+        "diagram": "switch-cb",
+        "exam": "令和7年度下期 第一種電気工事士 学科試験（2025年10月5日）",
+        "number": 21,
+        "page": 7,
+        "paper": "https://www.shiken.or.jp/construction/upload/20251005_co_first_q01.pdf",
+        "answers": "https://www.shiken.or.jp/construction/upload/20251005_co_first_a01.pdf",
+        "source": "https://www.shiken.or.jp/construction/first/qa/"
+      },
+      {
+        "id": "D1R7L22",
+        "kind": "official-past",
+        "subject": "電気機器",
+        "prompt": "直列リアクトルの役割",
+        "options": [
+          "イ",
+          "ロ",
+          "ハ",
+          "ニ"
+        ],
+        "answer": 1,
+        "steps": [
+          "写真は直列リアクトル。電流が流れるコイルには交流を妨げる性質がある。",
+          "リアクタンスX=2πfLは周波数fが大きいほど増える。高調波に対する抵抗作用が大きい。",
+          "進相コンデンサと組み合わせることで高調波電流を抑える。ロ。"
+        ],
+        "labels": [
+          "コイルの性質",
+          "高周波ほどXが大きい",
+          "高調波を抑制"
+        ],
+        "diagram": "harmonic",
+        "exam": "令和7年度下期 第一種電気工事士 学科試験（2025年10月5日）",
+        "number": 22,
+        "page": 8,
+        "paper": "https://www.shiken.or.jp/construction/upload/20251005_co_first_q01.pdf",
+        "answers": "https://www.shiken.or.jp/construction/upload/20251005_co_first_a01.pdf",
+        "source": "https://www.shiken.or.jp/construction/first/qa/"
+      },
+      {
+        "id": "D1R7L23",
+        "kind": "official-past",
+        "subject": "受電・配電",
+        "prompt": "SOG付きPASの保護協調",
+        "options": [
+          "イ",
+          "ロ",
+          "ハ",
+          "ニ"
+        ],
+        "answer": 3,
+        "steps": [
+          "需要家側の地絡事故を検出し、配電線への事故の波及を防ぐ装置。",
+          "大きな短絡電流は負荷開閉器だけでは遮断できない。系統側の遮断器と協調する。",
+          "短絡時にも配電線を止めず自動遮断できる、という記述が誤り。ニ。"
+        ],
+        "labels": [
+          "地絡事故の検出",
+          "短絡は系統側と協調",
+          "短絡遮断能力と区別"
+        ],
+        "diagram": "sog",
+        "exam": "令和7年度下期 第一種電気工事士 学科試験（2025年10月5日）",
+        "number": 23,
+        "page": 8,
+        "paper": "https://www.shiken.or.jp/construction/upload/20251005_co_first_q01.pdf",
+        "answers": "https://www.shiken.or.jp/construction/upload/20251005_co_first_a01.pdf",
+        "source": "https://www.shiken.or.jp/construction/first/qa/"
+      },
+      {
+        "id": "D1R7L24",
+        "kind": "official-past",
+        "subject": "電気機器",
+        "prompt": "金属製可とう電線管の種類",
+        "options": [
+          "イ",
+          "ロ",
+          "ハ",
+          "ニ"
+        ],
+        "answer": 0,
+        "steps": [
+          "曲げられる金属製電線管は内部の電線を保護する。",
+          "1種は帯状の金属を巻いた構造。2種のほうが耐水性に優れる。",
+          "1種のほうが耐水性が高いという記述は逆。イ。"
+        ],
+        "labels": [
+          "曲げられる保護管",
+          "構造を比較",
+          "耐水性は2種"
+        ],
+        "diagram": "conduit",
+        "exam": "令和7年度下期 第一種電気工事士 学科試験（2025年10月5日）",
+        "number": 24,
+        "page": 8,
+        "paper": "https://www.shiken.or.jp/construction/upload/20251005_co_first_q01.pdf",
+        "answers": "https://www.shiken.or.jp/construction/upload/20251005_co_first_a01.pdf",
+        "source": "https://www.shiken.or.jp/construction/first/qa/"
+      },
+      {
+        "id": "D1R7L25",
+        "kind": "official-past",
+        "subject": "電気機器",
+        "prompt": "固定金具と導体接続材",
+        "options": [
+          "イ",
+          "ロ",
+          "ハ",
+          "ニ"
+        ],
+        "answer": 0,
+        "steps": [
+          "金属の筒形部品でも、建物に材料を留めるためのものと、電線同士をつなぐものがある。",
+          "写真のロ・ハ・ニは導体同士を電気的につなぐ材料。イはアンカーで固定用。",
+          "電気的な接続に使わない固定金具を選ぶのでイ。"
+        ],
+        "labels": [
+          "建物への固定",
+          "導体同士の接続",
+          "用途で区別"
+        ],
+        "diagram": "connector",
+        "exam": "令和7年度下期 第一種電気工事士 学科試験（2025年10月5日）",
+        "number": 25,
+        "page": 8,
+        "paper": "https://www.shiken.or.jp/construction/upload/20251005_co_first_q01.pdf",
+        "answers": "https://www.shiken.or.jp/construction/upload/20251005_co_first_a01.pdf",
+        "source": "https://www.shiken.or.jp/construction/first/qa/"
+      },
+      {
+        "id": "D1R7L26",
+        "kind": "official-past",
+        "subject": "電気機器",
+        "prompt": "張線器の用途",
+        "options": [
+          "イ",
+          "ロ",
+          "ハ",
+          "ニ"
+        ],
+        "answer": 3,
+        "steps": [
+          "写真の工具は線をつかむ部分と張力を加える機構がある。",
+          "たるみを取るために線に張力を与える用途であり、ボルトのトルクを測るレンチとは異なる。",
+          "工具名は張線器。ニ。"
+        ],
+        "labels": [
+          "線をつかむ",
+          "張力を加える",
+          "張線器"
+        ],
+        "diagram": "tension",
+        "exam": "令和7年度下期 第一種電気工事士 学科試験（2025年10月5日）",
+        "number": 26,
+        "page": 8,
+        "paper": "https://www.shiken.or.jp/construction/upload/20251005_co_first_q01.pdf",
+        "answers": "https://www.shiken.or.jp/construction/upload/20251005_co_first_a01.pdf",
+        "source": "https://www.shiken.or.jp/construction/first/qa/"
+      },
+      {
+        "id": "D1R7L27",
+        "kind": "official-past",
+        "subject": "受電・配電",
+        "prompt": "バスダクトの支持間隔",
+        "options": [
+          "イ",
+          "ロ",
+          "ハ",
+          "ニ"
+        ],
+        "answer": 1,
+        "steps": [
+          "バスダクトは電力を送る母線を金属ケースに収めたもの。",
+          "水平に造営材へ固定する場合の支持点間隔は3m以下（試験条件）。",
+          "5m間隔という記述は基準外。ロ。"
+        ],
+        "labels": [
+          "金属箱内に母線",
+          "水平支持点の間隔",
+          "5mは基準外"
+        ],
+        "diagram": "rack",
+        "exam": "令和7年度下期 第一種電気工事士 学科試験（2025年10月5日）",
+        "number": 27,
+        "page": 9,
+        "paper": "https://www.shiken.or.jp/construction/upload/20251005_co_first_q01.pdf",
+        "answers": "https://www.shiken.or.jp/construction/upload/20251005_co_first_a01.pdf",
+        "source": "https://www.shiken.or.jp/construction/first/qa/",
+        "noteSource": "https://www.meti.go.jp/policy/safety_security/industrial_safety/law/files/dengikaishaku.pdf"
+      },
+      {
+        "id": "D1R7L28",
+        "kind": "official-past",
+        "subject": "受電・配電",
+        "prompt": "金属管と接地区分",
+        "options": [
+          "イ",
+          "ロ",
+          "ハ",
+          "ニ"
+        ],
+        "answer": 3,
+        "steps": [
+          "金属管は低圧電線を保護する。管内で電線を接続することは認められない。",
+          "通常300Vを超える金属管はC種接地だが、規定の接触防護措置がある場合はD種とできる。",
+          "問題の400V・接触防護の条件に合うニ。"
+        ],
+        "labels": [
+          "金属管の保護",
+          "通常はC種",
+          "接触防護の例外"
+        ],
+        "diagram": "conduit-ground",
+        "exam": "令和7年度下期 第一種電気工事士 学科試験（2025年10月5日）",
+        "number": 28,
+        "page": 9,
+        "paper": "https://www.shiken.or.jp/construction/upload/20251005_co_first_q01.pdf",
+        "answers": "https://www.shiken.or.jp/construction/upload/20251005_co_first_a01.pdf",
+        "source": "https://www.shiken.or.jp/construction/first/qa/",
+        "noteSource": "https://www.meti.go.jp/policy/safety_security/industrial_safety/law/files/dengikaishaku.pdf"
+      },
+      {
+        "id": "D1R7L29",
+        "kind": "official-past",
+        "subject": "受電・配電",
+        "prompt": "地中電線路の電線",
+        "options": [
+          "イ",
+          "ロ",
+          "ハ",
+          "ニ"
+        ],
+        "answer": 1,
+        "steps": [
+          "地中では土の圧力や水分から電線を保護する必要がある。",
+          "地中電線路には絶縁体に加えて保護外装を備えたケーブルを使用する。",
+          "単なる絶縁電線を使う選択肢は不適切。ロ。"
+        ],
+        "labels": [
+          "土と水から守る",
+          "絶縁＋保護外装",
+          "ケーブルが必要"
+        ],
+        "diagram": "underground",
+        "exam": "令和7年度下期 第一種電気工事士 学科試験（2025年10月5日）",
+        "number": 29,
+        "page": 9,
+        "paper": "https://www.shiken.or.jp/construction/upload/20251005_co_first_q01.pdf",
+        "answers": "https://www.shiken.or.jp/construction/upload/20251005_co_first_a01.pdf",
+        "source": "https://www.shiken.or.jp/construction/first/qa/",
+        "noteSource": "https://www.meti.go.jp/policy/safety_security/industrial_safety/law/files/dengikaishaku.pdf"
+      },
+      {
+        "id": "D1R7L30",
+        "kind": "official-past",
+        "subject": "受電・配電",
+        "prompt": "UGSの遮断能力と耐電流",
+        "options": [
+          "イ",
+          "ロ",
+          "ハ",
+          "ニ"
+        ],
+        "answer": 2,
+        "steps": [
+          "問題の共通図（PDF10ページ）にあるUGSは地絡保護機能付き負荷開閉器。",
+          "短時間だけ電流に耐える能力と、大電流を遮断する能力は別の性能。",
+          "短絡電流を遮断する能力が必須という記述が不適切。ハ。"
+        ],
+        "labels": [
+          "地絡保護装置",
+          "耐える性能",
+          "遮断する性能と別"
+        ],
+        "diagram": "ugs",
+        "exam": "令和7年度下期 第一種電気工事士 学科試験（2025年10月5日）",
+        "number": 30,
+        "page": 11,
+        "paper": "https://www.shiken.or.jp/construction/upload/20251005_co_first_q01.pdf",
+        "answers": "https://www.shiken.or.jp/construction/upload/20251005_co_first_a01.pdf",
+        "source": "https://www.shiken.or.jp/construction/first/qa/"
+      },
+      {
+        "id": "D1R7L31",
+        "kind": "official-past",
+        "subject": "受電・配電",
+        "prompt": "地中引込線の識別表示",
+        "options": [
+          "イ",
+          "ロ",
+          "ハ",
+          "ニ"
+        ],
+        "answer": 1,
+        "steps": [
+          "共通図（PDF10ページ）の地中引込線は地表から見えないため、掘削事故防止の表示が重要。",
+          "高圧の地中電線路は、試験条件では15mを超えると表示を省略できない。",
+          "20mなのに電圧表示を省略する記述が不適切。ロ。"
+        ],
+        "labels": [
+          "地中で見えない",
+          "15mを超える",
+          "20mは表示が必要"
+        ],
+        "diagram": "buried-sign",
+        "exam": "令和7年度下期 第一種電気工事士 学科試験（2025年10月5日）",
+        "number": 31,
+        "page": 11,
+        "paper": "https://www.shiken.or.jp/construction/upload/20251005_co_first_q01.pdf",
+        "answers": "https://www.shiken.or.jp/construction/upload/20251005_co_first_a01.pdf",
+        "source": "https://www.shiken.or.jp/construction/first/qa/",
+        "noteSource": "https://www.meti.go.jp/policy/safety_security/industrial_safety/law/files/dengikaishaku.pdf"
+      },
+      {
+        "id": "D1R7L32",
+        "kind": "official-past",
+        "subject": "受電・配電",
+        "prompt": "受電室への浸水対策",
+        "options": [
+          "イ",
+          "ロ",
+          "ハ",
+          "ニ"
+        ],
+        "answer": 1,
+        "steps": [
+          "共通図（PDF10ページ）では地中ケーブルが建物内の受電室へ通じる。水が通り道に侵入する可能性がある。",
+          "水を外へ逃がす排水と、水が入らないようにする防水とは役割が違う。",
+          "水抜きだけを理由に防水を省略した記述が不適切。ロ。"
+        ],
+        "labels": [
+          "水の侵入経路",
+          "排水と防水の違い",
+          "両方の役割が必要"
+        ],
+        "diagram": "waterproof",
+        "exam": "令和7年度下期 第一種電気工事士 学科試験（2025年10月5日）",
+        "number": 32,
+        "page": 11,
+        "paper": "https://www.shiken.or.jp/construction/upload/20251005_co_first_q01.pdf",
+        "answers": "https://www.shiken.or.jp/construction/upload/20251005_co_first_a01.pdf",
+        "source": "https://www.shiken.or.jp/construction/first/qa/"
+      },
+      {
+        "id": "D1R7L33",
+        "kind": "official-past",
+        "subject": "受電・配電",
+        "prompt": "ケーブルラックと接地",
+        "options": [
+          "イ",
+          "ロ",
+          "ハ",
+          "ニ"
+        ],
+        "answer": 3,
+        "steps": [
+          "共通図（PDF10ページ）の金属ラックはケーブルの重量を支える。絶縁破損などで電位が上がることがある。",
+          "接地の省略には長さなどの限定条件がある。乾燥しているだけで自由に省略できない。",
+          "15m・乾燥した場所という条件だけで省略するニが不適切。"
+        ],
+        "labels": [
+          "ラックは金属",
+          "接地で電位上昇を防ぐ",
+          "15mだけでは省略不可"
+        ],
+        "diagram": "rack-ground",
+        "exam": "令和7年度下期 第一種電気工事士 学科試験（2025年10月5日）",
+        "number": 33,
+        "page": 11,
+        "paper": "https://www.shiken.or.jp/construction/upload/20251005_co_first_q01.pdf",
+        "answers": "https://www.shiken.or.jp/construction/upload/20251005_co_first_a01.pdf",
+        "source": "https://www.shiken.or.jp/construction/first/qa/"
+      },
+      {
+        "id": "D1R7L34",
+        "kind": "official-past",
+        "subject": "受電・配電",
+        "prompt": "絶縁耐力試験の交流・直流",
+        "options": [
+          "イ",
+          "ロ",
+          "ハ",
+          "ニ"
+        ],
+        "answer": 2,
+        "steps": [
+          "共通図（PDF10ページ）の絶縁耐力試験は絶縁が規定の電圧に耐えるかを確認するもの。",
+          "交流と直流では試験電圧の基準が異なる。この問題のケーブルでは直流は交流の2倍相当で判定する。",
+          "直流が交流の1.5倍とするハは誤り。試験の数値条件を区別しよう。"
+        ],
+        "labels": [
+          "絶縁層の耐力",
+          "交流と直流は別",
+          "1.5倍ではない"
+        ],
+        "diagram": "insulation",
+        "exam": "令和7年度下期 第一種電気工事士 学科試験（2025年10月5日）",
+        "number": 34,
+        "page": 11,
+        "paper": "https://www.shiken.or.jp/construction/upload/20251005_co_first_q01.pdf",
+        "answers": "https://www.shiken.or.jp/construction/upload/20251005_co_first_a01.pdf",
+        "source": "https://www.shiken.or.jp/construction/first/qa/",
+        "noteSource": "https://www.meti.go.jp/policy/safety_security/industrial_safety/law/files/dengikaishaku.pdf"
+      },
+      {
+        "id": "D1R7L35",
+        "kind": "official-past",
+        "subject": "受電・配電",
+        "prompt": "接地工事の区分",
+        "options": [
+          "イ",
+          "ロ",
+          "ハ",
+          "ニ"
+        ],
+        "answer": 2,
+        "steps": [
+          "機器の役割と電圧に応じて接地の種類が異なる。",
+          "高圧機器の鉄心はA種、400V電動機は原則C種、変圧器低圧側中性点はB種。",
+          "高圧計器用変成器の二次側電路はD種。ハ。"
+        ],
+        "labels": [
+          "高圧機器 A種",
+          "低圧中性点 B種",
+          "計器二次側 D種"
+        ],
+        "diagram": "earth-kind",
+        "exam": "令和7年度下期 第一種電気工事士 学科試験（2025年10月5日）",
+        "number": 35,
+        "page": 12,
+        "paper": "https://www.shiken.or.jp/construction/upload/20251005_co_first_q01.pdf",
+        "answers": "https://www.shiken.or.jp/construction/upload/20251005_co_first_a01.pdf",
+        "source": "https://www.shiken.or.jp/construction/first/qa/",
+        "noteSource": "https://www.meti.go.jp/policy/safety_security/industrial_safety/law/files/dengikaishaku.pdf"
+      },
+      {
+        "id": "D1R7L36",
+        "kind": "official-past",
+        "subject": "基礎理論",
+        "prompt": "期間平均力率の測定",
+        "options": [
+          "イ",
+          "ロ",
+          "ハ",
+          "ニ"
+        ],
+        "answer": 1,
+        "steps": [
+          "電力計が示すのは瞬間の電力。月間などの力率には期間の電力量が必要。",
+          "有効電力量Whと無効電力量varhを直角三角形の2辺とし、Wh÷√(Wh²+varh²)で求める。",
+          "電力量計と無効電力量計の組合せを選ぶ。ロ。"
+        ],
+        "labels": [
+          "期間の有効電力量",
+          "期間の無効電力量",
+          "有効分÷皮相分"
+        ],
+        "diagram": "energy-vector",
+        "exam": "令和7年度下期 第一種電気工事士 学科試験（2025年10月5日）",
+        "number": 36,
+        "page": 12,
+        "paper": "https://www.shiken.or.jp/construction/upload/20251005_co_first_q01.pdf",
+        "answers": "https://www.shiken.or.jp/construction/upload/20251005_co_first_a01.pdf",
+        "source": "https://www.shiken.or.jp/construction/first/qa/"
+      },
+      {
+        "id": "D1R7L37",
+        "kind": "official-past",
+        "subject": "受電・配電",
+        "prompt": "漏えい電流による絶縁性能判定",
+        "options": [
+          "イ",
+          "ロ",
+          "ハ",
+          "ニ"
+        ],
+        "answer": 2,
+        "steps": [
+          "絶縁が劣化すると、意図しない経路から大地へ電流が流れることがある。",
+          "この試験は停電困難時、使用電圧を加えたまま絶縁性能を判定する規定を問う。",
+          "100V電路での漏えい電流上限は1mA。ハ。"
+        ],
+        "labels": [
+          "正常な絶縁",
+          "漏えいの経路",
+          "基準は1mA以下"
+        ],
+        "diagram": "leakage",
+        "exam": "令和7年度下期 第一種電気工事士 学科試験（2025年10月5日）",
+        "number": 37,
+        "page": 12,
+        "paper": "https://www.shiken.or.jp/construction/upload/20251005_co_first_q01.pdf",
+        "answers": "https://www.shiken.or.jp/construction/upload/20251005_co_first_a01.pdf",
+        "source": "https://www.shiken.or.jp/construction/first/qa/",
+        "noteSource": "https://www.meti.go.jp/policy/safety_security/industrial_safety/law/files/dengikaishaku.pdf"
+      },
+      {
+        "id": "D1R7L38",
+        "kind": "official-past",
+        "subject": "受電・配電",
+        "prompt": "特種電気工事資格者",
+        "options": [
+          "イ",
+          "ロ",
+          "ハ",
+          "ニ"
+        ],
+        "answer": 0,
+        "steps": [
+          "電気工事士法では一般の電気工事と特種電気工事で必要な資格を分けている。",
+          "問題のネオン工事と非常用予備発電装置工事は特種電気工事に該当する。",
+          "従事できる資格は特種電気工事資格者。イ。"
+        ],
+        "labels": [
+          "工事の区分",
+          "特種電気工事",
+          "資格者が対象"
+        ],
+        "diagram": "qualification-flow",
+        "exam": "令和7年度下期 第一種電気工事士 学科試験（2025年10月5日）",
+        "number": 38,
+        "page": 12,
+        "paper": "https://www.shiken.or.jp/construction/upload/20251005_co_first_q01.pdf",
+        "answers": "https://www.shiken.or.jp/construction/upload/20251005_co_first_a01.pdf",
+        "source": "https://www.shiken.or.jp/construction/first/qa/"
+      },
+      {
+        "id": "D1R7L39",
+        "kind": "official-past",
+        "subject": "電気機器",
+        "prompt": "特定電気用品の区分",
+        "options": [
+          "イ",
+          "ロ",
+          "ハ",
+          "ニ"
+        ],
+        "answer": 0,
+        "steps": [
+          "電気用品安全法は危険性などから特定電気用品とそれ以外を区分する。",
+          "電圧・電流・機器の種類など、問題に示された定格条件によって対象を判断する。",
+          "この試験の選択肢では定格電流60Aの配線用遮断器が特定電気用品。イ。"
+        ],
+        "labels": [
+          "電気用品の分類",
+          "定格条件を見る",
+          "60Aの遮断器"
+        ],
+        "diagram": "pse",
+        "exam": "令和7年度下期 第一種電気工事士 学科試験（2025年10月5日）",
+        "number": 39,
+        "page": 12,
+        "paper": "https://www.shiken.or.jp/construction/upload/20251005_co_first_q01.pdf",
+        "answers": "https://www.shiken.or.jp/construction/upload/20251005_co_first_a01.pdf",
+        "source": "https://www.shiken.or.jp/construction/first/qa/"
+      },
+      {
+        "id": "D1R7L40",
+        "kind": "official-past",
+        "subject": "受電・配電",
+        "prompt": "変圧器の高低圧混触保護",
+        "options": [
+          "イ",
+          "ロ",
+          "ハ",
+          "ニ"
+        ],
+        "answer": 0,
+        "steps": [
+          "高圧側と低圧側は変圧器の絶縁によって分けられている。",
+          "絶縁が壊れて高圧が低圧側へ侵入すると、電位上昇により感電や火災の危険が高まる。",
+          "適切な箇所の接地で低圧側の電位上昇を抑えることが省令の趣旨。イ。"
+        ],
+        "labels": [
+          "高圧と低圧の分離",
+          "混触で電位上昇",
+          "接地して保護"
+        ],
+        "diagram": "transform-earth",
+        "exam": "令和7年度下期 第一種電気工事士 学科試験（2025年10月5日）",
+        "number": 40,
+        "page": 12,
+        "paper": "https://www.shiken.or.jp/construction/upload/20251005_co_first_q01.pdf",
+        "answers": "https://www.shiken.or.jp/construction/upload/20251005_co_first_a01.pdf",
+        "source": "https://www.shiken.or.jp/construction/first/qa/",
+        "noteSource": "https://www.meti.go.jp/policy/safety_security/industrial_safety/law/files/dengikaishaku.pdf"
       }
     ]
   },
