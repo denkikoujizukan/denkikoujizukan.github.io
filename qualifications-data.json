@@ -1505,6 +1505,316 @@
         "answers": "https://www.shiken.or.jp/construction/upload/20251005_co_first_a01.pdf",
         "source": "https://www.shiken.or.jp/construction/first/qa/",
         "noteSource": "https://www.meti.go.jp/policy/safety_security/industrial_safety/law/files/dengikaishaku.pdf"
+      },
+      {
+        "id": "D1R7L41",
+        "kind": "official-past",
+        "subject": "受電・配電",
+        "prompt": "地絡継電装置の試験器",
+        "options": [
+          "イ",
+          "ロ",
+          "ハ",
+          "ニ"
+        ],
+        "answer": 1,
+        "steps": [
+          "受電設備の地絡方向継電器は、漏れ電流だけでなく、零相電圧と零相電流の位相の関係から事故の方向を判定する。",
+          "動作特性の確認には、電圧・電流に加えて位相差も扱える専用試験器が必要。単に高電圧を発生する試験器とは目的が違う。",
+          "公式PDFでV・A・φの三つの表示がある装置に注目する。地絡方向継電器試験器のロが正解。"
+        ],
+        "labels": [
+          "事故の方向を判定",
+          "V・A・φの関係",
+          "地絡方向継電器試験器"
+        ],
+        "diagram": "dgr-test",
+        "exam": "令和7年度下期 第一種電気工事士 学科試験（2025年10月5日）",
+        "number": 41,
+        "page": 14,
+        "commonPage": 13,
+        "paper": "https://www.shiken.or.jp/construction/upload/20251005_co_first_q01.pdf",
+        "answers": "https://www.shiken.or.jp/construction/upload/20251005_co_first_a01.pdf",
+        "source": "https://www.shiken.or.jp/construction/first/qa/"
+      },
+      {
+        "id": "D1R7L42",
+        "kind": "official-past",
+        "subject": "電気機器",
+        "prompt": "高圧ケーブル端末の工具",
+        "options": [
+          "イ",
+          "ロ",
+          "ハ",
+          "ニ"
+        ],
+        "answer": 1,
+        "steps": [
+          "共通図の②は高圧ケーブルが機器に接続される端末の部分。ケーブル用の工具と低圧配線用の工具を区別する。",
+          "選択肢の黄色い握りの工具はリングスリーブ用圧着工具。屋内低圧配線の電線接続に使う工具で、高圧ケーブルの端末処理用ではない。",
+          "用途が違う工具はロ。工具の見た目だけでなく、どの電線・接続材料に対応するかを覚える。"
+        ],
+        "labels": [
+          "高圧ケーブル端末",
+          "リングスリーブ用",
+          "低圧配線用の工具"
+        ],
+        "diagram": "cable-tool",
+        "exam": "令和7年度下期 第一種電気工事士 学科試験（2025年10月5日）",
+        "number": 42,
+        "page": 14,
+        "commonPage": 13,
+        "paper": "https://www.shiken.or.jp/construction/upload/20251005_co_first_q01.pdf",
+        "answers": "https://www.shiken.or.jp/construction/upload/20251005_co_first_a01.pdf",
+        "source": "https://www.shiken.or.jp/construction/first/qa/"
+      },
+      {
+        "id": "D1R7L43",
+        "kind": "official-past",
+        "subject": "受電・配電",
+        "prompt": "遮断器と断路器の能力の違い",
+        "options": [
+          "イ",
+          "ロ",
+          "ハ",
+          "ニ"
+        ],
+        "answer": 0,
+        "steps": [
+          "配線図のaは高圧交流負荷開閉器、bは断路器、cは遮断器。三者は電流を遮断できる能力が異なる。",
+          "断路器は回路の切離しに使う機器で、負荷電流を遮断する能力を持たない点が判断の要所。",
+          "試験で不適切とされるのは、負荷電流が残る状態で断路器を先に扱う選択肢イ。実設備の操作は設備固有の手順と有資格者による安全確認が前提。"
+        ],
+        "labels": [
+          "3種類の機器",
+          "断路器は隔離用",
+          "負荷電流を遮断しない"
+        ],
+        "diagram": "switch-role",
+        "exam": "令和7年度下期 第一種電気工事士 学科試験（2025年10月5日）",
+        "number": 43,
+        "page": 14,
+        "commonPage": 13,
+        "paper": "https://www.shiken.or.jp/construction/upload/20251005_co_first_q01.pdf",
+        "answers": "https://www.shiken.or.jp/construction/upload/20251005_co_first_a01.pdf",
+        "source": "https://www.shiken.or.jp/construction/first/qa/"
+      },
+      {
+        "id": "D1R7L44",
+        "kind": "official-past",
+        "subject": "受電・配電",
+        "prompt": "計器用変圧器の一次側保護",
+        "options": [
+          "イ",
+          "ロ",
+          "ハ",
+          "ニ"
+        ],
+        "answer": 3,
+        "steps": [
+          "計器用変圧器は高い電圧を計測用の低い電圧に変換する。共通図の④はその一次側にあるヒューズ。",
+          "変圧器内部で短絡すると大電流が流れ、事故が受電主回路へ影響するおそれがある。",
+          "ヒューズの役割は事故電流を遮断して波及を抑えること。選択肢ニ。"
+        ],
+        "labels": [
+          "計器用変圧器",
+          "内部短絡で大電流",
+          "主回路への波及防止"
+        ],
+        "diagram": "vt-fuse",
+        "exam": "令和7年度下期 第一種電気工事士 学科試験（2025年10月5日）",
+        "number": 44,
+        "page": 14,
+        "commonPage": 13,
+        "paper": "https://www.shiken.or.jp/construction/upload/20251005_co_first_q01.pdf",
+        "answers": "https://www.shiken.or.jp/construction/upload/20251005_co_first_a01.pdf",
+        "source": "https://www.shiken.or.jp/construction/first/qa/"
+      },
+      {
+        "id": "D1R7L45",
+        "kind": "official-past",
+        "subject": "電気機器",
+        "prompt": "計測回路の試験用端子",
+        "options": [
+          "イ",
+          "ロ",
+          "ハ",
+          "ニ"
+        ],
+        "answer": 3,
+        "steps": [
+          "共通図の⑤は計器用変圧器から電圧計Vにつながる計測回路上の端子。",
+          "電圧回路と電流回路は別々に扱う。電圧計へつながる経路から電圧用であることが分かる。",
+          "切換スイッチVSとは別の、試験用端子（電圧端子）なのでニ。"
+        ],
+        "labels": [
+          "電圧計へ向かう経路",
+          "電圧回路の端子",
+          "試験用電圧端子"
+        ],
+        "diagram": "test-terminal",
+        "exam": "令和7年度下期 第一種電気工事士 学科試験（2025年10月5日）",
+        "number": 45,
+        "page": 15,
+        "commonPage": 13,
+        "paper": "https://www.shiken.or.jp/construction/upload/20251005_co_first_q01.pdf",
+        "answers": "https://www.shiken.or.jp/construction/upload/20251005_co_first_a01.pdf",
+        "source": "https://www.shiken.or.jp/construction/first/qa/"
+      },
+      {
+        "id": "D1R7L46",
+        "kind": "official-past",
+        "subject": "受電・配電",
+        "prompt": "受電設備を過電圧から守る機器",
+        "options": [
+          "イ",
+          "ロ",
+          "ハ",
+          "ニ"
+        ],
+        "answer": 3,
+        "steps": [
+          "高圧受電設備には雷などの一時的な異常電圧から絶縁を守る避雷器が用いられる。",
+          "避雷器は過電圧時に電流を大地へ逃がして電圧を抑える。通常時に負荷電流を通し続けるものではない。",
+          "共通図の⑥に対応するのは断路器付き避雷器の記号。公式PDFのニ。"
+        ],
+        "labels": [
+          "雷などの過電圧",
+          "避雷器が大地へ逃がす",
+          "断路器付き避雷器"
+        ],
+        "diagram": "surge-branch",
+        "exam": "令和7年度下期 第一種電気工事士 学科試験（2025年10月5日）",
+        "number": 46,
+        "page": 15,
+        "commonPage": 13,
+        "paper": "https://www.shiken.or.jp/construction/upload/20251005_co_first_q01.pdf",
+        "answers": "https://www.shiken.or.jp/construction/upload/20251005_co_first_a01.pdf",
+        "source": "https://www.shiken.or.jp/construction/first/qa/"
+      },
+      {
+        "id": "D1R7L47",
+        "kind": "official-past",
+        "subject": "電気機器",
+        "prompt": "高圧回路の計測機器",
+        "options": [
+          "イ",
+          "ロ",
+          "ハ",
+          "ニ"
+        ],
+        "answer": 2,
+        "steps": [
+          "共通図の⑦は主回路の電流を計測用に取り出す変流器（CT）。電圧用変圧器（VT）とは異なる。",
+          "大きな主回路電流を、比率に応じた小さい二次電流に変成する。電流計や過電流継電器はこの信号を利用する。",
+          "高圧電路の電流を変成するという役割が該当するためハ。"
+        ],
+        "labels": [
+          "高圧主回路の電流",
+          "変流器 CT",
+          "小さい計測用電流"
+        ],
+        "diagram": "ct-meter",
+        "exam": "令和7年度下期 第一種電気工事士 学科試験（2025年10月5日）",
+        "number": 47,
+        "page": 15,
+        "commonPage": 13,
+        "paper": "https://www.shiken.or.jp/construction/upload/20251005_co_first_q01.pdf",
+        "answers": "https://www.shiken.or.jp/construction/upload/20251005_co_first_a01.pdf",
+        "source": "https://www.shiken.or.jp/construction/first/qa/"
+      },
+      {
+        "id": "D1R7L48",
+        "kind": "official-past",
+        "subject": "受電・配電",
+        "prompt": "受電設備のLBSの名称",
+        "options": [
+          "イ",
+          "ロ",
+          "ハ",
+          "ニ"
+        ],
+        "answer": 3,
+        "steps": [
+          "LBSは高圧交流負荷開閉器を表す略号。通常の負荷電流の開閉に使う。",
+          "図の⑧はヒューズを組み合わせた機器。事故時の大きな短絡電流に対して限流ヒューズが保護を担う。",
+          "限流ヒューズ付の高圧交流負荷開閉器に該当するのでニ。遮断器や単なる断路器とは区別する。"
+        ],
+        "labels": [
+          "LBS＝負荷開閉器",
+          "限流ヒューズが保護",
+          "2つを組み合わせた機器"
+        ],
+        "diagram": "lbs-fuse",
+        "exam": "令和7年度下期 第一種電気工事士 学科試験（2025年10月5日）",
+        "number": 48,
+        "page": 15,
+        "commonPage": 13,
+        "paper": "https://www.shiken.or.jp/construction/upload/20251005_co_first_q01.pdf",
+        "answers": "https://www.shiken.or.jp/construction/upload/20251005_co_first_a01.pdf",
+        "source": "https://www.shiken.or.jp/construction/first/qa/"
+      },
+      {
+        "id": "D1R7L49",
+        "kind": "official-past",
+        "subject": "電気機器",
+        "prompt": "CVTケーブルの断面の読み方",
+        "options": [
+          "イ",
+          "ロ",
+          "ハ",
+          "ニ"
+        ],
+        "answer": 1,
+        "steps": [
+          "CVTは架橋ポリエチレン絶縁・ビニルシースの単心ケーブルを3本より合わせた構造。",
+          "共通図の⑨は変圧器の二次側から動力制御盤へ向かう低圧側の経路。高圧ケーブルで用いる半導電層・銅シールドを示した構造とは区別する。",
+          "単心3本の独立した外被と架橋ポリエチレン絶縁を示すロが正解。"
+        ],
+        "labels": [
+          "1本ずつ絶縁・外被",
+          "単心3本をより合わせる",
+          "低圧CVTの構造"
+        ],
+        "diagram": "cvt-low",
+        "exam": "令和7年度下期 第一種電気工事士 学科試験（2025年10月5日）",
+        "number": 49,
+        "page": 15,
+        "commonPage": 13,
+        "paper": "https://www.shiken.or.jp/construction/upload/20251005_co_first_q01.pdf",
+        "answers": "https://www.shiken.or.jp/construction/upload/20251005_co_first_a01.pdf",
+        "source": "https://www.shiken.or.jp/construction/first/qa/"
+      },
+      {
+        "id": "D1R7L50",
+        "kind": "official-past",
+        "subject": "電気機器",
+        "prompt": "三相電動機の始動方式と端子",
+        "options": [
+          "イ",
+          "ロ",
+          "ハ",
+          "ニ"
+        ],
+        "answer": 3,
+        "steps": [
+          "動力制御盤にあるY–Δの記号はスターデルタ始動を示す。三相巻線のつなぎ方を始動時と運転時で変える方式。",
+          "三つの巻線それぞれに両端がある。制御盤で結線を切り換えるため、巻線の始端と終端の両方が区別される。",
+          "3巻線×2端子＝6本（設問の心線数）なのでニ。接地線はこの数え方には含めない。"
+        ],
+        "labels": [
+          "三相の3巻線",
+          "それぞれ2つの端",
+          "3 × 2 ＝ 6本"
+        ],
+        "diagram": "motor-ends",
+        "exam": "令和7年度下期 第一種電気工事士 学科試験（2025年10月5日）",
+        "number": 50,
+        "page": 15,
+        "commonPage": 13,
+        "paper": "https://www.shiken.or.jp/construction/upload/20251005_co_first_q01.pdf",
+        "answers": "https://www.shiken.or.jp/construction/upload/20251005_co_first_a01.pdf",
+        "source": "https://www.shiken.or.jp/construction/first/qa/"
       }
     ]
   },
