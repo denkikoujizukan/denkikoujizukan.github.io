@@ -5048,5 +5048,327 @@
         ]
       }
     ]
+  },
+  {
+    "slug": "denki-sekokan2",
+    "title": "2級電気工事施工管理技士",
+    "short": "電気工事施工管理2級",
+    "category": "施工管理",
+    "description": "2級電気工事施工管理技術検定の第一次対策。公式原本で問題を確認し、電気理論・設備のしくみを独自図解と採点で学ぼう。",
+    "choices": 5,
+    "source": "https://www.fcip-shiken.jp/",
+    "archive": "https://www.fcip-shiken.jp/about/",
+    "subjects": [
+      "電気理論",
+      "電気設備"
+    ],
+    "lessons": [
+      "material-electric-meters.html",
+      "material-power.html"
+    ],
+    "questions": [],
+    "officialPapers": {
+      "https://www.fcip-shiken.jp/pdf/r08_2dg_mondai.pdf": {
+        "label": "",
+        "publisher": "一般財団法人 建設業振興基金",
+        "note": "令和8年度後期・問1〜10のみ。全62問から40問解答する本試験とは異なる練習です。No.1〜4は必須、No.5〜10は4問選択。",
+        "choices": [
+          4,
+          5
+        ]
+      }
+    },
+    "officialQuestions": [
+      {
+        "id": "SK2R8L01",
+        "kind": "official-past",
+        "number": "1",
+        "exam": "令和8年度（2026年）後期・第一次検定（11月8日）",
+        "paper": "https://www.fcip-shiken.jp/pdf/r08_2dg_mondai.pdf",
+        "answers": "https://www.fcip-shiken.jp/pdf/r08_2dg_mondai.pdf#page=27",
+        "page": 2,
+        "subject": "電気理論",
+        "prompt": "コンデンサの合成容量",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "answer": 0,
+        "steps": [
+          "直列では各コンデンサに同じ大きさの電荷がたまり、全体の電圧は各両端電圧の和になる。容量が小さい方が電圧を多く受け持つ。",
+          "逆数を足すと、直列は 1/(1/3C＋1/C)=3C/4。並列では同じ電圧を共有し、電荷が足し合わされるので合成容量は4C。",
+          "直列容量を並列容量で割る。 (3C/4)÷4C＝3/16。"
+        ],
+        "diagram": "sk2-cap",
+        "labels": [
+          "直列：電圧を分担",
+          "並列：電荷を合算",
+          "3/16"
+        ]
+      },
+      {
+        "id": "SK2R8L02",
+        "kind": "official-past",
+        "number": "2",
+        "exam": "令和8年度（2026年）後期・第一次検定（11月8日）",
+        "paper": "https://www.fcip-shiken.jp/pdf/r08_2dg_mondai.pdf",
+        "answers": "https://www.fcip-shiken.jp/pdf/r08_2dg_mondai.pdf#page=27",
+        "page": 2,
+        "subject": "電気理論",
+        "prompt": "点電荷の電位",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "answer": 3,
+        "steps": [
+          "正の点電荷に近いほど正の電位が高い。無限遠を0 Vとする真空中のモデルでは V=kQ/r。電界の式のように距離を二乗しない。",
+          "18 μC は18×10⁻⁶ C。距離3 m、定数9×10⁹を使うと V=(9×10⁹×18×10⁻⁶)/3。",
+          "9×18÷3＝54、10⁹×10⁻⁶＝10³なので、54×10³ V＝5.4×10⁴ V。"
+        ],
+        "diagram": "sk2-potential",
+        "labels": [
+          "距離と電位は反比例",
+          "μ＝10⁻⁶",
+          "54,000 V"
+        ]
+      },
+      {
+        "id": "SK2R8L03",
+        "kind": "official-past",
+        "number": "3",
+        "exam": "令和8年度（2026年）後期・第一次検定（11月8日）",
+        "paper": "https://www.fcip-shiken.jp/pdf/r08_2dg_mondai.pdf",
+        "answers": "https://www.fcip-shiken.jp/pdf/r08_2dg_mondai.pdf#page=27",
+        "page": 3,
+        "subject": "電気理論",
+        "prompt": "電流計の測定範囲",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "answer": 0,
+        "steps": [
+          "計器内部は最大5 Aまでを受け持つ。内部抵抗0.03 Ωなので計器両端の電圧は5×0.03＝0.15 V。",
+          "全20 Aとの差15 Aを別の枝に分けるという理想回路の考え方。並列の2枝は同じ電圧だから、別の枝にも0.15 Vがかかる。",
+          "オームの法則から分流抵抗は0.15÷15＝0.01 Ω。直列では電流を分けられない。"
+        ],
+        "diagram": "sk2-shunt",
+        "labels": [
+          "計器：5 Aで0.15 V",
+          "別枝：15 A",
+          "0.01 Ω（理論値）"
+        ]
+      },
+      {
+        "id": "SK2R8L04",
+        "kind": "official-past",
+        "number": "4",
+        "exam": "令和8年度（2026年）後期・第一次検定（11月8日）",
+        "paper": "https://www.fcip-shiken.jp/pdf/r08_2dg_mondai.pdf",
+        "answers": "https://www.fcip-shiken.jp/pdf/r08_2dg_mondai.pdf#page=27",
+        "page": 3,
+        "subject": "電気理論",
+        "prompt": "直流発電機の誘導起電力",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "answer": 1,
+        "steps": [
+          "磁界が一定なら、回転が速いほど単位時間に磁束を横切る量が大きい。誘導起電力は回転速度に比例する。",
+          "速度比は1200÷1500＝0.8。磁束の条件を変えないため、起電力も元の0.8倍になる。",
+          "100 V×0.8＝80 V。速度が20%下がれば起電力も20%下がる。"
+        ],
+        "diagram": "sk2-speed",
+        "labels": [
+          "磁界は一定",
+          "速度比0.8",
+          "100→80 V"
+        ]
+      },
+      {
+        "id": "SK2R8L05",
+        "kind": "official-past",
+        "number": "5",
+        "exam": "令和8年度（2026年）後期・第一次検定（11月8日）",
+        "paper": "https://www.fcip-shiken.jp/pdf/r08_2dg_mondai.pdf",
+        "answers": "https://www.fcip-shiken.jp/pdf/r08_2dg_mondai.pdf#page=27",
+        "page": 4,
+        "subject": "電気設備",
+        "prompt": "水力発電の水車",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "answer": 2,
+        "steps": [
+          "水車には、水が羽根を通る間の圧力変化も利用する反動式と、水の噴流の勢いを主に利用する衝動式がある。",
+          "プロペラ水車やカプラン水車は水に満たされた流路で働く反動式。フランシス水車も反動式。",
+          "ペルトン水車は噴流をバケットで受ける衝動式。プロペラ水車を衝動式とする分類は誤り。"
+        ],
+        "diagram": "sk2-turbine",
+        "labels": [
+          "水の勢いと圧力の違い",
+          "プロペラなど：反動式",
+          "プロペラ＝反動式"
+        ]
+      },
+      {
+        "id": "SK2R8L06",
+        "kind": "official-past",
+        "number": "6",
+        "exam": "令和8年度（2026年）後期・第一次検定（11月8日）",
+        "paper": "https://www.fcip-shiken.jp/pdf/r08_2dg_mondai.pdf",
+        "answers": "https://www.fcip-shiken.jp/pdf/r08_2dg_mondai.pdf#page=27",
+        "page": 4,
+        "subject": "電気設備",
+        "prompt": "高圧機器の役割",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "answer": 0,
+        "steps": [
+          "断路器の主な役割は電路を電気的に分離すること。通常の負荷電流を開閉するための機器ではない。",
+          "遮断器は定格の範囲で故障時の大きな電流などを遮断できる。負荷開閉器には正常な負荷電流の開閉という役割がある。",
+          "断路器の役割を負荷開閉器と混同した説明が誤り。ここでは機器の分類を理解する。"
+        ],
+        "diagram": "sk2-switch",
+        "labels": [
+          "断路器：分離",
+          "負荷開閉器：負荷電流",
+          "遮断器：故障電流"
+        ]
+      },
+      {
+        "id": "SK2R8L07",
+        "kind": "official-past",
+        "number": "7",
+        "exam": "令和8年度（2026年）後期・第一次検定（11月8日）",
+        "paper": "https://www.fcip-shiken.jp/pdf/r08_2dg_mondai.pdf",
+        "answers": "https://www.fcip-shiken.jp/pdf/r08_2dg_mondai.pdf#page=27",
+        "page": 4,
+        "subject": "電気設備",
+        "prompt": "CVとCVTの構造",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "answer": 3,
+        "steps": [
+          "CVの導体の周りには架橋ポリエチレンの絶縁層があり、ケーブルの外側にはビニルシースがある。",
+          "3心CVは3本の心線が一つの共通外被に収まる形。CVTは個別外被を持つ単心ケーブル3本をより合わせる。",
+          "原本の断面を外被の数に注目して確認しよう。共通外被の3心CVはトリプレックス形ではない。"
+        ],
+        "diagram": "sk2-cable",
+        "labels": [
+          "絶縁と外被は別の層",
+          "CV：外被を共有",
+          "CVT：単心3本をより合わせ"
+        ]
+      },
+      {
+        "id": "SK2R8L08",
+        "kind": "official-past",
+        "number": "8",
+        "exam": "令和8年度（2026年）後期・第一次検定（11月8日）",
+        "paper": "https://www.fcip-shiken.jp/pdf/r08_2dg_mondai.pdf",
+        "answers": "https://www.fcip-shiken.jp/pdf/r08_2dg_mondai.pdf#page=27",
+        "page": 5,
+        "subject": "電気設備",
+        "prompt": "保護リレーの目的",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "answer": 1,
+        "steps": [
+          "保護リレーは電流などの異常を検出する。異常を見張る機器と、電路を遮断する機器の役割は異なる。",
+          "異常を判定した保護リレーが遮断器に信号を送り、故障箇所を切り離して波及を抑える。",
+          "送電ロスの低減は線路抵抗や電流などの設計課題。保護リレーの主目的は故障時の保護であり、ロス削減ではない。"
+        ],
+        "diagram": "sk2-relay",
+        "labels": [
+          "検出",
+          "遮断を指示",
+          "故障の波及を抑える"
+        ]
+      },
+      {
+        "id": "SK2R8L09",
+        "kind": "official-past",
+        "number": "9",
+        "exam": "令和8年度（2026年）後期・第一次検定（11月8日）",
+        "paper": "https://www.fcip-shiken.jp/pdf/r08_2dg_mondai.pdf",
+        "answers": "https://www.fcip-shiken.jp/pdf/r08_2dg_mondai.pdf#page=27",
+        "page": 5,
+        "subject": "電気設備",
+        "prompt": "結晶シリコン太陽電池",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "answer": 3,
+        "steps": [
+          "光が半導体に吸収されると電子と正孔が発生し、p-n接合の内部電界で分離される。電力を取り出せる仕組み。",
+          "モジュールの直列集団をストリングと呼ぶ。日射の変化に対し、同じ温度で日射が極端に弱くない範囲では開放電圧の変化は比較的小さく、電流の変化が大きい。",
+          "一般に単結晶シリコンは多結晶より変換効率が高い傾向がある（製品により異なる）。逆に述べた説明が誤り。"
+        ],
+        "diagram": "sk2-solar",
+        "labels": [
+          "光→電荷の分離",
+          "日射で電流が大きく変化",
+          "単結晶は一般に高効率"
+        ]
+      },
+      {
+        "id": "SK2R8L10",
+        "kind": "official-past",
+        "number": "10",
+        "exam": "令和8年度（2026年）後期・第一次検定（11月8日）",
+        "paper": "https://www.fcip-shiken.jp/pdf/r08_2dg_mondai.pdf",
+        "answers": "https://www.fcip-shiken.jp/pdf/r08_2dg_mondai.pdf#page=27",
+        "page": 5,
+        "subject": "電気設備",
+        "prompt": "電気加熱の違い",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "answer": 2,
+        "steps": [
+          "赤外線加熱では物質が赤外線を吸収して熱になる。電子レンジで使うマイクロ波加熱は誘電損失を利用する。",
+          "誘導加熱は変化する磁界が導体内に渦電流を生み、その抵抗によって発熱する。アークは放電、電子ビームは電子の入射によるエネルギーを使う。",
+          "赤外線加熱とマイクロ波加熱は異なる方式。両者の原理を取り違えた説明が誤り。"
+        ],
+        "diagram": "sk2-heat",
+        "labels": [
+          "赤外線：放射を吸収",
+          "誘導：渦電流と発熱",
+          "マイクロ波：誘電加熱"
+        ]
+      }
+    ]
   }
 ]
