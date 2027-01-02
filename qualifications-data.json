@@ -5071,7 +5071,7 @@
       "https://www.fcip-shiken.jp/pdf/r08_2dg_mondai.pdf": {
         "label": "",
         "publisher": "一般財団法人 建設業振興基金",
-        "note": "令和8年度後期・問1〜10のみ。全62問から40問解答する本試験とは異なる練習です。No.1〜4は必須、No.5〜10は4問選択。",
+        "note": "令和8年度後期・問1〜20収録。全62問から40問解答する本試験とは異なる練習です。No.1〜4は必須、No.5〜10は4問選択、No.11〜29は10問選択。",
         "choices": [
           4,
           5
@@ -5367,6 +5367,296 @@
           "赤外線：放射を吸収",
           "誘導：渦電流と発熱",
           "マイクロ波：誘電加熱"
+        ]
+      },
+      {
+        "id": "SK2R8L11",
+        "kind": "official-past",
+        "number": "11",
+        "exam": "令和8年度（2026年）後期・第一次検定（11月8日）",
+        "paper": "https://www.fcip-shiken.jp/pdf/r08_2dg_mondai.pdf",
+        "answers": "https://www.fcip-shiken.jp/pdf/r08_2dg_mondai.pdf#page=27",
+        "page": 6,
+        "subject": "電気設備",
+        "prompt": "タービン発電機の回転子",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "answer": 1,
+        "steps": [
+          "同期発電機では周波数と極数が回転速度を決める。50 Hzなら2極で3000 rpm、4極で1500 rpm。",
+          "高速では遠心力が大きくなるため、突き出した磁極より滑らかな円筒形回転子が適している。",
+          "蒸気タービン発電機は高速の円筒形が一般的。突極形は低速の水車発電機によく使われる。大型機では水素冷却も用いる。"
+        ],
+        "diagram": "sk2-turborotor",
+        "labels": [
+          "極数と同期速度",
+          "円筒形と突極形",
+          "高速には円筒形"
+        ]
+      },
+      {
+        "id": "SK2R8L12",
+        "kind": "official-past",
+        "number": "12",
+        "exam": "令和8年度（2026年）後期・第一次検定（11月8日）",
+        "paper": "https://www.fcip-shiken.jp/pdf/r08_2dg_mondai.pdf",
+        "answers": "https://www.fcip-shiken.jp/pdf/r08_2dg_mondai.pdf#page=27",
+        "page": 6,
+        "subject": "電気設備",
+        "prompt": "油入変圧器の内部異常",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "answer": 0,
+        "steps": [
+          "油の絶縁が損傷すると、内部でガスが発生したり電流のバランスが変化したりする。",
+          "差動保護は変圧比などを補正して流入・流出電流を比較する。ブッフホルツ継電器は油中のガスや急な油流を検知する。地絡保護も内部故障の検出に役立つ。",
+          "過電圧継電器は電圧の上昇を検知する機器で、油入変圧器の内部異常を特定するための代表的な保護ではない。"
+        ],
+        "diagram": "sk2-transformer",
+        "labels": [
+          "異常でガスが生じる",
+          "電流差・ガスを検知",
+          "過電圧は別の検出"
+        ]
+      },
+      {
+        "id": "SK2R8L13",
+        "kind": "official-past",
+        "number": "13",
+        "exam": "令和8年度（2026年）後期・第一次検定（11月8日）",
+        "paper": "https://www.fcip-shiken.jp/pdf/r08_2dg_mondai.pdf",
+        "answers": "https://www.fcip-shiken.jp/pdf/r08_2dg_mondai.pdf#page=27",
+        "page": 6,
+        "subject": "電気設備",
+        "prompt": "無効電力と油量調整",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "answer": 1,
+        "steps": [
+          "交流では電圧と電流のずれがあると、負荷と電源の間を往復する電力成分が生じる。これが無効電力。",
+          "同期調相機、電力用コンデンサ、静止形補償装置は無効電力を調整して電圧や力率の改善に役立つ。",
+          "コンサベータは変圧器の油が温度によって膨張・収縮するときの油量変化を吸収する容器。無効電力の調整装置とは別の役割。"
+        ],
+        "diagram": "sk2-reactive",
+        "labels": [
+          "電圧と電流の位相差",
+          "無効電力を補償",
+          "油の膨張を吸収"
+        ]
+      },
+      {
+        "id": "SK2R8L14",
+        "kind": "official-past",
+        "number": "14",
+        "exam": "令和8年度（2026年）後期・第一次検定（11月8日）",
+        "paper": "https://www.fcip-shiken.jp/pdf/r08_2dg_mondai.pdf",
+        "answers": "https://www.fcip-shiken.jp/pdf/r08_2dg_mondai.pdf#page=27",
+        "page": 6,
+        "subject": "電気設備",
+        "prompt": "架空地線の目的",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "answer": 2,
+        "steps": [
+          "鉄塔の上部に電線を設けると、雷が相線に直接当たる確率を減らせる。",
+          "架空地線を接地した系統は誘導雷サージや通信線への電磁誘導の影響も抑える方向に働く。",
+          "通信線への障害を増やすためのものではない。光ファイバを内蔵したOPGWなら通信も担う。"
+        ],
+        "diagram": "sk2-shieldwire",
+        "labels": [
+          "雷から相線を守る",
+          "誘導の影響を抑える",
+          "OPGWは光通信も"
+        ]
+      },
+      {
+        "id": "SK2R8L15",
+        "kind": "official-past",
+        "number": "15",
+        "exam": "令和8年度（2026年）後期・第一次検定（11月8日）",
+        "paper": "https://www.fcip-shiken.jp/pdf/r08_2dg_mondai.pdf",
+        "answers": "https://www.fcip-shiken.jp/pdf/r08_2dg_mondai.pdf#page=27",
+        "page": 7,
+        "subject": "電気理論",
+        "prompt": "ケーブルの充電電流",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "answer": 2,
+        "steps": [
+          "負荷がなくても、交流電圧によってケーブルの静電容量に電荷が出入りする。コンデンサの電流は I=ωCV相。",
+          "平衡三相の星形等価回路では、一線の容量にかかる電圧は線間電圧 V ではなく相電圧 V/√3。",
+          "したがって一線の充電電流は Ic=ωC×V/√3。電圧を二乗する式は無効電力の式との混同。"
+        ],
+        "diagram": "sk2-chargecurrent",
+        "labels": [
+          "無負荷でも容量電流",
+          "相電圧 = V/√3",
+          "Ic = ωCV/√3"
+        ]
+      },
+      {
+        "id": "SK2R8L16",
+        "kind": "official-past",
+        "number": "16",
+        "exam": "令和8年度（2026年）後期・第一次検定（11月8日）",
+        "paper": "https://www.fcip-shiken.jp/pdf/r08_2dg_mondai.pdf",
+        "answers": "https://www.fcip-shiken.jp/pdf/r08_2dg_mondai.pdf#page=27",
+        "page": 7,
+        "subject": "電気設備",
+        "prompt": "碍子の絶縁と塩害",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "answer": 1,
+        "steps": [
+          "碍子（がいし）は電線を機械的に支えつつ、支持構造物へ電流が漏れるのを防ぐ絶縁物。",
+          "海塩などが付くと湿った表面に漏れ電流が流れやすくなる。表面の沿面距離や洗浄性が重要。",
+          "長幹碍子は凹凸の形状や雨洗効果などを活かし、一般に耐塩害性に優れる。単に裏面のひだがないから弱いとする説明は誤り。"
+        ],
+        "diagram": "sk2-insulator",
+        "labels": [
+          "電線と鉄塔を絶縁",
+          "汚れと湿気に注意",
+          "沿面距離・雨洗効果"
+        ]
+      },
+      {
+        "id": "SK2R8L17",
+        "kind": "official-past",
+        "number": "17",
+        "exam": "令和8年度（2026年）後期・第一次検定（11月8日）",
+        "paper": "https://www.fcip-shiken.jp/pdf/r08_2dg_mondai.pdf",
+        "answers": "https://www.fcip-shiken.jp/pdf/r08_2dg_mondai.pdf#page=27",
+        "page": 8,
+        "subject": "電気設備",
+        "prompt": "標準200Vの維持範囲",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "answer": 3,
+        "steps": [
+          "電気事業法施行規則第38条では、標準電圧に応じた供給場所での維持電圧が定められている。",
+          "標準200 Vの場合、規則の基準値は202 V、許容幅は上下20 V。本問の出題条件では200 Vそのものを中心にしない。",
+          "202−20=182 V、202＋20=222 V。ここで問われるのは標準200 Vに対する法令上の維持範囲。"
+        ],
+        "diagram": "sk2-voltageband",
+        "labels": [
+          "標準電圧 200 V",
+          "基準値 202 V",
+          "182〜222 V"
+        ]
+      },
+      {
+        "id": "SK2R8L18",
+        "kind": "official-past",
+        "number": "18",
+        "exam": "令和8年度（2026年）後期・第一次検定（11月8日）",
+        "paper": "https://www.fcip-shiken.jp/pdf/r08_2dg_mondai.pdf",
+        "answers": "https://www.fcip-shiken.jp/pdf/r08_2dg_mondai.pdf#page=27",
+        "page": 8,
+        "subject": "電気設備",
+        "prompt": "高調波の発生源",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "answer": 2,
+        "steps": [
+          "理想的な交流は基本周波数の正弦波。波形が歪むと、基本周波数の整数倍の成分を含む。",
+          "整流器や周波数変換装置のスイッチング、アーク炉の非線形な電流などが高調波の発生源になる。",
+          "理想的な電力用コンデンサ自体は線形素子なので、正弦波電圧なら高調波を発生させない。ただし既存高調波の共振や増幅には注意が必要。"
+        ],
+        "diagram": "sk2-harmonics",
+        "labels": [
+          "基本波とひずみ波",
+          "非線形負荷が発生源",
+          "コンデンサは線形素子"
+        ]
+      },
+      {
+        "id": "SK2R8L19",
+        "kind": "official-past",
+        "number": "19",
+        "exam": "令和8年度（2026年）後期・第一次検定（11月8日）",
+        "paper": "https://www.fcip-shiken.jp/pdf/r08_2dg_mondai.pdf",
+        "answers": "https://www.fcip-shiken.jp/pdf/r08_2dg_mondai.pdf#page=27",
+        "page": 8,
+        "subject": "電気設備",
+        "prompt": "部屋の用途と維持照度",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "answer": 2,
+        "steps": [
+          "照度はある面に届く光の量を面積で割った指標で、単位は lx（ルクス）。維持照度は使用を続けた後も確保する設計上の目安。",
+          "文字を読む・資料を扱う場所は、細かいものを見分ける必要があり、視作業に応じた明るさが求められる。",
+          "本問のJIS照明設計基準上の比較では、事務所の候補の中で休憩室が最も低い推奨値。具体設計では適用規格・用途を確認する。"
+        ],
+        "diagram": "sk2-lighting",
+        "labels": [
+          "面に届く光＝照度",
+          "視作業には明るさ",
+          "休憩室は低い推奨値"
+        ]
+      },
+      {
+        "id": "SK2R8L20",
+        "kind": "official-past",
+        "number": "20",
+        "exam": "令和8年度（2026年）後期・第一次検定（11月8日）",
+        "paper": "https://www.fcip-shiken.jp/pdf/r08_2dg_mondai.pdf",
+        "answers": "https://www.fcip-shiken.jp/pdf/r08_2dg_mondai.pdf#page=27",
+        "page": 8,
+        "subject": "電気設備",
+        "prompt": "非常用設備の地絡保護",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "answer": 2,
+        "steps": [
+          "一般の設備は地絡時の感電・火災を防ぐため、適切な地絡保護を用いる。",
+          "非常時に人命を守る設備は、電源を遮断すると公共の安全に支障が生じる場合がある。",
+          "本問の非常用昇降機は、地絡警報など法令が定める条件に基づく別の保護設計が求められる。現場で保護装置を外すという意味ではない。"
+        ],
+        "diagram": "sk2-emergency",
+        "labels": [
+          "一般負荷は事故保護",
+          "非常用は運転継続も重要",
+          "警報など規定の保護"
         ]
       }
     ]
