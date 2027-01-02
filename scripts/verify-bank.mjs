@@ -27,3 +27,8 @@ for(const m of lessons){const html=read(m.slug);assert(html.includes('https://de
 console.log('Validated '+all.length+' unique questions ('+OFF.length+' official, '+Q.length+' original), exact ten official exam answer keys, metadata, sitemap, preserved IDs');
 
 for(const q of OFF){const o=q.officialImage;assert(o&&o.stem&&(o.panel||o.choices.length===4),q.id);assert.equal(Boolean(o.shared),Boolean(q.shared),q.id);for(const x of [o.stem,...(o.choices||[]),o.panel,o.shared].filter(Boolean)){let b=fs.readFileSync(path.join(root,x.src));assert.equal(b.toString("ascii",0,4),"RIFF",q.id);assert.equal(b.toString("ascii",8,12),"WEBP",q.id);assert(x.pxW>0&&x.pxH>0,q.id)}}
+
+// Fully archived R8 lower paper, verified against official 2026-10-25 answer table.
+const r8Paper=OFF.filter(q=>(q.examId||"2026-lower")==="2026-lower").sort((a,b)=>a.number-b.number);
+assert.equal(r8Paper.length,50);assert.equal(r8Paper.map(q=>q.id).join(","),Array.from({length:50},(_,i)=>"P"+String(i+1).padStart(2,"0")).join(","));assert.equal(r8Paper.map(q=>"イロハニ"[q.a]).join(""),officialKey);for(const q of r8Paper){assert.equal(q.paper||SRC.paper,"https://www.shiken.or.jp/construction/upload/20261025_co_second_q01.pdf");assert.equal(q.answers||SRC.answers,"https://www.shiken.or.jp/construction/upload/20261025_co_second_a01.pdf");if([23,33,37,41,43,44,45,46,47,48,50].includes(q.number))assert.equal(q.visual.steps.length,3,q.id)}
+assert(read("exam-2027.html").includes("qualification-denko1.html#exam-schedule"));assert(read("qualification-denko1.html").includes('id="exam-schedule"'));console.log("Complete R8 lower 50-question paper and cross-qualification schedule link verified.");

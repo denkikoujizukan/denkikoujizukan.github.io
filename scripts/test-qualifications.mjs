@@ -45,3 +45,6 @@ select('start',{mode:'random'});assert(get().session.ids.every(id=>thinking.ques
 console.log('Verified paper-isolated practice, legacy session resume, answer history and original pool using actual app click handlers.');
 
 }
+
+// Cross-qualification totals remain consistent with the second-class data source.
+const secondBank={};vm.createContext(secondBank);vm.runInContext(fs.readFileSync("questions.js","utf8")+";globalThis.counts=[OFF.length,Q.length]",secondBank);assert(secondBank.counts[0]>=222);assert(secondBank.counts[1]>=28);assert(secondBank.counts[0]+pastTotal>=352);assert(secondBank.counts[1]+total>=68);assert(fs.readFileSync("qualification-denko1.html","utf8").includes('id="exam-schedule"'));console.log("All "+(secondBank.counts[0]+secondBank.counts[1]+pastTotal+total)+" questions: "+(secondBank.counts[0]+pastTotal)+" official references and "+(secondBank.counts[1]+total)+" original.")
