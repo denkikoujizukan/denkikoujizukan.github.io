@@ -5370,5 +5370,328 @@
         ]
       }
     ]
+  },
+  {
+    "slug": "denki-sekokan1",
+    "title": "1級電気工事施工管理技士",
+    "short": "電気工事施工管理1級",
+    "category": "施工管理",
+    "description": "1級電気工事施工管理技術検定の第一次対策。公式原本を参照し、電気理論・設備・発電と送電を独自図解で学ぶ。",
+    "choices": 4,
+    "source": "https://www.fcip-shiken.jp/den1/",
+    "archive": "https://www.fcip-shiken.jp/about/",
+    "subjects": [
+      "電気理論",
+      "電気設備"
+    ],
+    "lessons": [
+      "material-power.html",
+      "material-electric-meters.html",
+      "material-three-phase.html",
+      "material-power-factor.html"
+    ],
+    "questions": [],
+    "officialPapers": {
+      "https://www.fcip-shiken.jp/pdf/r08_1dg_mondai.pdf": {
+        "label": "",
+        "publisher": "一般財団法人 建設業振興基金",
+        "note": "令和8年度・問1〜10のみ。全89問から60問解答する本試験とは異なる練習です。No.1〜6は必須、No.7〜12から4問を選択。",
+        "choices": [
+          4
+        ]
+      }
+    },
+    "officialQuestions": [
+      {
+        "id": "SK1R801",
+        "kind": "official-past",
+        "number": "1",
+        "exam": "令和8年度（2026年）第一次検定（7月12日）",
+        "paper": "https://www.fcip-shiken.jp/pdf/r08_1dg_mondai.pdf",
+        "answers": "https://www.fcip-shiken.jp/pdf/r08_1dg_mondai.pdf#page=44",
+        "page": 2,
+        "subject": "電気理論",
+        "prompt": "平行板の静電容量",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "answer": 2,
+        "steps": [
+          "金属板の間の誘電体は電荷の分離を助ける。容量 C は面積 A と誘電率 ε に比例し、間隔 d に反比例。",
+          "誘電率は ε=4ε₀。厚さ 2 mm は 0.002 m に換算する。",
+          "C=4ε₀×0.4÷0.002=800ε₀ F。"
+        ],
+        "diagram": "sk1-cap",
+        "labels": [
+          "面積と間隔",
+          "2 mm = 0.002 m",
+          "800 ε₀ F"
+        ]
+      },
+      {
+        "id": "SK1R802",
+        "kind": "official-past",
+        "number": "2",
+        "exam": "令和8年度（2026年）第一次検定（7月12日）",
+        "paper": "https://www.fcip-shiken.jp/pdf/r08_1dg_mondai.pdf",
+        "answers": "https://www.fcip-shiken.jp/pdf/r08_1dg_mondai.pdf#page=44",
+        "page": 3,
+        "subject": "電気理論",
+        "prompt": "電界に逆らう仕事",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "answer": 1,
+        "steps": [
+          "正電荷は電界と同じ向きに力を受ける。反対方向に動かすと外から仕事が必要。",
+          "電界と直角の横移動では仕事はゼロ。電界に逆らう高さ 0.6 m だけが効く。",
+          "F=qE=2×5=10 N。W=10×0.6=6 J。"
+        ],
+        "diagram": "sk1-field",
+        "labels": [
+          "力は電界の向き",
+          "鉛直成分 0.6 m",
+          "6 J"
+        ]
+      },
+      {
+        "id": "SK1R803",
+        "kind": "official-past",
+        "number": "3",
+        "exam": "令和8年度（2026年）第一次検定（7月12日）",
+        "paper": "https://www.fcip-shiken.jp/pdf/r08_1dg_mondai.pdf",
+        "answers": "https://www.fcip-shiken.jp/pdf/r08_1dg_mondai.pdf#page=44",
+        "page": 3,
+        "subject": "電気理論",
+        "prompt": "RLC回路の有効電力",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "answer": 2,
+        "steps": [
+          "L と C のリアクタンスは反対符号なので差を取る。X=8−4=4 Ω。",
+          "直角三角形で合成 Z=√(3²+4²)=5 Ω。実効電流は 100÷5=20 A。",
+          "有効電力は抵抗で消費される I²R。20²×3=1200 W。"
+        ],
+        "diagram": "sk1-rlc",
+        "labels": [
+          "X = 4 Ω",
+          "Z = 5 Ω",
+          "1200 W"
+        ]
+      },
+      {
+        "id": "SK1R804",
+        "kind": "official-past",
+        "number": "4",
+        "exam": "令和8年度（2026年）第一次検定（7月12日）",
+        "paper": "https://www.fcip-shiken.jp/pdf/r08_1dg_mondai.pdf",
+        "answers": "https://www.fcip-shiken.jp/pdf/r08_1dg_mondai.pdf#page=44",
+        "page": 4,
+        "subject": "電気理論",
+        "prompt": "電圧計の倍率",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "answer": 1,
+        "steps": [
+          "電圧計の内部抵抗 2000 Ω に 1 V が加わると、針の最大電流は 0.5 mA。",
+          "直列抵抗を加えると同じ最大電流で測定できる全電圧が増える。端子 b：6000 Ω、c：20000 Ω。",
+          "0.0005×6000=3 V、0.0005×20000=10 V。"
+        ],
+        "diagram": "sk1-meter",
+        "labels": [
+          "最大 0.5 mA",
+          "抵抗を足す",
+          "3 V / 10 V"
+        ]
+      },
+      {
+        "id": "SK1R805",
+        "kind": "official-past",
+        "number": "5",
+        "exam": "令和8年度（2026年）第一次検定（7月12日）",
+        "paper": "https://www.fcip-shiken.jp/pdf/r08_1dg_mondai.pdf",
+        "answers": "https://www.fcip-shiken.jp/pdf/r08_1dg_mondai.pdf#page=44",
+        "page": 4,
+        "subject": "電気理論",
+        "prompt": "水力発電と流量",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "answer": 1,
+        "steps": [
+          "水の落下による位置エネルギーが水車・発電機へ伝わる。出力 P=ρgQHη。",
+          "ρ=1000 kg/m³、g=9.8 m/s²、落差250 m、効率0.8。P=1,960,000Q W。",
+          "98 MW は98,000,000 W。Q=98,000,000÷1,960,000=50 m³/s。"
+        ],
+        "diagram": "sk1-hydro",
+        "labels": [
+          "落差と流量",
+          "効率80%",
+          "50 m³/s"
+        ]
+      },
+      {
+        "id": "SK1R806",
+        "kind": "official-past",
+        "number": "6",
+        "exam": "令和8年度（2026年）第一次検定（7月12日）",
+        "paper": "https://www.fcip-shiken.jp/pdf/r08_1dg_mondai.pdf",
+        "answers": "https://www.fcip-shiken.jp/pdf/r08_1dg_mondai.pdf#page=44",
+        "page": 5,
+        "subject": "電気理論",
+        "prompt": "三相コンデンサの無効電力",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "answer": 1,
+        "steps": [
+          "各コンデンサはスター結線。線間電圧200 Vをそのまま各相の電圧に使わない。",
+          "相電圧は200/√3 V。各相の無効電力の大きさは V相²/Xc。",
+          "3相分を合計：3×(200/√3)²/5=8000 var=8 kvar。進み無効電力の大きさ。"
+        ],
+        "diagram": "sk1-star",
+        "labels": [
+          "スター結線",
+          "V相 = 200/√3",
+          "8 kvar"
+        ]
+      },
+      {
+        "id": "SK1R807",
+        "kind": "official-past",
+        "number": "7",
+        "exam": "令和8年度（2026年）第一次検定（7月12日）",
+        "paper": "https://www.fcip-shiken.jp/pdf/r08_1dg_mondai.pdf",
+        "answers": "https://www.fcip-shiken.jp/pdf/r08_1dg_mondai.pdf#page=44",
+        "page": 6,
+        "subject": "電気設備",
+        "prompt": "蒸気を利用する熱効率改善",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "answer": 0,
+        "steps": [
+          "蒸気タービンで仕事を取り出したのち、通常は復水器で水に戻しボイラへ送る。",
+          "途中で蒸気の一部を取り出して給水の加熱に使うと、ボイラで加える熱が少なくなる。",
+          "給水を予熱する再生サイクル。蒸気をタービン途中で再加熱する方式とは違う。"
+        ],
+        "diagram": "sk1-regen",
+        "labels": [
+          "蒸気で回す",
+          "給水を予熱",
+          "再生サイクル"
+        ]
+      },
+      {
+        "id": "SK1R808",
+        "kind": "official-past",
+        "number": "8",
+        "exam": "令和8年度（2026年）第一次検定（7月12日）",
+        "paper": "https://www.fcip-shiken.jp/pdf/r08_1dg_mondai.pdf",
+        "answers": "https://www.fcip-shiken.jp/pdf/r08_1dg_mondai.pdf#page=44",
+        "page": 6,
+        "subject": "電気設備",
+        "prompt": "母線の異常検出",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "answer": 3,
+        "steps": [
+          "母線は複数回路の電気をまとめる接続点。故障が他回路に波及するのを防ぐ必要がある。",
+          "流入と流出の電流差を比べる差動方式などで母線内の電気的異常を検出する。",
+          "温度に応じた継電は過熱監視に使えるが、母線短絡等の選択保護方式として不適当。"
+        ],
+        "diagram": "sk1-bus",
+        "labels": [
+          "母線と分岐",
+          "流入と流出の差",
+          "温度監視とは別"
+        ]
+      },
+      {
+        "id": "SK1R809",
+        "kind": "official-past",
+        "number": "9",
+        "exam": "令和8年度（2026年）第一次検定（7月12日）",
+        "paper": "https://www.fcip-shiken.jp/pdf/r08_1dg_mondai.pdf",
+        "answers": "https://www.fcip-shiken.jp/pdf/r08_1dg_mondai.pdf#page=44",
+        "page": 7,
+        "subject": "電気設備",
+        "prompt": "基準容量とパーセント法",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "answer": 2,
+        "steps": [
+          "％インピーダンスは定格条件での電圧降下の割合。単位の異なる機器を共通の割合として扱う。",
+          "容量の基準が違うと同じ基準容量へ換算する。電圧基準は変圧器比に合わせて両側で設定する。",
+          "対応する基準電圧なら変圧器の％Zは両側で同じ。単純に電圧比を掛ける必要はない。"
+        ],
+        "diagram": "sk1-pu",
+        "labels": [
+          "割合に換算",
+          "共通の基準容量",
+          "両側で同じ %Z"
+        ]
+      },
+      {
+        "id": "SK1R810",
+        "kind": "official-past",
+        "number": "10",
+        "exam": "令和8年度（2026年）第一次検定（7月12日）",
+        "paper": "https://www.fcip-shiken.jp/pdf/r08_1dg_mondai.pdf",
+        "answers": "https://www.fcip-shiken.jp/pdf/r08_1dg_mondai.pdf#page=44",
+        "page": 7,
+        "subject": "電気設備",
+        "prompt": "電力供給の信頼度",
+        "options": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "answer": 3,
+        "steps": [
+          "設備故障や急な需要増加に備え、供給余力を確保する。",
+          "設備を複数に分けると一部故障時にも残りで供給できる場合がある。",
+          "点検で供給力が減る期間は需要の季節変動も考えて計画する。負荷の軽重を無視するのは不適当。"
+        ],
+        "diagram": "sk1-reserve",
+        "labels": [
+          "需要と予備力",
+          "複数設備",
+          "低需要期に点検"
+        ]
+      }
+    ]
   }
 ]
